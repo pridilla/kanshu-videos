@@ -115,7 +115,7 @@
         "7",
         0
       ],
-      "prompt": "A beautiful young Asian woman host with short dark hair wearing a white textured knit sweater speaking smoothly with natural facial expressions and gentle upper body movement in a luxurious modern room, cinematic soft lighting.",
+      "prompt": "subject_definitions: <Subject 1> is the young woman presenter shown in <Picture 1>, including her face, hair, and white knit sweater.\n\nsummary: [reference generation] <Subject 1> speaks directly to the camera with natural delivery and gentle gestures in a bright modern room.\n\nretention_analysis: <Picture 1> (face, hairline, clothes, identity): fully_preserved. <Video 1> (motion, head tilt, gestures, timing): attribute_transfer. <Audio 1> (speech, tone, lip synchronization): fully_preserved.\n\ndetailed_description: [Shot 1] Live-action, cinematic medium shot frames <Subject 1> seated in a modern room. Looking directly at camera with natural eye contact, realistic lip articulation with no exaggerated mouth opening, locked camera, she speaks naturally synchronized with the speech in <Audio 1> while transferring the natural speaking motion and posture from <Video 1>, holding the frame to the end.\n\noverall_soundscape: Quiet room tone ambience.\n\nnon_diegetic_music: None.",
       "width": 480,
       "height": 848,
       "length": 73,
