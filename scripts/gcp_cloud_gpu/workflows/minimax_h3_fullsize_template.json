@@ -83,7 +83,7 @@
       "force_size": "Disabled",
       "custom_width": 480,
       "custom_height": 848,
-      "frame_load_cap": 39,
+      "frame_load_cap": 73,
       "skip_first_frames": 0,
       "select_every_nth": 1
     },
@@ -115,10 +115,10 @@
         "7",
         0
       ],
-      "prompt": "A young Chinese woman host as shown in <Picture 1> speaking and moving naturally following the motion and expression in <Video 1> with synchronized speech in <Audio 1> in a bright modern room.",
+      "prompt": "A beautiful young Asian woman host with short dark hair wearing a white textured knit sweater speaking smoothly with natural facial expressions and gentle upper body movement in a luxurious modern room, cinematic soft lighting.",
       "width": 480,
       "height": 848,
-      "length": 39,
+      "length": 73,
       "ref_image_size": "match",
       "ref_images": {
         "ref_image_0": [
