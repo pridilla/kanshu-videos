@@ -61,12 +61,13 @@ sleep 15
 gcloud compute ssh "$TEMP_CPU_VM" \
     --zone="$ZONE" \
     --project="$PROJECT_ID" \
-    --command="tail -f /var/log/syslog | grep -E '(startup-script|install_models|comfyui)'" &
+    --ssh-key-file=~/.ssh/google_compute_engine \
+    --command="tail -f /var/log/kanshu-startup.log" &
 SSH_PID=$!
 
 # Wait for completion marker
 while true; do
-    if gcloud compute ssh "$TEMP_CPU_VM" --zone="$ZONE" --project="$PROJECT_ID" --command="test -f /opt/comfyui_setup_done" &>/dev/null; then
+    if gcloud compute ssh "$TEMP_CPU_VM" --zone="$ZONE" --project="$PROJECT_ID" --ssh-key-file=~/.ssh/google_compute_engine --command="test -f /opt/comfyui_setup_done" &>/dev/null; then
         echo "[4/5] Setup completed successfully on disk '$DISK_NAME'!"
         kill $SSH_PID 2>/dev/null || true
         break
