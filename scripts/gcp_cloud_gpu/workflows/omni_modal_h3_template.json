@@ -27,15 +27,14 @@
   },
   "15": {
     "inputs": {
-      "audio_file": "voiceover.wav",
-      "seek_seconds": 0,
-      "duration": 0
+      "audio": "voiceover.wav"
     },
-    "class_type": "VHS_LoadAudio",
+    "class_type": "VHS_LoadAudioUpload",
     "_meta": {
       "title": "Driving / Synced Audio Track"
     }
   },
+
   "24": {
     "inputs": {
       "onnx_device": "CUDA",
