@@ -36,4 +36,27 @@ if [ ! -f "$INSIGHTFACE_MODELS/models/buffalo_l.zip" ]; then
     fi
 fi
 
+# Wan 2.2 S2V & Audio Encoders
+mkdir -p "$MODELS_DIR/unet" "$MODELS_DIR/audio_encoders" "$MODELS_DIR/vae" "$MODELS_DIR/clip"
+
+echo "Downloading Wan2.2 S2V Q4 GGUF..."
+if [ ! -f "$MODELS_DIR/unet/Wan2.2-S2V-14B-Q4_K_M.gguf" ]; then
+    wget -c "https://huggingface.co/QuantStack/Wan2.2-S2V-14B-GGUF/resolve/main/Wan2.2-S2V-14B-Q4_K_M.gguf" -O "$MODELS_DIR/unet/Wan2.2-S2V-14B-Q4_K_M.gguf" || true
+fi
+
+echo "Downloading Audio Encoder (wav2vec2)..."
+if [ ! -f "$MODELS_DIR/audio_encoders/wav2vec2_large_english_fp16.safetensors" ]; then
+    wget -c "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/audio_encoders/wav2vec2_large_english_fp16.safetensors" -O "$MODELS_DIR/audio_encoders/wav2vec2_large_english_fp16.safetensors" || true
+fi
+
+echo "Downloading VAE & Text Encoder..."
+if [ ! -f "$MODELS_DIR/vae/wan_2.1_vae.safetensors" ]; then
+    wget -c "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/vae/wan_2.1_vae.safetensors" -O "$MODELS_DIR/vae/wan_2.1_vae.safetensors" || true
+fi
+if [ ! -f "$MODELS_DIR/clip/umt5_xxl_fp8_e4m3fn_scaled.safetensors" ]; then
+    wget -c "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors" -O "$MODELS_DIR/clip/umt5_xxl_fp8_e4m3fn_scaled.safetensors" || true
+fi
+
 echo "Model preparation complete."
+touch /opt/comfyui_setup_done
+

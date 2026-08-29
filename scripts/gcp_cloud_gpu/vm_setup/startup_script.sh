@@ -119,6 +119,13 @@ systemctl restart comfyui.service
 systemctl enable comfyui-idle-watchdog.service
 systemctl restart comfyui-idle-watchdog.service
 
+# 7. Model Preloading
+if [ -f /tmp/kanshu_vm_setup/install_models.sh ]; then
+    bash /tmp/kanshu_vm_setup/install_models.sh || true
+fi
+touch /opt/comfyui_setup_done
+
 echo "========================================================"
 echo " Kanshu Cloud GPU Provisioning Complete at $(date)"
 echo "========================================================"
+
