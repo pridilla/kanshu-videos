@@ -27,7 +27,9 @@
   },
   "15": {
     "inputs": {
-      "audio": "voiceover.wav"
+      "audio_file": "voiceover.wav",
+      "seek_seconds": 0,
+      "duration": 0
     },
     "class_type": "VHS_LoadAudio",
     "_meta": {
@@ -90,7 +92,7 @@
       ],
       "crop_info": [
         "26",
-        0
+        1
       ],
       "source_image": [
         "3",
@@ -131,6 +133,7 @@
       "format": "video/h264-mp4",
       "pix_fmt": "yuv420p",
       "crf": 18,
+      "pingpong": false,
       "save_output": true
     },
     "class_type": "VHS_VideoCombine",
@@ -139,3 +142,4 @@
     }
   }
 }
+

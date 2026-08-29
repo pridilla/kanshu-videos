@@ -46,9 +46,13 @@ def build_omni_modal_prompt(
             inputs["video"] = video_filename
 
         # 3. Audio loader
-        elif class_type in ("VHS_LoadAudio", "LoadAudio"):
+        elif class_type in ("VHS_LoadAudio", "LoadAudio", "VHS_LoadAudioUpload"):
             if audio_filename:
-                inputs["audio"] = audio_filename
+                if "audio_file" in inputs:
+                    inputs["audio_file"] = audio_filename
+                else:
+                    inputs["audio"] = audio_filename
+
 
         # 4. Omni-modal processor (LivePortrait / MiniMax)
         elif class_type in ("LivePortraitProcess", "OmniModalProcess", "MiniMaxH3Process"):
