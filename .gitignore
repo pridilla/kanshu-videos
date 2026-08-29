@@ -20,7 +20,12 @@ out/
 **/out/
 .remotion/
 
+# External Cloned Repositories
+liveportrait/
+gfpgan/
+
 # Local Environment & Credentials
+
 .env
 .env.local
 .env.*.local
@@ -31,6 +36,37 @@ out/
 *.swp
 *.swo
 
+# Python Environment & Caches
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Model Checkpoints & Large Weights
+*.pth
+*.pt
+*.onnx
+*.safetensors
+*.gguf
+*.bin
+*.zip
+*.tar.gz
+*.pkl
+
+# Video Chunk / Intermediate Stream Buffers
+*.ts
+*.h264
+*.m4s
+content/**/*.mp4
+content/**/*.mov
+
+# Local Ledgers & Dynamic Logs
+
+
+scripts/gcp_cloud_gpu/cost_ledger.json
+
 # Temporary / Scratch
 tmp/
 *.tmp
+

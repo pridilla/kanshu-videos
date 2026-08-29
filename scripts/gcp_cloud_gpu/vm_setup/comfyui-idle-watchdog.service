@@ -1,0 +1,19 @@
+[Unit]
+Description=Kanshu ComfyUI Zero-Waste Idle Watchdog Daemon
+After=comfyui.service network.target
+
+[Service]
+Type=simple
+User=root
+Environment="WATCHDOG_IDLE_TIMEOUT=300"
+Environment="WATCHDOG_CHECK_INTERVAL=30"
+Environment="WATCHDOG_GPU_THRESHOLD=5"
+Environment="COMFYUI_PORT=8188"
+ExecStart=/usr/local/bin/idle_watchdog.sh
+Restart=always
+RestartSec=10
+StandardOutput=append:/var/log/kanshu-watchdog.log
+StandardError=append:/var/log/kanshu-watchdog.log
+
+[Install]
+WantedBy=multi-user.target

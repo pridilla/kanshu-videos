@@ -1,0 +1,99 @@
+{
+  "3": {
+    "inputs": {
+      "image": "reference_portrait.png",
+      "upload": "image"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "Reference Image (Portrait/Character)"
+    }
+  },
+  "10": {
+    "inputs": {
+      "video": "driving_motion.mp4",
+      "force_rate": 0,
+      "force_size": "Disabled",
+      "custom_width": 512,
+      "custom_height": 512,
+      "frame_load_cap": 0,
+      "skip_first_frames": 0,
+      "select_every_nth": 1
+    },
+    "class_type": "VHS_LoadVideo",
+    "_meta": {
+      "title": "Driving Motion Video"
+    }
+  },
+  "15": {
+    "inputs": {
+      "audio": "voiceover.wav"
+    },
+    "class_type": "VHS_LoadAudio",
+    "_meta": {
+      "title": "Driving / Synced Audio Track"
+    }
+  },
+  "20": {
+    "inputs": {
+      "pipeline": [
+        "25",
+        0
+      ],
+      "source_image": [
+        "3",
+        0
+      ],
+      "driving_images": [
+        "10",
+        0
+      ],
+      "relative_motion": true,
+      "lip_normalization": true,
+      "expression_friendly": true,
+      "flag_stitching": true,
+      "flag_eye_retargeting": true,
+      "flag_lip_retargeting": true,
+      "source_max_dim": 1280,
+      "driving_smooth_observation_variance": 0.00003
+    },
+    "class_type": "LivePortraitProcess",
+    "_meta": {
+      "title": "Omni-Modal Motion & Expression Synthesis"
+    }
+  },
+  "25": {
+    "inputs": {
+      "mode": "human",
+      "device": "cuda",
+      "precision": "fp16"
+    },
+    "class_type": "LivePortraitLoadCropperAndModels",
+    "_meta": {
+      "title": "LivePortrait / MiniMax Model Loader"
+    }
+  },
+  "30": {
+    "inputs": {
+      "images": [
+        "20",
+        0
+      ],
+      "audio": [
+        "15",
+        0
+      ],
+      "frame_rate": 30,
+      "loop_count": 0,
+      "filename_prefix": "Kanshu_OmniModal_Master",
+      "format": "video/h264-mp4",
+      "pix_fmt": "yuv420p",
+      "crf": 18,
+      "save_output": true
+    },
+    "class_type": "VHS_VideoCombine",
+    "_meta": {
+      "title": "Combine Synced Omni-Modal MP4 Video"
+    }
+  }
+}

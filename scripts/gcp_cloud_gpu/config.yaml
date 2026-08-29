@@ -1,0 +1,40 @@
+# GCP Spot GPU Video Render Configuration
+gcp:
+  project_id: "kanshu-492206"
+  zone: "us-central1-a"               # Primary zone (L4 Spot available)
+  fallback_zones:                     # Fallback zones if spot capacity unavailable
+    - "us-central1-b"
+    - "us-east4-a"
+    - "us-west1-b"
+    - "europe-west4-a"
+  instance_name: "kanshu-l4-spot-render"
+  machine_type: "g2-standard-8"       # 8 vCPU, 32GB RAM, 1x NVIDIA L4 (24GB VRAM)
+  accelerator_type: "nvidia-l4"
+  accelerator_count: 1
+  boot_disk_size_gb: 150
+  boot_disk_type: "pd-balanced"
+  provisioning_model: "SPOT"
+  preemptible: true
+
+comfyui:
+  host: "127.0.0.1"
+  port: 8188
+  use_ssh_tunnel: true                # Automatically creates secure SSH tunnel over gcloud
+  health_check_retries: 60            # Number of health check attempts (1 per sec)
+  health_check_interval: 2.0          # Seconds between health checks
+  connection_timeout: 300             # Max seconds to wait for ComfyUI to become healthy
+
+watchdog:
+  idle_timeout_seconds: 300           # VM internal watchdog auto-shuts down if idle for 5 mins
+  gpu_idle_utilization_threshold: 5   # Max GPU % considered idle
+  check_interval_seconds: 30
+
+render:
+  default_workflow: "workflows/omni_modal_h3_template.json"
+  output_dir: "./renders"
+  cost_per_hour_usd: 0.28            # Spot L4 instance approx hourly rate ($0.0047/min)
+
+budget:
+  max_monthly_budget_usd: 8.00       # HARD CAP: Aborts any render if monthly spend reaches $8.00 USD
+  ledger_file: "cost_ledger.json"    # Persistent record of all session costs and durations
+
