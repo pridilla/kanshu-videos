@@ -374,6 +374,7 @@ class ComfyUIClient:
             payload = {"prompt": prompt_graph, "client_id": self.client_id}
             r = self.session.post(queue_url, json=payload, timeout=30)
             if r.status_code != 200:
+                log_error(f"POST /prompt failed: {r.status_code} - {r.text}")
                 raise RuntimeError(f"Failed to queue prompt: {r.status_code} - {r.text}")
             
             prompt_res = r.json()
@@ -432,7 +433,6 @@ class ComfyUIClient:
                             log_error(f"Inference execution error: {err_details}")
                             raise RuntimeError(f"ComfyUI Execution Error: {err_details}")
 
-
             # 3. Retrieve rendered artifact
             if not output_filenames:
                 # Query history as fallback
@@ -465,6 +465,7 @@ class ComfyUIClient:
 
             log_success(f"Master MP4 saved to: [bold green]{out_p}[/bold green] ({out_p.stat().st_size / (1024*1024):.2f} MB)")
             return str(out_p)
+
 
 
 def load_config(config_path: Optional[str] = None) -> Dict[str, Any]:
