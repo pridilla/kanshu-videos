@@ -286,8 +286,9 @@ class GCPManager:
         log_error(f"Error stopping instance: {res.stderr}")
         return False
 
-    def open_ssh_tunnel(self, local_port: int = 8188, remote_port: int = 8188) -> bool:
+    def open_ssh_tunnel(self, local_port: int = 8188, remote_port: int = 8188, max_attempts: int = 15) -> bool:
         log_info(f"Establishing encrypted SSH port forward (localhost:{local_port} -> VM:{remote_port})...")
+        self.close_tunnel()
         cmd = [
             "gcloud", "compute", "ssh", self.instance_name,
             "--zone", self.zone,
@@ -298,10 +299,13 @@ class GCPManager:
             cmd.extend(["--project", self.project_id])
         cmd.extend(["--", "-N", "-f", "-L", f"{local_port}:localhost:{remote_port}", "-o", "StrictHostKeyChecking=no"])
 
-        res = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, check=False)
-        if res.returncode == 0:
-            log_success("SSH Tunnel established.")
-            return True
+        for attempt in range(1, max_attempts + 1):
+            res = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, check=False)
+            if res.returncode == 0:
+                log_success("SSH Tunnel established.")
+                return True
+            time.sleep(2)
+
         log_warn(f"SSH Tunnel warning/info: {res.stderr}")
         return True
 
