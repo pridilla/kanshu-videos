@@ -34,10 +34,62 @@
       "title": "Driving / Synced Audio Track"
     }
   },
+  "24": {
+    "inputs": {
+      "onnx_device": "CUDA",
+      "keep_model_loaded": true,
+      "detection_threshold": 0.5
+    },
+    "class_type": "LivePortraitLoadCropper",
+    "_meta": {
+      "title": "LivePortrait Cropper Loader"
+    }
+  },
+  "25": {
+    "inputs": {
+      "mode": "human",
+      "precision": "fp16"
+    },
+    "class_type": "DownloadAndLoadLivePortraitModels",
+    "_meta": {
+      "title": "LivePortrait / MiniMax Model Loader"
+    }
+  },
+  "26": {
+    "inputs": {
+      "pipeline": [
+        "25",
+        0
+      ],
+      "cropper": [
+        "24",
+        0
+      ],
+      "source_image": [
+        "3",
+        0
+      ],
+      "dsize": 512,
+      "scale": 2.3,
+      "vx_ratio": 0.0,
+      "vy_ratio": -0.125,
+      "face_index": 0,
+      "face_index_order": "large-small",
+      "rotate": true
+    },
+    "class_type": "LivePortraitCropper",
+    "_meta": {
+      "title": "LivePortrait Face Cropper"
+    }
+  },
   "20": {
     "inputs": {
       "pipeline": [
         "25",
+        0
+      ],
+      "crop_info": [
+        "26",
         0
       ],
       "source_image": [
@@ -48,29 +100,19 @@
         "10",
         0
       ],
-      "relative_motion": true,
-      "lip_normalization": true,
+      "lip_zero": false,
+      "lip_zero_threshold": 0.03,
+      "stitching": true,
+      "delta_multiplier": 1.0,
+      "mismatch_method": "constant",
+      "relative_motion_mode": "relative",
+      "driving_smooth_observation_variance": 0.00003,
       "expression_friendly": true,
-      "flag_stitching": true,
-      "flag_eye_retargeting": true,
-      "flag_lip_retargeting": true,
-      "source_max_dim": 1280,
-      "driving_smooth_observation_variance": 0.00003
+      "expression_friendly_multiplier": 1.0
     },
     "class_type": "LivePortraitProcess",
     "_meta": {
       "title": "Omni-Modal Motion & Expression Synthesis"
-    }
-  },
-  "25": {
-    "inputs": {
-      "mode": "human",
-      "device": "cuda",
-      "precision": "fp16"
-    },
-    "class_type": "LivePortraitLoadCropperAndModels",
-    "_meta": {
-      "title": "LivePortrait / MiniMax Model Loader"
     }
   },
   "30": {

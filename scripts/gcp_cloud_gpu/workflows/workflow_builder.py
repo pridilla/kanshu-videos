@@ -52,10 +52,9 @@ def build_omni_modal_prompt(
 
         # 4. Omni-modal processor (LivePortrait / MiniMax)
         elif class_type in ("LivePortraitProcess", "OmniModalProcess", "MiniMaxH3Process"):
-            inputs["relative_motion"] = relative_motion
-            inputs["flag_stitching"] = flag_stitching
-            inputs["flag_eye_retargeting"] = flag_eye_retargeting
-            inputs["flag_lip_retargeting"] = flag_lip_retargeting
+            inputs["stitching"] = flag_stitching
+            inputs["relative_motion_mode"] = "relative" if relative_motion else "off"
+
 
         # 5. Output Video Combine
         elif class_type in ("VHS_VideoCombine", "SaveAnimatedWEBP", "SaveVideo"):
