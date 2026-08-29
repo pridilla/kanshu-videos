@@ -553,6 +553,7 @@ def run_orchestration(
     if not gcp.start_instance():
         raise RuntimeError("Failed to start Spot VM.")
 
+    final_mp4: Optional[str] = None
     try:
         # 3. Establish SSH Tunnel
         use_tunnel = config.get("comfyui", {}).get("use_ssh_tunnel", True)
@@ -596,33 +597,35 @@ def run_orchestration(
         else:
             log_warn("`--no-stop` was specified: VM left running (Watchdog will shut down after 5m idle).")
 
-    total_seconds = time.time() - start_time
-    total_cost = (total_seconds / 3600.0) * gcp.cost_per_hour
+    if final_mp4 is not None:
+        total_seconds = time.time() - start_time
+        total_cost = (total_seconds / 3600.0) * gcp.cost_per_hour
 
-    # Record spend in persistent ledger
-    ledger.record_render(
-        cost_usd=total_cost,
-        duration_seconds=total_seconds,
-        output_file=final_mp4,
-        spot_vm=gcp.instance_name,
-    )
+        # Record spend in persistent ledger
+        ledger.record_render(
+            cost_usd=total_cost,
+            duration_seconds=total_seconds,
+            output_file=final_mp4,
+            spot_vm=gcp.instance_name,
+        )
 
-    stats = {
-        "output_file": final_mp4,
-        "elapsed_seconds": round(total_seconds, 2),
-        "cost_usd": round(total_cost, 4),
-        "cost_cents": round(total_cost * 100, 2),
-        "spot_instance": gcp.instance_name,
-        "zone": gcp.zone,
-        "monthly_spent_usd": ledger.get_monthly_spent(),
-        "budget_limit_usd": ledger.max_budget,
-    }
+        stats = {
+            "output_file": final_mp4,
+            "elapsed_seconds": round(total_seconds, 2),
+            "cost_usd": round(total_cost, 4),
+            "cost_cents": round(total_cost * 100, 2),
+            "spot_instance": gcp.instance_name,
+            "zone": gcp.zone,
+            "monthly_spent_usd": ledger.get_monthly_spent(),
+            "budget_limit_usd": ledger.max_budget,
+        }
 
-    if console:
-        table = Table(title="Render & Cost Summary", border_style="cyan")
-        table.add_column("Metric", style="bold white")
-        table.add_column("Value", style="green")
-        table.add_row("Master Output", stats["output_file"])
+        if console:
+            table = Table(title="Render & Cost Summary", border_style="cyan")
+            table.add_column("Metric", style="bold white")
+            table.add_column("Value", style="green")
+            table.add_row("Master Output", stats["output_file"])
+
         table.add_row("Total Wall Clock Time", f"{stats['elapsed_seconds']} s ({stats['elapsed_seconds']/60:.2f} min)")
         table.add_row("Spot Hourly Rate", f"${gcp.cost_per_hour:.2f}/hr")
         table.add_row("Calculated Compute Cost", f"${stats['cost_usd']:.4f} ({stats['cost_cents']}¢ / video)")
