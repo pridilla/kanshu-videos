@@ -397,17 +397,19 @@ class ComfyUIClient:
 
                     elif msg_type == "execution_start":
                         if data.get("prompt_id") == prompt_id:
-                            log_info("Execution started on GPU...")
+                            log_info("🚀 Execution started on GPU...")
 
                     elif msg_type == "executing":
                         node = data.get("node")
+                        msg_prompt_id = data.get("prompt_id")
                         if node is None:
-                            # Execution finished
-                            log_success("All workflow nodes finished executing!")
-                            break
+                            if msg_prompt_id == prompt_id:
+                                log_success("All workflow nodes finished executing!")
+                                break
                         else:
-                            node_title = prompt_graph.get(str(node), {}).get("_meta", {}).get("title", f"Node {node}")
-                            log_info(f"⚡ Executing: [bold]{node_title}[/bold] (Node #{node})")
+                            if msg_prompt_id == prompt_id:
+                                node_title = prompt_graph.get(str(node), {}).get("_meta", {}).get("title", f"Node {node}")
+                                log_info(f"⚡ Executing: [bold]{node_title}[/bold] (Node #{node})")
 
                     elif msg_type == "progress":
                         val = data.get("value", 0)
@@ -425,9 +427,11 @@ class ComfyUIClient:
                                         output_filenames.append(item.get("filename"))
 
                     elif msg_type == "execution_error":
-                        err_details = data.get("exception_message", "Unknown error")
-                        log_error(f"Inference execution error: {err_details}")
-                        raise RuntimeError(f"ComfyUI Execution Error: {err_details}")
+                        if data.get("prompt_id") == prompt_id:
+                            err_details = data.get("exception_message", "Unknown error")
+                            log_error(f"Inference execution error: {err_details}")
+                            raise RuntimeError(f"ComfyUI Execution Error: {err_details}")
+
 
             # 3. Retrieve rendered artifact
             if not output_filenames:
