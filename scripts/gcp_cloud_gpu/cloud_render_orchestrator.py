@@ -33,46 +33,53 @@ from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
 try:
+    import requests
+except ImportError:
+    requests = None
+
+try:
     import yaml
 except ImportError:
     yaml = None
 
+
 # Optional rich formatting
 try:
     from rich.console import Console
+    from rich.markup import escape
     from rich.panel import Panel
     from rich.progress import BarColumn, Progress, SpinnerColumn, TextColumn, TimeElapsedColumn
     from rich.table import Table
     console = Console()
 except ImportError:
     console = None
-
+    escape = str
 
 
 def log_info(msg: str) -> None:
     if console:
-        console.print(f"[bold cyan]ℹ [INFO][/bold cyan] {msg}")
+        console.print(f"[bold cyan]ℹ [INFO][/bold cyan] {escape(str(msg))}")
     else:
         print(f"[INFO] {msg}")
 
 
 def log_success(msg: str) -> None:
     if console:
-        console.print(f"[bold green]✔ [SUCCESS][/bold green] {msg}")
+        console.print(f"[bold green]✔ [SUCCESS][/bold green] {escape(str(msg))}")
     else:
         print(f"[SUCCESS] {msg}")
 
 
 def log_warn(msg: str) -> None:
     if console:
-        console.print(f"[bold yellow]⚠ [WARN][/bold yellow] {msg}")
+        console.print(f"[bold yellow]⚠ [WARN][/bold yellow] {escape(str(msg))}")
     else:
         print(f"[WARN] {msg}")
 
 
 def log_error(msg: str) -> None:
     if console:
-        console.print(f"[bold red]✖ [ERROR][/bold red] {msg}")
+        console.print(f"[bold red]✖ [ERROR][/bold red] {escape(str(msg))}")
     else:
         print(f"[ERROR] {msg}")
 
@@ -224,14 +231,12 @@ class GCPManager:
             f"--accelerator=type={self.accelerator_type},count={self.accelerator_count}",
             "--provisioning-model=SPOT",
             "--instance-termination-action=STOP",
-            f"--boot-disk-size={self.boot_disk_size}GB",
-            f"--boot-disk-type={self.boot_disk_type}",
-            "--image-family=ubuntu-2204-lts",
-            "--image-project=ubuntu-os-cloud",
+            "--disk=name=kanshu-render-boot-disk,boot=yes,auto-delete=no",
             "--maintenance-policy=TERMINATE",
             "--scopes=https://www.googleapis.com/auth/cloud-platform",
             "--tags=http-server,https-server,comfyui-server",
         ]
+
 
         if startup_script_path.exists():
             cmd.append(f"--metadata-from-file=startup-script={startup_script_path}")
@@ -286,7 +291,9 @@ class GCPManager:
         cmd = [
             "gcloud", "compute", "ssh", self.instance_name,
             "--zone", self.zone,
+            "--ssh-key-file=" + os.path.expanduser("~/.ssh/google_compute_engine"),
         ]
+
         if self.project_id:
             cmd.extend(["--project", self.project_id])
         cmd.extend(["--", "-N", "-f", "-L", f"{local_port}:localhost:{remote_port}", "-o", "StrictHostKeyChecking=no"])
@@ -316,12 +323,14 @@ class ComfyUIClient:
         self.base_url = base_url.rstrip("/")
         self.ws_url = self.base_url.replace("http://", "ws://").replace("https://", "wss://") + "/ws"
         self.client_id = str(uuid.uuid4())
+        self.session = requests.Session()
+        self.session.trust_env = False
 
     def wait_for_health(self, max_retries: int = 60, interval: float = 2.0) -> bool:
         log_info(f"Probing ComfyUI health at {self.base_url}/system_stats...")
         for attempt in range(1, max_retries + 1):
             try:
-                r = requests.get(f"{self.base_url}/system_stats", timeout=3)
+                r = self.session.get(f"{self.base_url}/system_stats", timeout=3)
                 if r.status_code == 200:
                     data = r.json()
                     devices = data.get("devices", [])
@@ -335,6 +344,7 @@ class ComfyUIClient:
         log_error("Timed out waiting for ComfyUI endpoint to become ready.")
         return False
 
+
     def upload_file(self, file_path: str, subfolder: str = "", file_type: str = "input") -> str:
         p = Path(file_path).resolve()
         if not p.exists():
@@ -345,7 +355,7 @@ class ComfyUIClient:
         with open(p, "rb") as f:
             files = {"image": (p.name, f, "application/octet-stream")}
             data = {"subfolder": subfolder, "type": file_type, "overwrite": "true"}
-            r = requests.post(url, files=files, data=data, timeout=120)
+            r = self.session.post(url, files=files, data=data, timeout=120)
             if r.status_code != 200:
                 raise RuntimeError(f"Upload failed: {r.status_code} - {r.text}")
             resp_data = r.json()
@@ -362,7 +372,7 @@ class ComfyUIClient:
             # 2. Queue prompt
             queue_url = f"{self.base_url}/prompt"
             payload = {"prompt": prompt_graph, "client_id": self.client_id}
-            r = requests.post(queue_url, json=payload, timeout=30)
+            r = self.session.post(queue_url, json=payload, timeout=30)
             if r.status_code != 200:
                 raise RuntimeError(f"Failed to queue prompt: {r.status_code} - {r.text}")
             
@@ -422,7 +432,7 @@ class ComfyUIClient:
             # 3. Retrieve rendered artifact
             if not output_filenames:
                 # Query history as fallback
-                hist_r = requests.get(f"{self.base_url}/history/{prompt_id}")
+                hist_r = self.session.get(f"{self.base_url}/history/{prompt_id}")
                 if hist_r.status_code == 200:
                     hist_data = hist_r.json().get(prompt_id, {})
                     outputs = hist_data.get("outputs", {})
@@ -439,7 +449,7 @@ class ComfyUIClient:
             log_info(f"Downloading master video artifact: '{target_filename}'...")
 
             view_url = f"{self.base_url}/view?filename={urllib.parse.quote(target_filename)}&type=output"
-            v_resp = requests.get(view_url, stream=True, timeout=120)
+            v_resp = self.session.get(view_url, stream=True, timeout=120)
             if v_resp.status_code != 200:
                 raise RuntimeError(f"Failed to download video: {v_resp.status_code}")
 
@@ -682,6 +692,8 @@ def main():
         )
     except Exception as e:
         log_error(f"Orchestration failed: {e}")
+        import traceback
+        traceback.print_exc()
         # Always attempt clean shutdown on crash unless told otherwise
         if not args.no_stop and gcp.get_instance_status() == "RUNNING":
             log_warn("Cleaning up and stopping Spot VM after error...")
