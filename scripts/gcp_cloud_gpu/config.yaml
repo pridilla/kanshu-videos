@@ -7,11 +7,11 @@ gcp:
     - "us-east4-a"
     - "us-west1-b"
     - "europe-west4-a"
-  instance_name: "kanshu-l4-spot-render"
-  machine_type: "g2-standard-8"       # 8 vCPU, 32GB RAM, 1x NVIDIA L4 (24GB VRAM)
-  accelerator_type: "nvidia-l4"
+  instance_name: "kanshu-a100-spot-render"
+  machine_type: "a2-highgpu-1g"       # 12 vCPU, 85GB RAM, 1x NVIDIA A100 (40GB VRAM)
+  accelerator_type: "nvidia-tesla-a100"
   accelerator_count: 1
-  boot_disk_size_gb: 150
+  boot_disk_size_gb: 200
   boot_disk_type: "pd-balanced"
   provisioning_model: "SPOT"
   preemptible: true
@@ -32,7 +32,7 @@ watchdog:
 render:
   default_workflow: "workflows/omni_modal_h3_template.json"
   output_dir: "./renders"
-  cost_per_hour_usd: 0.28            # Spot L4 instance approx hourly rate ($0.0047/min)
+  cost_per_hour_usd: 0.87            # Spot A100 instance approx hourly rate ($0.0145/min)
 
 budget:
   max_monthly_budget_usd: 8.00       # HARD CAP: Aborts any render if monthly spend reaches $8.00 USD

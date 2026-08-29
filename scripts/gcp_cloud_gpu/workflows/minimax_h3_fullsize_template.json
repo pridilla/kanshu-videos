@@ -2,7 +2,7 @@
   "1": {
     "inputs": {
       "unet_name": "minimax_h3_ref2va_pruned_fp8_scaled.safetensors",
-      "weight_dtype": "fp8_e4m3fn"
+      "weight_dtype": "default"
     },
     "class_type": "UNETLoader",
     "_meta": {

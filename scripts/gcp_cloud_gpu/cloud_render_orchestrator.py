@@ -176,13 +176,13 @@ class GCPManager:
         self.project_id = self.gcp_cfg.get("project_id", "")
         self.zone = self.gcp_cfg.get("zone", "us-central1-a")
         self.fallback_zones = self.gcp_cfg.get("fallback_zones", [])
-        self.instance_name = self.gcp_cfg.get("instance_name", "kanshu-l4-spot-render")
-        self.machine_type = self.gcp_cfg.get("machine_type", "g2-standard-8")
-        self.accelerator_type = self.gcp_cfg.get("accelerator_type", "nvidia-l4")
+        self.instance_name = self.gcp_cfg.get("instance_name", "kanshu-a100-spot-render")
+        self.machine_type = self.gcp_cfg.get("machine_type", "a2-highgpu-1g")
+        self.accelerator_type = self.gcp_cfg.get("accelerator_type", "nvidia-tesla-a100")
         self.accelerator_count = self.gcp_cfg.get("accelerator_count", 1)
-        self.boot_disk_size = self.gcp_cfg.get("boot_disk_size_gb", 150)
+        self.boot_disk_size = self.gcp_cfg.get("boot_disk_size_gb", 200)
         self.boot_disk_type = self.gcp_cfg.get("boot_disk_type", "pd-balanced")
-        self.cost_per_hour = self.config.get("render", {}).get("cost_per_hour_usd", 0.28)
+        self.cost_per_hour = self.config.get("render", {}).get("cost_per_hour_usd", 0.87)
         self.ssh_tunnel_proc: Optional[subprocess.Popen] = None
         self._check_gcloud()
 
