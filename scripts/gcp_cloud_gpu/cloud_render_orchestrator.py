@@ -533,7 +533,7 @@ def run_orchestration(
     auto_create: bool = False,
     no_stop: bool = False,
     custom_workflow: Optional[str] = None,
-    fps: int = 30,
+    fps: Optional[int] = None,
     crf: int = 18,
 ) -> Dict[str, Any]:
     start_time = time.time()
@@ -665,7 +665,7 @@ def main():
     parser.add_argument("--create-if-missing", action="store_true", help="Auto-create Spot VM if not found")
     parser.add_argument("--no-stop", action="store_true", help="Do not stop VM after rendering (defaults to auto-stopping)")
     parser.add_argument("--workflow", help="Path to custom ComfyUI workflow JSON")
-    parser.add_argument("--fps", type=int, default=30, help="Output video frame rate (default: 30)")
+    parser.add_argument("--fps", type=int, default=None, help="Output video frame rate (defaults to workflow template)")
     parser.add_argument("--crf", type=int, default=18, help="H.264 CRF quality level (default: 18 - visually lossless)")
     parser.add_argument("--start", action="store_true", help="Start the Spot VM only")
     parser.add_argument("--stop", action="store_true", help="Stop the Spot VM only")

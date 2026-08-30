@@ -63,7 +63,8 @@ def build_omni_modal_prompt(
 
         # 5. Output Video Combine
         elif class_type in ("VHS_VideoCombine", "SaveAnimatedWEBP", "SaveVideo"):
-            inputs["frame_rate"] = fps
+            if fps is not None:
+                inputs["frame_rate"] = fps
             inputs["crf"] = crf
             inputs["filename_prefix"] = output_prefix
             if not audio_filename and "audio" in inputs:
