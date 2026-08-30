@@ -588,7 +588,7 @@ def run_orchestration(
 
         # 5. Ingest Assets
         up_img = client.upload_file(image_path)
-        up_vid = client.upload_file(video_path)
+        up_vid = client.upload_file(video_path) if video_path else None
         up_aud = client.upload_file(audio_path) if audio_path else None
 
         # 6. Build Prompt Graph
@@ -695,8 +695,8 @@ def main():
         gcp.stop_instance()
         return
 
-    if not args.image or not args.video:
-        parser.error("Both `--image` (-i) and `--video` (-v) are required for rendering.")
+    if not args.image:
+        parser.error("`--image` (-i) is required for rendering.")
 
     try:
         run_orchestration(

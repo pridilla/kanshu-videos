@@ -43,7 +43,8 @@ def build_omni_modal_prompt(
 
         # 2. Driving video loader
         elif class_type in ("VHS_LoadVideo", "LoadVideo", "VHS_LoadVideoPath"):
-            inputs["video"] = video_filename
+            if video_filename:
+                inputs["video"] = video_filename
 
         # 3. Audio loader
         elif class_type in ("VHS_LoadAudio", "LoadAudio", "VHS_LoadAudioUpload"):
