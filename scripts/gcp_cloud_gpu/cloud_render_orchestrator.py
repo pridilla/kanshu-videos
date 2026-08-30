@@ -176,7 +176,7 @@ class GCPManager:
         self.project_id = self.gcp_cfg.get("project_id", "")
         self.zone = self.gcp_cfg.get("zone", "us-central1-a")
         self.fallback_zones = self.gcp_cfg.get("fallback_zones", [])
-        self.instance_name = self.gcp_cfg.get("instance_name", "kanshu-a100-spot-render")
+        self.instance_name = self.gcp_cfg.get("instance_name", "kanshu-l4-spot-render")
         self.machine_type = self.gcp_cfg.get("machine_type", "a2-highgpu-1g")
         self.accelerator_type = self.gcp_cfg.get("accelerator_type", "nvidia-tesla-a100")
         self.accelerator_count = self.gcp_cfg.get("accelerator_count", 1)
@@ -228,14 +228,15 @@ class GCPManager:
             "compute", "instances", "create", self.instance_name,
             "--zone", target_zone,
             "--machine-type", self.machine_type,
-            f"--accelerator=type={self.accelerator_type},count={self.accelerator_count}",
-            "--provisioning-model=SPOT",
+            "--provisioning-model", "SPOT",
             "--instance-termination-action=STOP",
             "--disk=name=kanshu-render-boot-disk,boot=yes,auto-delete=no",
             "--maintenance-policy=TERMINATE",
             "--scopes=https://www.googleapis.com/auth/cloud-platform",
             "--tags=http-server,https-server,comfyui-server",
         ]
+        if not self.machine_type.startswith("g2-") and self.accelerator_type:
+            cmd.append(f"--accelerator=type={self.accelerator_type},count={self.accelerator_count}")
 
 
         if startup_script_path.exists():

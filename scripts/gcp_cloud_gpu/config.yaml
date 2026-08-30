@@ -7,9 +7,9 @@ gcp:
     - "us-east4-a"
     - "us-west1-b"
     - "europe-west4-a"
-  instance_name: "kanshu-a100-spot-render"
-  machine_type: "a2-highgpu-1g"       # 12 vCPU, 85GB RAM, 1x NVIDIA A100 (40GB VRAM)
-  accelerator_type: "nvidia-tesla-a100"
+  instance_name: "kanshu-l4-spot-render"
+  machine_type: "g2-standard-8"
+  accelerator_type: "nvidia-l4"
   accelerator_count: 1
   boot_disk_size_gb: 200
   boot_disk_type: "pd-balanced"
