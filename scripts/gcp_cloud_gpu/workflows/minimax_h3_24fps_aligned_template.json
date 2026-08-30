@@ -1,0 +1,300 @@
+{
+  "1": {
+    "inputs": {
+      "unet_name": "minimax_h3_ref2va_pruned_fp8_scaled.safetensors",
+      "weight_dtype": "default"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "MiniMax H3 Diffusion Model Loader (FP8)"
+    }
+  },
+  "4": {
+    "inputs": {
+      "model": [
+        "1",
+        0
+      ],
+      "shift_video": 8.0,
+      "shift_audio": 3.0
+    },
+    "class_type": "MiniMaxH3SigmaShift",
+    "_meta": {
+      "title": "MiniMax H3 Sigma Shift (Clean 8.0)"
+    }
+  },
+  "5": {
+    "inputs": {
+      "clip_name": "qwen3vl_32b_minimax_h3_int8_convrot.safetensors",
+      "type": "minimax",
+      "device": "cpu"
+    },
+    "class_type": "CLIPLoader",
+    "_meta": {
+      "title": "Qwen3-VL 32B Multimodal Encoder (INT8 CPU Offload)"
+    }
+  },
+  "6": {
+    "inputs": {
+      "vae_name": "minimax_h3_video_vae_fp16.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "MiniMax Video VAE Loader"
+    }
+  },
+  "7": {
+    "inputs": {
+      "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "MiniMax Audio VAE Loader"
+    }
+  },
+  "10": {
+    "inputs": {
+      "image": "target_host_2.jpeg",
+      "upload": "image"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "Target Portrait Character Image"
+    }
+  },
+  "11": {
+    "inputs": {
+      "video": "liveportrait_hook_24fps_243frames.mp4",
+      "force_rate": 24,
+      "force_size": "Custom",
+      "custom_width": 480,
+      "custom_height": 864,
+      "frame_load_cap": 243,
+      "skip_first_frames": 0,
+      "select_every_nth": 1
+    },
+    "class_type": "VHS_LoadVideo",
+    "_meta": {
+      "title": "Driving Motion Reference Video (24 FPS)"
+    }
+  },
+  "12": {
+    "inputs": {
+      "audio": "converted_host_voice_24fps_aligned.wav"
+    },
+    "class_type": "VHS_LoadAudioUpload",
+    "_meta": {
+      "title": "Driving Voiceover Audio Track (32kHz / 24 FPS Grid)"
+    }
+  },
+  "20": {
+    "inputs": {
+      "clip": [
+        "5",
+        0
+      ],
+      "vae": [
+        "6",
+        0
+      ],
+      "audio_vae": [
+        "7",
+        0
+      ],
+      "prompt": "subject_definitions: <Subject 1> is the young East Asian Chinese woman presenter shown in <Picture 1>, featuring her clean short black chin-length bob hairstyle, Asian facial features, dark eyes, fair smooth complexion, and textured white knit top.\n\nsummary: [reference generation] <Subject 1> delivers a spoken presentation directly to camera in a modern room.\n\nretention_analysis:\n<Picture 1> (face, eyes, hairline, skin tone, white knit top): fully_preserved.\n<Audio 1> (voiceover speech, vocal phonemes, dialogue delivery): fully_copy.\n\ndetailed_description: [Shot 1] Live-action, cinematic medium-close shot frames <Subject 1> seated in a bright modern room. Looking directly at the camera with confident eye contact, locked tripod camera. Her mouth opening, lip movements, and speech articulation are strictly and continuously synchronized 1:1 with the spoken voice from <Audio 1>, maintaining natural head tilt, micro-expressions, and eye blinks throughout.\n\noverall_soundscape: Clean room tone ambience.\n\nnon_diegetic_music: None.",
+      "width": 480,
+      "height": 864,
+      "length": 243,
+      "ref_image_size": "match",
+      "ref_images": {
+        "ref_image_0": [
+          "10",
+          0
+        ]
+      },
+      "ref_videos": {
+        "ref_video_0": [
+          "11",
+          0
+        ]
+      },
+      "ref_audios": {
+        "ref_audio_0": [
+          "12",
+          0
+        ]
+      },
+      "ref_video_audios": {
+        "ref_video_audio_0": [
+          "12",
+          0
+        ]
+      }
+    },
+    "class_type": "MiniMaxH3ReferenceToVideo",
+    "_meta": {
+      "title": "MiniMax H3 Omni-Modal Reference Conditioning (243 Frames / 24 FPS)"
+    }
+  },
+  "13": {
+    "inputs": {
+      "audio_vae": [
+        "7",
+        0
+      ],
+      "audio": [
+        "12",
+        0
+      ],
+      "fit_mode": "crop_or_pad_silence",
+      "target_av": [
+        "20",
+        1
+      ]
+    },
+    "class_type": "MiniMaxH3LatentLabAudioEncode",
+    "_meta": {
+      "title": "MiniMax H3 Encode Audio Stream"
+    }
+  },
+  "14": {
+    "inputs": {
+      "vae": [
+        "6",
+        0
+      ],
+      "frames": [
+        "11",
+        0
+      ],
+      "frame_fit": "crop_or_pad_last",
+      "resize_mode": "center_crop",
+      "target_av": [
+        "20",
+        1
+      ]
+    },
+    "class_type": "MiniMaxH3LatentLabVideoEncode",
+    "_meta": {
+      "title": "MiniMax H3 Encode Video Stream"
+    }
+  },
+  "15": {
+    "inputs": {
+      "video_latent": [
+        "14",
+        0
+      ],
+      "audio_latent": [
+        "13",
+        0
+      ]
+    },
+    "class_type": "MiniMaxH3LatentLabPackAV",
+    "_meta": {
+      "title": "MiniMax H3 Pack AV Latents"
+    }
+  },
+  "25": {
+    "inputs": {
+      "conditioning": [
+        "20",
+        0
+      ]
+    },
+    "class_type": "ConditioningZeroOut",
+    "_meta": {
+      "title": "Negative Conditioning (Zero Out)"
+    }
+  },
+  "28": {
+    "inputs": {
+      "av_latent": [
+        "15",
+        0
+      ],
+      "audio_latent": [
+        "13",
+        0
+      ],
+      "fit_mode": "crop_pad",
+      "alignment": "start",
+      "video_denoise": 0.45,
+      "audio_denoise": 0.00
+    },
+    "class_type": "MiniMaxH3LatentLabLipSyncSetup",
+    "_meta": {
+      "title": "MiniMax H3 LipSync Latent Setup (Denoise 0.45)"
+    }
+  },
+  "30": {
+    "inputs": {
+      "model": [
+        "4",
+        0
+      ],
+      "seed": 42,
+      "steps": 25,
+      "cfg": 1.0,
+      "sampler_name": "res_multistep",
+      "scheduler": "simple",
+      "denoise": 1.0,
+      "positive": [
+        "20",
+        0
+      ],
+      "negative": [
+        "25",
+        0
+      ],
+      "latent_image": [
+        "28",
+        0
+      ]
+    },
+    "class_type": "KSampler",
+    "_meta": {
+      "title": "MiniMax 25-Step Native Flow Diffusion Sampler"
+    }
+  },
+  "40": {
+    "inputs": {
+      "samples": [
+        "30",
+        0
+      ],
+      "vae": [
+        "6",
+        0
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "Decode Video Frames"
+    }
+  },
+  "50": {
+    "inputs": {
+      "images": [
+        "40",
+        0
+      ],
+      "audio": [
+        "12",
+        0
+      ],
+      "frame_rate": 24,
+      "loop_count": 0,
+      "filename_prefix": "MiniMax_H3_24FPS_Aligned_Master",
+      "format": "video/h264-mp4",
+      "pix_fmt": "yuv420p",
+      "crf": 14,
+      "pingpong": false,
+      "save_output": true
+    },
+    "class_type": "VHS_VideoCombine",
+    "_meta": {
+      "title": "Combine 24 FPS Master Video"
+    }
+  }
+}
