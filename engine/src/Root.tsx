@@ -18,6 +18,9 @@ import dongxiConfig from '../../content/11_etymology_dongxi/config.json';
 import chicuConfig from '../../content/11_etymology_chicu/config.json';
 import daraoConfig from '../../content/12_etymology_darao/config.json';
 import mashangConfig from '../../content/13_etymology_mashang/config.json';
+import jiayouConfig from '../../content/15_etymology_jiayou/config.json';
+import { MaodunMasterComposition, MAODUN_TOTAL_FRAMES } from './scenes/MaodunMasterComposition';
+import { MoyuEpisodeComposition, MOYU_TOTAL_FRAMES } from './scenes/MoyuEpisodeComposition';
 
 // ────────────────────────────────────────────────────────────
 // FONT LOADER GUARD
@@ -53,6 +56,20 @@ const FontLoader: React.FC<{ children: React.ReactNode }> = ({ children }) => {
         font-style: normal;
         font-display: block;
       }
+      @font-face {
+        font-family: 'ZCOOL KuaiLe';
+        src: url('${staticFile('fonts/ZCOOLKuaiLe-Regular.ttf')}') format('truetype');
+        font-weight: 400 900;
+        font-style: normal;
+        font-display: block;
+      }
+      @font-face {
+        font-family: 'Bangers';
+        src: url('${staticFile('fonts/Bangers-Regular.ttf')}') format('truetype');
+        font-weight: 400;
+        font-style: normal;
+        font-display: block;
+      }
     `;
     document.head.appendChild(style);
 
@@ -62,14 +79,20 @@ const FontLoader: React.FC<{ children: React.ReactNode }> = ({ children }) => {
           weight: '100 900',
           style: 'normal',
         });
-        const loaded = await localFingerPaint.load();
-        document.fonts.add(loaded);
+        const localKuaiLe = new FontFace('ZCOOL KuaiLe', `url('${staticFile('fonts/ZCOOLKuaiLe-Regular.ttf')}')`, {
+          weight: '400 900',
+          style: 'normal',
+        });
+        const [loadedFp, loadedKl] = await Promise.all([localFingerPaint.load(), localKuaiLe.load()]);
+        document.fonts.add(loadedFp);
+        document.fonts.add(loadedKl);
 
         await document.fonts.ready;
         await Promise.all([
           document.fonts.load('140px "Finger Paint"', 'CHINESE IS WILD 🔥 JEALOUS EATING VINEGAR BUT WHY EXCUSE ME HITTING MONKEYS'),
           document.fonts.load('900 140px "Finger Paint"', 'CHINESE IS WILD 🔥 JEALOUS EATING VINEGAR BUT WHY EXCUSE ME HITTING MONKEYS'),
-          document.fonts.load('900 250px "Noto Sans SC"', '打扰吃醋东西喜欢开始介绍忘记爱情朋友'),
+          document.fonts.load('900 250px "Noto Sans SC"', '加油打扰吃醋东西喜欢开始介绍忘记爱情朋友'),
+          document.fonts.load('34px "ZCOOL KuaiLe"', '你又在摸鱼哇连水都没有傻瓜不是偷懒休息'),
           document.fonts.load('800 42px "Inter"', 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789'),
           document.fonts.load('700 28px "Roboto"', 'abcdefghijklmnopqrstuvwxyz0123456789'),
         ]);
@@ -117,9 +140,38 @@ export const Root: React.FC = () => {
       const chicuTotalFrames = chicuConfig.lessonDurationInFrames + (chicuConfig.outroDurationInFrames || 0);
       const daraoTotalFrames = daraoConfig.lessonDurationInFrames + (daraoConfig.outroDurationInFrames || 0);
   const mashangTotalFrames = mashangConfig.lessonDurationInFrames;
+  const jiayouTotalFrames = jiayouConfig.lessonDurationInFrames;
 
   return (
     <>
+      {/* Etymology Video #15: 加油 (jiāyóu) Master Composition */}
+      <Composition
+        id="EtymologyJiayou"
+        component={() => (
+          <FontLoader>
+            <EtymologyTemplate {...(jiayouConfig as EtymologyConfig)} />
+          </FontLoader>
+        )}
+        durationInFrames={jiayouTotalFrames}
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+
+      {/* Etymology Video #14: 矛盾 (máodùn) Master Composition */}
+      <Composition
+        id="MaodunMaster"
+        component={() => (
+          <FontLoader>
+            <MaodunMasterComposition />
+          </FontLoader>
+        )}
+        durationInFrames={MAODUN_TOTAL_FRAMES}
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+
       {/* Etymology Video Template Composition (Video #13: 马上) */}
       <Composition
         id="EtymologyMashang"
@@ -272,6 +324,20 @@ export const Root: React.FC = () => {
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
+      />
+
+      {/* Moyu Episode Anime Dialogue Composition */}
+      <Composition
+        id="MoyuEpisode"
+        component={() => (
+          <FontLoader>
+            <MoyuEpisodeComposition />
+          </FontLoader>
+        )}
+        durationInFrames={MOYU_TOTAL_FRAMES}
+        fps={24}
+        width={720}
+        height={1280}
       />
 
       {/* Etymology Video Template Composition (Video #4: 帮助) */}

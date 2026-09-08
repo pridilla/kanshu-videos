@@ -1,0 +1,75 @@
+{
+  "transcript": "What if a 2,000-year-old riddle gave us the word for contradiction?",
+  "original_duration": 6.0371875,
+  "cut_in": 0.779,
+  "cut_out": 4.58,
+  "trimmed_duration": 3.801,
+  "words": [
+    {
+      "word": "What",
+      "start": 0.12,
+      "end": 0.221,
+      "duration": 0.101
+    },
+    {
+      "word": "if",
+      "start": 0.26,
+      "end": 0.38,
+      "duration": 0.12
+    },
+    {
+      "word": "a",
+      "start": 0.4,
+      "end": 0.5,
+      "duration": 0.1
+    },
+    {
+      "word": "2,000-year-old",
+      "start": 0.721,
+      "end": 1.441,
+      "duration": 0.72
+    },
+    {
+      "word": "riddle",
+      "start": 1.6,
+      "end": 1.921,
+      "duration": 0.321
+    },
+    {
+      "word": "gave",
+      "start": 2.26,
+      "end": 2.38,
+      "duration": 0.12
+    },
+    {
+      "word": "us",
+      "start": 2.4,
+      "end": 2.5,
+      "duration": 0.1
+    },
+    {
+      "word": "the",
+      "start": 2.54,
+      "end": 2.62,
+      "duration": 0.08
+    },
+    {
+      "word": "word",
+      "start": 2.66,
+      "end": 2.82,
+      "duration": 0.16
+    },
+    {
+      "word": "for",
+      "start": 2.86,
+      "end": 2.98,
+      "duration": 0.12
+    },
+    {
+      "word": "contradiction?",
+      "start": 3.0,
+      "end": 3.621,
+      "duration": 0.621
+    }
+  ]
+}

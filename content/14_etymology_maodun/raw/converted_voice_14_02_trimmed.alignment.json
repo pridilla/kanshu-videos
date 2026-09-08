@@ -1,0 +1,57 @@
+{
+  "transcript": "Mao dun. Mao means spear. Dun means shield.",
+  "original_duration": 6.36225,
+  "cut_in": 0.739,
+  "cut_out": 5.319,
+  "trimmed_duration": 4.58,
+  "words": [
+    {
+      "word": "Mao",
+      "start": 0.12,
+      "end": 0.3,
+      "duration": 0.18
+    },
+    {
+      "word": "dun.",
+      "start": 0.46,
+      "end": 0.64,
+      "duration": 0.18
+    },
+    {
+      "word": "Mao",
+      "start": 1.8,
+      "end": 2.02,
+      "duration": 0.22
+    },
+    {
+      "word": "means",
+      "start": 2.16,
+      "end": 2.28,
+      "duration": 0.12
+    },
+    {
+      "word": "spear.",
+      "start": 2.38,
+      "end": 2.7,
+      "duration": 0.32
+    },
+    {
+      "word": "Dun",
+      "start": 3.12,
+      "end": 3.48,
+      "duration": 0.36
+    },
+    {
+      "word": "means",
+      "start": 3.54,
+      "end": 3.78,
+      "duration": 0.24
+    },
+    {
+      "word": "shield.",
+      "start": 3.94,
+      "end": 4.4,
+      "duration": 0.46
+    }
+  ]
+}

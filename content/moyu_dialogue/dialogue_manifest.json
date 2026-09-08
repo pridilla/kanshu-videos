@@ -1,0 +1,42 @@
+[
+  {
+    "id": "cut1_jia",
+    "speaker": "Jia",
+    "text": "你又在摸鱼？！",
+    "audio_file": "/Users/peterridilla/Documents/fun/kanshu/videos/content/moyu_dialogue/cut1_jia.mp3",
+    "alignment_file": "/Users/peterridilla/Documents/fun/kanshu/videos/content/moyu_dialogue/cut1_jia_alignment.json",
+    "duration": 1.2
+  },
+  {
+    "id": "cut2_maya",
+    "speaker": "Maya",
+    "text": "摸……摸鱼？！我哪有摸鱼！",
+    "audio_file": "/Users/peterridilla/Documents/fun/kanshu/videos/content/moyu_dialogue/cut2_maya.mp3",
+    "alignment_file": "/Users/peterridilla/Documents/fun/kanshu/videos/content/moyu_dialogue/cut2_maya_alignment.json",
+    "duration": 3.04
+  },
+  {
+    "id": "cut3_maya",
+    "speaker": "Maya",
+    "text": "这里连水都没有，哪来的鱼啊？",
+    "audio_file": "/Users/peterridilla/Documents/fun/kanshu/videos/content/moyu_dialogue/cut3_maya.mp3",
+    "alignment_file": "/Users/peterridilla/Documents/fun/kanshu/videos/content/moyu_dialogue/cut3_maya_alignment.json",
+    "duration": 2.88
+  },
+  {
+    "id": "cut4_jia",
+    "speaker": "Jia",
+    "text": "傻瓜，摸鱼的意思是——不认真学习，偷偷偷懒！",
+    "audio_file": "/Users/peterridilla/Documents/fun/kanshu/videos/content/moyu_dialogue/cut4_jia.mp3",
+    "alignment_file": "/Users/peterridilla/Documents/fun/kanshu/videos/content/moyu_dialogue/cut4_jia_alignment.json",
+    "duration": 6.0
+  },
+  {
+    "id": "cut5_maya",
+    "speaker": "Maya",
+    "text": "我……我这不是偷懒！我的大脑在……休息！",
+    "audio_file": "/Users/peterridilla/Documents/fun/kanshu/videos/content/moyu_dialogue/cut5_maya.mp3",
+    "alignment_file": "/Users/peterridilla/Documents/fun/kanshu/videos/content/moyu_dialogue/cut5_maya_alignment.json",
+    "duration": 5.68
+  }
+]

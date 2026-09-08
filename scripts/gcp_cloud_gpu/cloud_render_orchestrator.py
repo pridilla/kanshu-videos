@@ -17,6 +17,15 @@ Lifecycle:
 8. Immediately powers down the VM to minimize costs ($0.01/video).
 ================================================================================
 """
+# /// script
+# requires-python = ">=3.10"
+# dependencies = [
+#     "requests",
+#     "pyyaml",
+#     "rich",
+#     "websockets"
+# ]
+# ///
 
 import argparse
 import asyncio
@@ -176,7 +185,7 @@ class GCPManager:
         self.project_id = self.gcp_cfg.get("project_id", "")
         self.zone = self.gcp_cfg.get("zone", "us-central1-a")
         self.fallback_zones = self.gcp_cfg.get("fallback_zones", [])
-        self.instance_name = self.gcp_cfg.get("instance_name", "kanshu-l4-spot-render")
+        self.instance_name = self.gcp_cfg.get("instance_name", "kanshu-spot-render")
         self.machine_type = self.gcp_cfg.get("machine_type", "a2-highgpu-1g")
         self.accelerator_type = self.gcp_cfg.get("accelerator_type", "nvidia-tesla-a100")
         self.accelerator_count = self.gcp_cfg.get("accelerator_count", 1)
@@ -281,8 +290,15 @@ class GCPManager:
         log_info(f"Stopping Spot VM '{self.instance_name}' to halt compute billing...")
         self.close_tunnel()
         res = self._run_gcloud(["compute", "instances", "stop", self.instance_name, "--zone", self.zone])
+        # Poll to verify TERMINATED state
+        for _ in range(30):
+            st = self.get_instance_status()
+            if st in ["TERMINATED", "STOPPED", "NOT_FOUND"]:
+                log_success(f"Instance '{self.instance_name}' confirmed {st}. Zero compute charges active.")
+                return True
+            time.sleep(2)
         if res.returncode == 0:
-            log_success(f"Instance '{self.instance_name}' stopped. Zero idle compute charges active.")
+            log_success(f"Instance '{self.instance_name}' stop command dispatched.")
             return True
         log_error(f"Error stopping instance: {res.stderr}")
         return False
@@ -313,12 +329,13 @@ class GCPManager:
     def close_tunnel(self) -> None:
         # Kill lingering SSH port forward process on local port
         try:
-            p = subprocess.run(["lsof", "-ti:8188"], stdout=subprocess.PIPE, text=True, check=False)
+            p = subprocess.run(["lsof", "-ti:8188", "-sTCP:LISTEN"], stdout=subprocess.PIPE, text=True, check=False)
             if p.returncode == 0 and p.stdout.strip():
                 for pid in p.stdout.strip().split("\n"):
                     subprocess.run(["kill", "-9", pid], check=False)
         except Exception:
             pass
+
 
 
 class ComfyUIClient:
@@ -602,12 +619,19 @@ def run_orchestration(
             image_filename=up_img,
             video_filename=up_vid,
             audio_filename=up_aud,
+            local_video_path=video_path,
+            local_audio_path=audio_path,
             fps=fps,
             crf=crf,
         )
 
         # 7. Execute & Stream over WebSocket
         final_mp4 = asyncio.run(client.execute_and_stream(prompt_graph, output_path))
+
+    except Exception as e:
+        log_error(f"Orchestration failed: {e}")
+        import traceback
+        traceback.print_exc()
 
     finally:
         # 8. Zero-Waste Shutdown
@@ -616,6 +640,7 @@ def run_orchestration(
         else:
             log_warn("`--no-stop` was specified: VM left running (Watchdog will shut down after 5m idle).")
 
+    stats = {}
     if final_mp4 is not None:
         total_seconds = time.time() - start_time
         total_cost = (total_seconds / 3600.0) * gcp.cost_per_hour
@@ -645,11 +670,11 @@ def run_orchestration(
             table.add_column("Value", style="green")
             table.add_row("Master Output", stats["output_file"])
 
-        table.add_row("Total Wall Clock Time", f"{stats['elapsed_seconds']} s ({stats['elapsed_seconds']/60:.2f} min)")
-        table.add_row("Spot Hourly Rate", f"${gcp.cost_per_hour:.2f}/hr")
-        table.add_row("Calculated Compute Cost", f"${stats['cost_usd']:.4f} ({stats['cost_cents']}¢ / video)")
-        table.add_row("Monthly Spend Ledger", f"${stats['monthly_spent_usd']:.4f} / ${stats['budget_limit_usd']:.2f} USD")
-        console.print(table)
+            table.add_row("Total Wall Clock Time", f"{stats['elapsed_seconds']} s ({stats['elapsed_seconds']/60:.2f} min)")
+            table.add_row("Spot Hourly Rate", f"${gcp.cost_per_hour:.2f}/hr")
+            table.add_row("Calculated Compute Cost", f"${stats['cost_usd']:.4f} ({stats['cost_cents']}¢ / video)")
+            table.add_row("Monthly Spend Ledger", f"${stats['monthly_spent_usd']:.4f} / ${stats['budget_limit_usd']:.2f} USD")
+            console.print(table)
 
     return stats
 

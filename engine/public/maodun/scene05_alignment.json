@@ -1,0 +1,33 @@
+{
+  "transcript": "Follow kanxu.app for more",
+  "original_duration": 3.7333125,
+  "cut_in": 0.519,
+  "cut_out": 2.519,
+  "trimmed_duration": 2.0,
+  "words": [
+    {
+      "word": "Follow",
+      "start": 0.12,
+      "end": 0.581,
+      "duration": 0.461
+    },
+    {
+      "word": "kanxu.app",
+      "start": 0.601,
+      "end": 1.681,
+      "duration": 1.08
+    },
+    {
+      "word": "for",
+      "start": 1.74,
+      "end": 1.86,
+      "duration": 0.12
+    },
+    {
+      "word": "more",
+      "start": 1.9,
+      "end": 2.00,
+      "duration": 0.1
+    }
+  ]
+}

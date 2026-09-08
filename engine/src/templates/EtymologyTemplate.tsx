@@ -131,24 +131,26 @@ const DynamicSmoothSpotlight: React.FC<{
         />
       </svg>
 
-      <div
-        style={{
-          position: 'absolute',
-          top: -(radius - 30),
-          left: '50%',
-          transform: 'translateX(-50%)',
-          color: '#FF6F59',
-          fontSize: 68,
-          fontWeight: 900,
-          filter: 'drop-shadow(0 6px 16px rgba(255, 111, 89, 0.85))',
-          display: 'flex',
-          flexDirection: 'column',
-          alignItems: 'center',
-          transition: 'top 0.45s cubic-bezier(0.16, 1, 0.3, 1)',
-        }}
-      >
-        <span>👇</span>
-      </div>
+      {radius <= 135 && (
+        <div
+          style={{
+            position: 'absolute',
+            top: 10,
+            left: '50%',
+            transform: 'translateX(-50%)',
+            color: '#FF6F59',
+            fontSize: 38,
+            fontWeight: 900,
+            filter: 'drop-shadow(0 4px 10px rgba(255, 111, 89, 0.85))',
+            display: 'flex',
+            flexDirection: 'column',
+            alignItems: 'center',
+            transition: 'top 0.45s cubic-bezier(0.16, 1, 0.3, 1)',
+          }}
+        >
+          <span>👇</span>
+        </div>
+      )}
     </div>
   );
 };
@@ -222,7 +224,31 @@ const OrganicCenterTag: React.FC<{
   enterFrame: number;
   exitFrame: number;
   isDarkMode?: boolean;
-}> = ({ emoji, radical, pinyin, translation, catImages, frame, enterFrame, exitFrame, isDarkMode = false }) => {
+  topPos?: number;
+  catHeight?: number;
+  borderColor?: string;
+  topMountedTag?: boolean;
+  hideTag?: boolean;
+  tagTop?: number;
+  catTop?: number;
+}> = ({
+  emoji,
+  radical,
+  pinyin,
+  translation,
+  catImages,
+  frame,
+  enterFrame,
+  exitFrame,
+  isDarkMode = false,
+  topPos = 775,
+  catHeight = 500,
+  borderColor,
+  topMountedTag = false,
+  hideTag = false,
+  tagTop = 145,
+  catTop = 640,
+}) => {
   const { fps } = useVideoConfig();
 
   const enterSpring = spring({
@@ -255,11 +281,105 @@ const OrganicCenterTag: React.FC<{
 
   if (frame < enterFrame || (frame >= exitFrame && exitSpring >= 0.99)) return null;
 
+  if (topMountedTag) {
+    return (
+      <>
+        {!hideTag && (
+          <div
+            style={{
+              position: 'absolute',
+              top: tagTop,
+              left: '50%',
+              transform: `translateX(calc(-50% + ${currentX}px)) translateY(${driftY}px) rotate(${tiltAngle}deg)`,
+              zIndex: 95,
+              pointerEvents: 'none',
+              whiteSpace: 'nowrap',
+            }}
+          >
+            <div
+              style={{
+                backgroundColor: isDarkMode ? '#1E293B' : '#0F172A',
+                color: '#FFFFFF',
+                padding: '12px 36px',
+                borderRadius: 26,
+                boxShadow: isDarkMode ? '0 20px 50px rgba(0, 0, 0, 0.7)' : '0 16px 40px rgba(15, 23, 42, 0.45)',
+                border: borderColor
+                  ? `2px solid ${borderColor}`
+                  : isDarkMode
+                  ? '2px solid #FF6F59'
+                  : '2px solid rgba(255, 111, 89, 0.5)',
+                display: 'flex',
+                flexDirection: 'column',
+                alignItems: 'center',
+                textAlign: 'center',
+                gap: 4,
+              }}
+            >
+              <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
+                <span style={{ fontSize: 38 }}>{emoji}</span>
+                <span style={{ fontFamily: '"Noto Sans SC", sans-serif', fontSize: 36, fontWeight: 900, color: '#FFFFFF' }}>
+                  {radical}
+                </span>
+                <span style={{ fontFamily: 'Roboto, sans-serif', fontSize: 24, fontWeight: 700, color: '#94A3B8', fontStyle: 'italic' }}>
+                  ({pinyin})
+                </span>
+              </div>
+
+              <div
+                style={{
+                  fontFamily: FONTS.display,
+                  fontSize: 24,
+                  fontWeight: 700,
+                  color: borderColor || '#FF6F59',
+                  textTransform: 'uppercase',
+                  letterSpacing: '0.04em',
+                }}
+              >
+                {translation}
+              </div>
+            </div>
+          </div>
+        )}
+
+        {currentCatSrc && (
+          <div
+            style={{
+              position: 'absolute',
+              top: catTop,
+              left: '50%',
+              transform: `translateX(calc(-50% + ${currentX}px)) translateY(${driftY}px) rotate(${tiltAngle}deg)`,
+              zIndex: 90,
+              pointerEvents: 'none',
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+            }}
+          >
+            <Img
+              src={staticFile(currentCatSrc)}
+              alt="Borderless Transparent Cat Sketch"
+              style={{
+                height: catHeight,
+                width: 'auto',
+                objectFit: 'contain',
+                filter: isDarkMode
+                  ? (borderColor
+                      ? `invert(1) brightness(1.8) drop-shadow(0 0 30px ${borderColor}66)`
+                      : 'invert(1) brightness(1.8) drop-shadow(0 0 30px rgba(255, 255, 255, 0.4))')
+                  : 'drop-shadow(0 14px 28px rgba(15, 23, 42, 0.18))',
+              }}
+            />
+          </div>
+        )}
+      </>
+    );
+  }
+
   return (
     <div
       style={{
         position: 'absolute',
-        top: 775,
+        top: topPos,
         left: '50%',
         transform: `translateX(calc(-50% + ${currentX}px)) translateY(${driftY}px) rotate(${tiltAngle}deg)`,
         display: 'flex',
@@ -278,7 +398,11 @@ const OrganicCenterTag: React.FC<{
           padding: '10px 32px',
           borderRadius: 26,
           boxShadow: isDarkMode ? '0 20px 50px rgba(0, 0, 0, 0.7)' : '0 16px 40px rgba(15, 23, 42, 0.45)',
-          border: isDarkMode ? '2px solid #FF6F59' : '2px solid rgba(255, 111, 89, 0.5)',
+          border: borderColor
+            ? `2px solid ${borderColor}`
+            : isDarkMode
+            ? '2px solid #FF6F59'
+            : '2px solid rgba(255, 111, 89, 0.5)',
           display: 'flex',
           flexDirection: 'column',
           alignItems: 'center',
@@ -296,7 +420,16 @@ const OrganicCenterTag: React.FC<{
           </span>
         </div>
 
-        <div style={{ fontFamily: FONTS.display, fontSize: 24, fontWeight: 700, color: '#FF6F59', textTransform: 'uppercase', letterSpacing: '0.04em' }}>
+        <div
+          style={{
+            fontFamily: FONTS.display,
+            fontSize: 24,
+            fontWeight: 700,
+            color: borderColor || '#FF6F59',
+            textTransform: 'uppercase',
+            letterSpacing: '0.04em',
+          }}
+        >
           {translation}
         </div>
       </div>
@@ -310,15 +443,17 @@ const OrganicCenterTag: React.FC<{
             marginTop: 4,
           }}
         >
-          <img
+          <Img
             src={staticFile(currentCatSrc)}
             alt="Borderless Transparent Cat Sketch"
             style={{
-              height: 500,
+              height: catHeight,
               width: 'auto',
               objectFit: 'contain',
               filter: isDarkMode
-                ? 'invert(1) brightness(1.8) drop-shadow(0 0 30px rgba(255, 255, 255, 0.4))'
+                ? (borderColor
+                    ? `invert(1) brightness(1.8) drop-shadow(0 0 30px ${borderColor}66)`
+                    : 'invert(1) brightness(1.8) drop-shadow(0 0 30px rgba(255, 255, 255, 0.4))')
                 : 'drop-shadow(0 14px 28px rgba(15, 23, 42, 0.18))',
             }}
           />
@@ -349,6 +484,7 @@ export const EtymologyTemplate: React.FC<EtymologyConfig> = ({
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
 
+  const isJiayou = character === '加油';
   const isMashang = character === '马上';
   const isDarao = character === '打扰';
   const isChicu = character === '吃醋';
@@ -373,7 +509,7 @@ export const EtymologyTemplate: React.FC<EtymologyConfig> = ({
   // --- KINETIC HERO HOOK PHASES ---
   const isHeroWordPhase = isMashang
     ? frame < 275
-    : (isXihuan || isDongxi || isChicu || isDarao) && frame < (isDarao ? 68 : 75);
+    : (isXihuan || isDongxi || isChicu || isDarao || isJiayou) && frame < (isDarao ? 68 : 75);
   const isWordChinese = isHeroWordPhase && frame < 28;
   const isWordIs = isHeroWordPhase && frame >= 28 && frame < 43;
   const isWordWild = isHeroWordPhase && frame >= 43;
@@ -453,7 +589,7 @@ export const EtymologyTemplate: React.FC<EtymologyConfig> = ({
     ? Math.sin(relPulseFrame * 0.15) * Math.sin((relPulseFrame / 60) * Math.PI) * 25
     : 0;
 
-  const charSpacing = isKaishi || isXihuan || isDongxi || isChicu || isDarao ? 120 : 150;
+  const charSpacing = isJiayou ? 150 : (isKaishi || isXihuan || isDongxi || isChicu || isDarao ? 120 : 150);
   const bangX =
     interpolate(morph1To2, [0, 1], [-charSpacing - hookFracturePulse, 0]) +
     interpolate(morph2To3, [0, 1], [0, -800]) +
@@ -464,8 +600,9 @@ export const EtymologyTemplate: React.FC<EtymologyConfig> = ({
     interpolate(morph2To3, [0, 1], [0, -800]) +
     interpolate(morph3To4, [0, 1], [0, charSpacing]);
 
-  const bangScale = (1 + interpolate(morph1To2, [0, 1], [0, 0.3]) - interpolate(morph2To3, [0, 1], [0, 0.3]));
-  const zhuScale = (1 + interpolate(morph2To3, [0, 1], [0, 0.3]) - interpolate(morph3To4, [0, 1], [0, 0.3]));
+  const scaleBoost = isJiayou ? 0.12 : 0.3;
+  const bangScale = (1 + interpolate(morph1To2, [0, 1], [0, scaleBoost]) - interpolate(morph2To3, [0, 1], [0, scaleBoost]));
+  const zhuScale = (1 + interpolate(morph2To3, [0, 1], [0, scaleBoost]) - interpolate(morph3To4, [0, 1], [0, scaleBoost]));
 
   const anim = animationTimestamps || {
     screen1: {
@@ -498,6 +635,8 @@ export const EtymologyTemplate: React.FC<EtymologyConfig> = ({
     },
   };
 
+  const scholarStartFrame = anim.screen1?.altarMention?.startFrame ?? 469;
+
   const isScreen2TopBang = isScreen2 && frame >= anim.screen2.topBang.startFrame && frame < anim.screen2.topBang.endFrame;
   const isScreen2BottomJin = isScreen2 && frame >= anim.screen2.bottomJin.startFrame && frame < anim.screen2.bottomJin.endFrame;
   const isScreen2WholeBang = isScreen2 && frame >= anim.screen2.wholeBang.startFrame;
@@ -514,7 +653,24 @@ export const EtymologyTemplate: React.FC<EtymologyConfig> = ({
   let spot2Y = isKaishi || isXihuan ? 240 : isJieshao ? 250 : isWangji ? 210 : isAiqing ? 220 : isPengyou ? 300 : 210;
   let spot2R = isKaishi || isXihuan ? 180 : 120;
 
-  if (isMashang) {
+  if (isJiayou) {
+    if (isScreen2TopBang) {
+      // 力 (left)
+      spot2X = 455;
+      spot2Y = 175;
+      spot2R = 135;
+    } else if (isScreen2BottomJin) {
+      // 口 (right)
+      spot2X = 625;
+      spot2Y = 180;
+      spot2R = 125;
+    } else if (isScreen2WholeBang) {
+      // 加 (whole)
+      spot2X = 540;
+      spot2Y = 170;
+      spot2R = 180;
+    }
+  } else if (isMashang) {
     // 马 is an intact pictograph of a horse (focus on whole character)
     spot2X = 540;
     spot2Y = 160;
@@ -625,7 +781,24 @@ export const EtymologyTemplate: React.FC<EtymologyConfig> = ({
   let spot3Y = isKaishi || isXihuan || isDongxi ? 240 : 300;
   let spot3R = isKaishi || isXihuan || isDongxi ? 180 : 230;
 
-  if (isMashang) {
+  if (isJiayou) {
+    if (isScreen3LeftQie) {
+      // 氵 (left)
+      spot3X = 445;
+      spot3Y = 175;
+      spot3R = 135;
+    } else if (isScreen3RightLi) {
+      // 由 (right)
+      spot3X = 625;
+      spot3Y = 175;
+      spot3R = 135;
+    } else if (isScreen3WholeZhu) {
+      // 油 (whole)
+      spot3X = 540;
+      spot3Y = 170;
+      spot3R = 185;
+    }
+  } else if (isMashang) {
     // 上 is an intact ideograph (focus on whole character)
     spot3X = 540;
     spot3Y = 160;
@@ -751,7 +924,9 @@ export const EtymologyTemplate: React.FC<EtymologyConfig> = ({
   const altarSpring = spring({ frame: Math.max(0, frame - (anim.screen1.altarMention?.startFrame ?? 0)), fps, config: SPRING_BOUNCE });
   const muscleSpring = spring({ frame: Math.max(0, frame - (anim.screen1.muscleMention?.startFrame ?? 0)), fps, config: SPRING_BOUNCE });
 
-  const emojisData = isMashang
+  const emojisData = isJiayou
+    ? []
+    : isMashang
     ? [
         { emoji: '🐎', label: '马 (Horse)', angleOffset: -Math.PI / 4, scale: isMentionedCloth ? interpolate(clothSpring, [0, 1], [0, 1.6]) : 0, active: isMentionedCloth },
         { emoji: '🧗', label: '上 (Mount)', angleOffset: 5 * Math.PI / 4, scale: isMentionedWall ? interpolate(wallSpring, [0, 1], [0, 1.6]) : 0, active: isMentionedWall },
@@ -817,7 +992,7 @@ export const EtymologyTemplate: React.FC<EtymologyConfig> = ({
   let currentBgColor = COLORS.bg;
   let isSceneDark = false;
 
-  if (isDarao || isMashang) {
+  if (isDarao || isMashang || isJiayou) {
     if (isScreen1) {
       currentBgColor = bgDark;
       isSceneDark = true;
@@ -1117,11 +1292,11 @@ export const EtymologyTemplate: React.FC<EtymologyConfig> = ({
                     fontFamily: FONTS.display,
                     fontSize: 140,
                     fontWeight: 900,
-                    color: '#0F172A',
+                    color: (isDarao || isMashang || isJiayou) ? '#FFFFFF' : '#0F172A',
                     letterSpacing: '0.04em',
                     textAlign: 'center',
                     textTransform: 'uppercase',
-                    filter: 'drop-shadow(0 20px 40px rgba(15,23,42,0.3))'
+                    filter: (isDarao || isMashang || isJiayou) ? 'drop-shadow(0 20px 40px rgba(0,0,0,0.8)) drop-shadow(0 0 20px rgba(255,255,255,0.2))' : 'drop-shadow(0 20px 40px rgba(15,23,42,0.3))'
                   }}>
                     CHINESE
                   </div>
@@ -1132,11 +1307,11 @@ export const EtymologyTemplate: React.FC<EtymologyConfig> = ({
                     fontFamily: FONTS.display,
                     fontSize: 140,
                     fontWeight: 900,
-                    color: '#0F172A',
+                    color: (isDarao || isMashang || isJiayou) ? '#FFFFFF' : '#0F172A',
                     letterSpacing: '0.04em',
                     textAlign: 'center',
                     textTransform: 'uppercase',
-                    filter: 'drop-shadow(0 20px 40px rgba(15,23,42,0.3))'
+                    filter: (isDarao || isMashang || isJiayou) ? 'drop-shadow(0 20px 40px rgba(0,0,0,0.8)) drop-shadow(0 0 20px rgba(255,255,255,0.2))' : 'drop-shadow(0 20px 40px rgba(15,23,42,0.3))'
                   }}>
                     IS
                   </div>
@@ -1176,65 +1351,73 @@ export const EtymologyTemplate: React.FC<EtymologyConfig> = ({
           <FloatingParticles count={14} color="#FF6F59" />
 
           {/* TOP HEADER CONTAINER */}
-          <div style={{ marginTop: 240, height: 150, textAlign: 'center', width: '100%', display: 'flex', justifyContent: 'center' }}>
+          <div style={{ marginTop: isJiayou ? 140 : 240, height: isJiayou ? 115 : 150, textAlign: 'center', width: '100%', display: 'flex', justifyContent: 'center' }}>
             {isScreen1 && (
-              <div style={{
-                backgroundColor: '#0F172A',
-                padding: '16px 36px',
-                borderRadius: 24,
-                boxShadow: '0 20px 40px rgba(0,0,0,0.3)',
-                border: '3px solid #FF6F59',
-                transform: `translateY(${interpolate(spring({ frame: Math.max(0, frame - 75), fps, config: SPRING_OVERSHOOT }), [0, 1], [-50, 0])}px)`,
-                display: 'flex',
-                flexDirection: 'column',
-                alignItems: 'center',
-                gap: 6
-              }}>
-                <h1 style={{ fontFamily: FONTS.display, fontSize: 48, color: '#FF6F59', margin: 0, fontWeight: 900, letterSpacing: '0.02em', textTransform: 'uppercase' }}>
-                  {isMashang ? (
-                    frame >= 390 ? 'BUT WHY? 🤔' : 'LITERALLY: ON HORSEBACK 🐎'
-                  ) : isDarao ? (
-                    frame >= 284 ? 'BUT WHY? 🤔' : frame >= 160 ? 'LITERALLY: HITTING MONKEYS 🐒' : 'EXCUSE ME 🐒'
-                  ) : isChicu ? (
-                    frame >= 271 ? 'BUT WHY? 🤔' : frame >= 169 ? 'LITERALLY: EATING VINEGAR 🍶' : 'JEALOUS 😒'
-                  ) : isDongxi ? (
-                    'THINGS 📦'
-                  ) : (
-                    'CHINESE IS WILD 🔥'
-                  )}
-                </h1>
-                <div style={{ fontFamily: FONTS.display, fontSize: 28, color: '#FFFFFF', fontWeight: 700 }}>
-                  {isMashang ? (
-                    frame >= 390 ? (
-                      <span>Why does <span style={{ color: '#FF6F59' }}>{character}</span> mean Immediately?!</span>
+              (isJiayou && frame >= scholarStartFrame) ? null : (
+                <div style={{
+                  backgroundColor: '#0F172A',
+                  padding: isJiayou ? '10px 32px' : '16px 36px',
+                  borderRadius: 24,
+                  boxShadow: '0 20px 40px rgba(0,0,0,0.3)',
+                  border: isJiayou && frame >= scholarStartFrame ? '3px solid #F59E0B' : '3px solid #FF6F59',
+                  transform: `translateY(${interpolate(spring({ frame: Math.max(0, frame - 75), fps, config: SPRING_OVERSHOOT }), [0, 1], [-50, 0])}px)`,
+                  display: 'flex',
+                  flexDirection: 'column',
+                  alignItems: 'center',
+                  alignSelf: 'flex-start',
+                  gap: isJiayou ? 4 : 6,
+                  transition: 'border 0.3s ease',
+                }}>
+                  <h1 style={{ fontFamily: FONTS.display, fontSize: isJiayou ? 38 : 48, color: isJiayou && frame >= scholarStartFrame ? '#F59E0B' : '#FF6F59', margin: 0, fontWeight: 900, letterSpacing: '0.02em', textTransform: 'uppercase', transition: 'color 0.3s ease' }}>
+                    {isMashang ? (
+                      frame >= 390 ? 'BUT WHY? 🤔' : 'LITERALLY: ON HORSEBACK 🐎'
+                    ) : isDarao ? (
+                      frame >= 284 ? 'BUT WHY? 🤔' : frame >= 160 ? 'LITERALLY: HITTING MONKEYS 🐒' : 'EXCUSE ME 🐒'
+                    ) : isChicu ? (
+                      frame >= 271 ? 'BUT WHY? 🤔' : frame >= 169 ? 'LITERALLY: EATING VINEGAR 🍶' : 'JEALOUS 😒'
+                    ) : isDongxi ? (
+                      'THINGS 📦'
+                    ) : isJiayou ? (
+                      'CHINESE IS WILD 🔥'
                     ) : (
-                      <span>Horse (<span style={{ color: '#FF6F59' }}>马</span>) + On Top (<span style={{ color: '#FF6F59' }}>上</span>)</span>
-                    )
-                  ) : isDarao ? (
-                    frame >= 284 ? (
-                      <span>Why does <span style={{ color: '#FF6F59' }}>{character}</span> mean Excuse Me?!</span>
-                    ) : frame >= 160 ? (
-                      <span>Striking (<span style={{ color: '#FF6F59' }}>打</span>) + Monkeys (<span style={{ color: '#FF6F59' }}>扰</span>)</span>
+                      'CHINESE IS WILD 🔥'
+                    )}
+                  </h1>
+                  <div style={{ fontFamily: FONTS.display, fontSize: isJiayou ? 24 : 28, color: '#FFFFFF', fontWeight: 700 }}>
+                    {isMashang ? (
+                      frame >= 390 ? (
+                        <span>Why does <span style={{ color: '#FF6F59' }}>{character}</span> mean Immediately?!</span>
+                      ) : (
+                        <span>Horse (<span style={{ color: '#FF6F59' }}>马</span>) + On Top (<span style={{ color: '#FF6F59' }}>上</span>)</span>
+                      )
+                    ) : isJiayou ? (
+                      <span>Why <span style={{ color: '#FF6F59' }}>{character}</span> = Add Strength + Lamp Fuel!</span>
+                    ) : isDarao ? (
+                      frame >= 284 ? (
+                        <span>Why does <span style={{ color: '#FF6F59' }}>{character}</span> mean Excuse Me?!</span>
+                      ) : frame >= 160 ? (
+                        <span>Striking (<span style={{ color: '#FF6F59' }}>打</span>) + Monkeys (<span style={{ color: '#FF6F59' }}>扰</span>)</span>
+                      ) : (
+                        <span>In Chinese: <span style={{ color: '#FF6F59' }}>{character} (dǎ rǎo)</span></span>
+                      )
+                    ) : isChicu ? (
+                      frame >= 271 ? (
+                        <span>Why does <span style={{ color: '#FF6F59' }}>{character}</span> mean Jealousy?!</span>
+                      ) : frame >= 169 ? (
+                        <span>Eating (<span style={{ color: '#FF6F59' }}>吃</span>) + Vinegar (<span style={{ color: '#FF6F59' }}>醋</span>)</span>
+                      ) : (
+                        <span>In Chinese: <span style={{ color: '#FF6F59' }}>{character} (chī cù)</span></span>
+                      )
+                    ) : isDongxi ? (
+                      <span>Why <span style={{ color: '#FF6F59' }}>{character}</span> = East + West = Things?!</span>
                     ) : (
-                      <span>In Chinese: <span style={{ color: '#FF6F59' }}>{character} (dǎ rǎo)</span></span>
-                    )
-                  ) : isChicu ? (
-                    frame >= 271 ? (
-                      <span>Why does <span style={{ color: '#FF6F59' }}>{character}</span> mean Jealousy?!</span>
-                    ) : frame >= 169 ? (
-                      <span>Eating (<span style={{ color: '#FF6F59' }}>吃</span>) + Vinegar (<span style={{ color: '#FF6F59' }}>醋</span>)</span>
-                    ) : (
-                      <span>In Chinese: <span style={{ color: '#FF6F59' }}>{character} (chī cù)</span></span>
-                    )
-                  ) : isDongxi ? (
-                    <span>Why <span style={{ color: '#FF6F59' }}>{character}</span> = East + West = Things?!</span>
-                  ) : (
-                    <span>Why <span style={{ color: '#FF6F59' }}>{character}</span> = War Drum + Cheering!</span>
-                  )}
+                      <span>Why <span style={{ color: '#FF6F59' }}>{character}</span> = War Drum + Cheering!</span>
+                    )}
+                  </div>
                 </div>
-              </div>
+              )
             )}
-            {isScreen2 && (
+            {isScreen2 && !isJiayou && (
               <div style={{
                 transform: `scale(${interpolate(morph1To2, [0, 0.5, 1], [0.85, 1.05, 1.0])})`,
                 transition: 'transform 0.2s ease',
@@ -1244,7 +1427,7 @@ export const EtymologyTemplate: React.FC<EtymologyConfig> = ({
                 </h2>
               </div>
             )}
-            {isScreen3 && (
+            {isScreen3 && !isJiayou && (
               <div style={{
                 transform: `scale(${interpolate(morph2To3, [0, 0.5, 1], [0.85, 1.05, 1.0])})`,
                 transition: 'transform 0.2s ease',
@@ -1254,7 +1437,7 @@ export const EtymologyTemplate: React.FC<EtymologyConfig> = ({
                 </h2>
               </div>
             )}
-            {isScreen4 && (
+            {isScreen4 && !isJiayou && (
               <div style={{
                 transform: `scale(${interpolate(morph3To4, [0, 0.5, 1], [0.85, 1.05, 1.0])})`,
                 transition: 'transform 0.2s ease',
@@ -1271,8 +1454,8 @@ export const EtymologyTemplate: React.FC<EtymologyConfig> = ({
             style={{
               position: 'relative',
               width: '100%',
-              height: 320,
-              marginTop: 35,
+              height: isJiayou ? 340 : 320,
+              marginTop: isJiayou ? 20 : 35,
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
@@ -1282,13 +1465,13 @@ export const EtymologyTemplate: React.FC<EtymologyConfig> = ({
               style={{
                 position: 'absolute',
                 transform: `translateX(${bangX}px) scale(${bangScale})`,
-                fontSize: 210,
+                fontSize: isJiayou ? 245 : 210,
                 fontWeight: 900,
                 fontFamily: '"Noto Sans SC", sans-serif',
-                color: isScreen4BangHighlight || isScreen2 ? '#FF6F59' : ((isDarao || isMashang) && (isScreen1 || isScreen3) ? '#FFFFFF' : '#0F172A'),
+                color: isScreen4BangHighlight || isScreen2 ? '#FF6F59' : ((isDarao || isMashang || isJiayou) && (isScreen1 || isScreen3) ? '#FFFFFF' : '#0F172A'),
                 textShadow: isScreen2 || isScreen4BangHighlight
                   ? '0 16px 50px rgba(255, 111, 89, 0.45)'
-                  : ((isDarao || isMashang) && (isScreen1 || isScreen3))
+                  : ((isDarao || isMashang || isJiayou) && (isScreen1 || isScreen3))
                   ? '0 16px 50px rgba(255, 255, 255, 0.25)'
                   : '0 10px 30px rgba(15,23,42,0.1)',
                 transition: 'color 0.25s ease, text-shadow 0.25s ease',
@@ -1301,13 +1484,13 @@ export const EtymologyTemplate: React.FC<EtymologyConfig> = ({
               style={{
                 position: 'absolute',
                 transform: `translateX(${zhuX}px) scale(${zhuScale})`,
-                fontSize: 210,
+                fontSize: isJiayou ? 245 : 210,
                 fontWeight: 900,
                 fontFamily: '"Noto Sans SC", sans-serif',
-                color: isScreen4ZhuHighlight || isScreen3 ? '#FF6F59' : ((isDarao || isMashang) && (isScreen1 || isScreen3) ? '#FFFFFF' : '#0F172A'),
+                color: isScreen4ZhuHighlight || isScreen3 ? '#FF6F59' : ((isDarao || isMashang || isJiayou) && (isScreen1 || isScreen3) ? '#FFFFFF' : '#0F172A'),
                 textShadow: isScreen3 || isScreen4ZhuHighlight
                   ? '0 16px 50px rgba(255, 111, 89, 0.45)'
-                  : ((isDarao || isMashang) && (isScreen1 || isScreen3))
+                  : ((isDarao || isMashang || isJiayou) && (isScreen1 || isScreen3))
                   ? '0 16px 50px rgba(255, 255, 255, 0.25)'
                   : '0 10px 30px rgba(15,23,42,0.1)',
                 transition: 'color 0.25s ease, text-shadow 0.25s ease',
@@ -1348,9 +1531,9 @@ export const EtymologyTemplate: React.FC<EtymologyConfig> = ({
               <div
                 style={{
                   position: 'absolute',
-                  width: 520,
-                  height: 350,
-                  borderRadius: 40,
+                  width: isJiayou ? 660 : 520,
+                  height: isJiayou ? 340 : 350,
+                  borderRadius: 36,
                   border: '4px solid #FF6F59',
                   backgroundColor: 'rgba(255, 111, 89, 0.1)',
                   boxShadow: '0 0 80px rgba(255, 111, 89, 0.45)',
@@ -1361,7 +1544,44 @@ export const EtymologyTemplate: React.FC<EtymologyConfig> = ({
           </div>
 
           {/* SCENE 1 CARD */}
-          {isMashang ? (
+          {isJiayou ? (
+            <>
+              <OrganicCenterTag
+                emoji="⛽️"
+                radical="加油"
+                pinyin="jiā yóu"
+                translation="Add Oil = Go For It!"
+                catImages={[
+                  'cats/jiayou/cat_hook_f1.png',
+                  'cats/jiayou/cat_hook_f2.png',
+                ]}
+                frame={frame}
+                enterFrame={75}
+                exitFrame={scholarStartFrame}
+                isDarkMode={true}
+                topMountedTag={true}
+                hideTag={true}
+                catHeight={680}
+              />
+              <OrganicCenterTag
+                emoji="🏮"
+                radical="添油"
+                pinyin="tiān yóu"
+                translation="Refilling Scholars' Lamps at 2 AM"
+                catImages={[
+                  'cats/jiayou/cat_oil_f1.png',
+                  'cats/jiayou/cat_oil_f2.png',
+                ]}
+                frame={frame}
+                enterFrame={scholarStartFrame}
+                exitFrame={anim.screen1.endFrame}
+                isDarkMode={true}
+                topMountedTag={true}
+                catHeight={680}
+                borderColor="#F59E0B"
+              />
+            </>
+          ) : isMashang ? (
             <OrganicCenterTag
               emoji="🐎"
               radical="马上"
@@ -1481,7 +1701,55 @@ export const EtymologyTemplate: React.FC<EtymologyConfig> = ({
           )}
 
           {/* SCENE 2 CARDS */}
-          {isMashang ? (
+          {isJiayou ? (
+            <>
+              <OrganicCenterTag
+                emoji="💪"
+                radical="力"
+                pinyin="lì"
+                translation="Flexing Muscular Arm"
+                catImages={[
+                  'cats/jiayou/cat_muscle_f1.png',
+                  'cats/jiayou/cat_muscle_f2.png',
+                ]}
+                frame={frame}
+                enterFrame={anim.screen2.startFrame}
+                exitFrame={anim.screen2.topBang.endFrame}
+                topMountedTag={true}
+                catHeight={680}
+              />
+              <OrganicCenterTag
+                emoji="🗣️"
+                radical="口"
+                pinyin="kǒu"
+                translation="Shouting Mouth / Megaphone"
+                catImages={[
+                  'cats/jiayou/cat_mouth_f1.png',
+                  'cats/jiayou/cat_mouth_f2.png',
+                ]}
+                frame={frame}
+                enterFrame={anim.screen2.topBang.endFrame}
+                exitFrame={anim.screen2.bottomJin.endFrame}
+                topMountedTag={true}
+                catHeight={680}
+              />
+              <OrganicCenterTag
+                emoji="💥"
+                radical="加"
+                pinyin="jiā"
+                translation="Shouting to Add Physical Strength"
+                catImages={[
+                  'cats/jiayou/cat_add_f1.png',
+                  'cats/jiayou/cat_add_f2.png',
+                ]}
+                frame={frame}
+                enterFrame={anim.screen2.bottomJin.endFrame}
+                exitFrame={anim.screen2.endFrame}
+                topMountedTag={true}
+                catHeight={680}
+              />
+            </>
+          ) : isMashang ? (
             <OrganicCenterTag
               emoji="🐎"
               radical="马"
@@ -1774,7 +2042,59 @@ export const EtymologyTemplate: React.FC<EtymologyConfig> = ({
           )}
 
           {/* SCENE 3 CARDS */}
-          {isMashang ? (
+          {isJiayou ? (
+            <>
+              <OrganicCenterTag
+                emoji="💧"
+                radical="氵"
+                pinyin="shuǐ"
+                translation="Three Drops of Flowing Fluid"
+                catImages={[
+                  'cats/jiayou/cat_water_f1.png',
+                  'cats/jiayou/cat_water_f2.png',
+                ]}
+                frame={frame}
+                enterFrame={anim.screen3.startFrame}
+                exitFrame={anim.screen3.leftQie.endFrame}
+                isDarkMode={true}
+                topMountedTag={true}
+                catHeight={680}
+              />
+              <OrganicCenterTag
+                emoji="⚙️"
+                radical="由"
+                pinyin="yóu"
+                translation="Ancient Oil Press & Spout"
+                catImages={[
+                  'cats/jiayou/cat_press_f1.png',
+                  'cats/jiayou/cat_press_f2.png',
+                ]}
+                frame={frame}
+                enterFrame={anim.screen3.leftQie.endFrame}
+                exitFrame={anim.screen3.rightLi.endFrame}
+                isDarkMode={true}
+                topMountedTag={true}
+                catHeight={680}
+              />
+              <OrganicCenterTag
+                emoji="🏮"
+                radical="油"
+                pinyin="yóu"
+                translation="Midnight Scholar Lamp Fuel"
+                catImages={[
+                  'cats/jiayou/cat_oil_f1.png',
+                  'cats/jiayou/cat_oil_f2.png',
+                ]}
+                frame={frame}
+                enterFrame={anim.screen3.rightLi.endFrame}
+                exitFrame={anim.screen3.endFrame}
+                isDarkMode={true}
+                topMountedTag={true}
+                catHeight={680}
+                borderColor="#F59E0B"
+              />
+            </>
+          ) : isMashang ? (
             <OrganicCenterTag
               emoji="🧗"
               radical="上"
@@ -2072,7 +2392,23 @@ export const EtymologyTemplate: React.FC<EtymologyConfig> = ({
           )}
 
           {/* SCENE 4 CARD */}
-          {isMashang ? (
+          {isJiayou ? (
+            <OrganicCenterTag
+              emoji="🚀"
+              radical="加油"
+              pinyin="jiā yóu"
+              translation="Add Strength + Fuel The Flame = Go For It!"
+              catImages={[
+                'cats/jiayou/cat_jiayou_f1.png',
+                'cats/jiayou/cat_jiayou_f2.png',
+              ]}
+              frame={frame}
+              enterFrame={anim.screen4.startFrame}
+              exitFrame={anim.screen4.endFrame}
+              topMountedTag={true}
+              catHeight={680}
+            />
+          ) : isMashang ? (
             <OrganicCenterTag
               emoji="📜"
               radical="马上"
@@ -2241,6 +2577,16 @@ export const EtymologyTemplate: React.FC<EtymologyConfig> = ({
         <Sequence from={screen3EndFrame} durationInFrames={25}>
           <Audio src={staticFile('sfx_whoosh.mp3')} volume={0.45} />
         </Sequence>
+        {isJiayou && (
+          <>
+            <Sequence from={scholarStartFrame} durationInFrames={25}>
+              <Audio src={staticFile('sfx_whoosh.mp3')} volume={0.45} />
+            </Sequence>
+            <Sequence from={screen3EndFrame} durationInFrames={45}>
+              <Audio src={staticFile('sfx_chime.mp3')} volume={0.7} />
+            </Sequence>
+          </>
+        )}
 
         {/* SFX: POP ON RADICAL EMOJI APPEARANCES */}
         {anim.screen1.clothMention && (

@@ -52,6 +52,25 @@ python3 scripts/gcp_cloud_gpu/cloud_render_orchestrator.py --status
 ./scripts/gcp_cloud_gpu/provision_vm.sh
 ```
 
+## Critical MiniMax H3 & Omni-Modal Pipeline Rules
+
+1. **Dynamic Frame Length Calculation (`length` & `frame_load_cap`)**:
+   - Never hardcode `length: 243` or `frame_load_cap`.
+   - Calculate target frames dynamically from the driving video / audio duration: `frame_count = round(duration_seconds * fps)`.
+   - Hardcoding longer frame lengths forces the diffusion model to stretch/pad the output video beyond the audio duration, causing severe desync in lip-sync, gestures, and overall video length.
+
+2. **ComfyUI `COMFY_AUTOGROW_V3` Dot Notation**:
+   - ComfyUI API execution engine rejects nested dictionaries for dynamic inputs.
+   - Use flat dotted keys: `"ref_images.ref_image_0": ["10", 0]`, `"ref_videos.ref_video_0": ["11", 0]`, `"ref_audios.ref_audio_0": ["12", 0]`.
+
+3. **Qwen3-VL 32B GPU Acceleration (`device: default`)**:
+   - On 40GB+ GPUs (like NVIDIA A100), ensure Node #5 `CLIPLoader` is set to `"device": "default"` (GPU).
+   - Setting `"device": "cpu"` causes a severe 15-minute bottleneck for multimodal cross-attention across video frames. Running on GPU completes this step in ~20–30 seconds.
+
+4. **MiniMax H3 Prompt Reference Syntax**:
+   - Text prompt must include `<Picture 1>`, `<Video 1>`, and `<Audio 1>` tags to activate multimodal conditioning.
+   - Do not use hardcoded dialogue lines or timestamps from previous test sessions in the prompt. Use generalized role definitions matching the references.
+
 ## Python SDK Integration
 
 ```python
@@ -62,7 +81,7 @@ stats = run_orchestration(
     video_path="path/to/motion.mp4",
     audio_path="path/to/audio.wav",
     output_path="./out/rendered_video.mp4",
-    fps=30,
+    fps=24,
     crf=18,
 )
 

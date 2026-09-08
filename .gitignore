@@ -70,3 +70,11 @@ scripts/gcp_cloud_gpu/cost_ledger.json
 tmp/
 *.tmp
 
+
+# Intermediate frame sequences and verification snapshots
+content/moyu_dialogue/renders/cut*_frames/
+content/moyu_dialogue/renders/cut*_all_frames/
+content/moyu_dialogue/renders/bubble_verification/
+*.png.tmp
+h3_perfect_reconstruction_strip.png
+strip.png

@@ -1,0 +1,717 @@
+{
+  "character": "加油",
+  "pinyin": "jiā yóu",
+  "tone": 1,
+  "meaning": "Go For It! / Add Oil!",
+  "oracleBoneSymbol": "💪🔥",
+  "radicals": [
+    {
+      "radical": "加 (jiā)",
+      "pinyin": "jiā",
+      "meaning": "Flexing muscle (力) + shouting mouth (口)",
+      "role": "semantic"
+    },
+    {
+      "radical": "油 (yóu)",
+      "pinyin": "yóu",
+      "meaning": "Flowing water (氵) + oil press container (由)",
+      "role": "semantic"
+    }
+  ],
+  "story": "In ancient China, night watchmen would pour oil into late-night scholars' lamps so their fire wouldn't die. 加 means shouting encouragement to add muscle strength, while 油 fuels the flame!",
+  "exampleSentence": {
+    "cn": "明天考试，大家加油！",
+    "pinyin": "Míngtiān kǎoshì, dàjiā jiāyóu!",
+    "en": "Tomorrow is the exam, everyone go for it!",
+    "highlightWord": "加油"
+  },
+  "audioSrc": "jiayou_voice_aimee_fast.mp3",
+  "bgmAudioSrc": "chinese_lofi_bgm.mp3",
+  "wordsAlignment": [
+    {
+      "word": "Chinese",
+      "start": 0.0,
+      "end": 0.415
+    },
+    {
+      "word": "is",
+      "start": 0.474,
+      "end": 0.593
+    },
+    {
+      "word": "wild.",
+      "start": 0.699,
+      "end": 1.57
+    },
+    {
+      "word": "To",
+      "start": 1.719,
+      "end": 2.015
+    },
+    {
+      "word": "say",
+      "start": 2.059,
+      "end": 2.193
+    },
+    {
+      "word": "GO",
+      "start": 2.331,
+      "end": 2.607
+    },
+    {
+      "word": "FOR",
+      "start": 2.652,
+      "end": 2.785
+    },
+    {
+      "word": "IT",
+      "start": 2.864,
+      "end": 3.022
+    },
+    {
+      "word": "or",
+      "start": 3.18,
+      "end": 3.496
+    },
+    {
+      "word": "GOOD",
+      "start": 3.567,
+      "end": 3.852
+    },
+    {
+      "word": "LUCK,",
+      "start": 3.941,
+      "end": 4.444
+    },
+    {
+      "word": "you",
+      "start": 4.533,
+      "end": 4.8
+    },
+    {
+      "word": "literally",
+      "start": 4.841,
+      "end": 5.215
+    },
+    {
+      "word": "shout",
+      "start": 5.274,
+      "end": 5.57
+    },
+    {
+      "word": "ADD",
+      "start": 5.689,
+      "end": 6.044
+    },
+    {
+      "word": "OIL:",
+      "start": 6.104,
+      "end": 6.637
+    },
+    {
+      "word": "加油",
+      "start": 6.844,
+      "end": 7.052
+    },
+    {
+      "word": "(jiāyóu)!",
+      "start": 7.053,
+      "end": 7.587
+    },
+    {
+      "word": "In",
+      "start": 7.824,
+      "end": 8.298
+    },
+    {
+      "word": "ancient",
+      "start": 8.335,
+      "end": 8.594
+    },
+    {
+      "word": "times,",
+      "start": 8.673,
+      "end": 9.305
+    },
+    {
+      "word": "night",
+      "start": 9.344,
+      "end": 9.542
+    },
+    {
+      "word": "watchmen",
+      "start": 9.592,
+      "end": 10.016
+    },
+    {
+      "word": "would",
+      "start": 10.066,
+      "end": 10.313
+    },
+    {
+      "word": "pour",
+      "start": 10.348,
+      "end": 10.49
+    },
+    {
+      "word": "oil",
+      "start": 10.579,
+      "end": 10.846
+    },
+    {
+      "word": "into",
+      "start": 10.929,
+      "end": 11.261
+    },
+    {
+      "word": "late-night",
+      "start": 11.308,
+      "end": 11.676
+    },
+    {
+      "word": "scholars'",
+      "start": 11.715,
+      "end": 12.209
+    },
+    {
+      "word": "lamps",
+      "start": 12.239,
+      "end": 12.387
+    },
+    {
+      "word": "so",
+      "start": 12.525,
+      "end": 12.801
+    },
+    {
+      "word": "their",
+      "start": 12.821,
+      "end": 12.92
+    },
+    {
+      "word": "fire",
+      "start": 12.979,
+      "end": 13.216
+    },
+    {
+      "word": "wouldn't",
+      "start": 13.241,
+      "end": 13.453
+    },
+    {
+      "word": "die.",
+      "start": 13.527,
+      "end": 13.809
+    },
+    {
+      "word": "Let's",
+      "start": 14.031,
+      "end": 14.816
+    },
+    {
+      "word": "break",
+      "start": 14.836,
+      "end": 14.935
+    },
+    {
+      "word": "down",
+      "start": 14.994,
+      "end": 15.231
+    },
+    {
+      "word": "加",
+      "start": 15.468,
+      "end": 15.705
+    },
+    {
+      "word": "(jiā)",
+      "start": 15.824,
+      "end": 16.18
+    },
+    {
+      "word": "first.",
+      "start": 16.2,
+      "end": 16.358
+    },
+    {
+      "word": "On",
+      "start": 16.595,
+      "end": 17.069
+    },
+    {
+      "word": "the",
+      "start": 17.084,
+      "end": 17.128
+    },
+    {
+      "word": "left,",
+      "start": 17.199,
+      "end": 17.543
+    },
+    {
+      "word": "力",
+      "start": 18.195,
+      "end": 18.313
+    },
+    {
+      "word": "(lì)",
+      "start": 18.373,
+      "end": 18.471
+    },
+    {
+      "word": "is",
+      "start": 18.478,
+      "end": 18.491
+    },
+    {
+      "word": "a",
+      "start": 18.521,
+      "end": 18.55
+    },
+    {
+      "word": "flexing",
+      "start": 18.621,
+      "end": 18.965
+    },
+    {
+      "word": "muscle.",
+      "start": 19.024,
+      "end": 19.795
+    },
+    {
+      "word": "On",
+      "start": 19.933,
+      "end": 20.21
+    },
+    {
+      "word": "the",
+      "start": 20.224,
+      "end": 20.269
+    },
+    {
+      "word": "right,",
+      "start": 20.319,
+      "end": 20.921
+    },
+    {
+      "word": "口",
+      "start": 21.276,
+      "end": 21.454
+    },
+    {
+      "word": "(kǒu)",
+      "start": 21.543,
+      "end": 21.681
+    },
+    {
+      "word": "is",
+      "start": 21.684,
+      "end": 21.691
+    },
+    {
+      "word": "a",
+      "start": 21.721,
+      "end": 21.75
+    },
+    {
+      "word": "mouth",
+      "start": 21.81,
+      "end": 22.106
+    },
+    {
+      "word": "shouting.",
+      "start": 22.172,
+      "end": 22.758
+    },
+    {
+      "word": "Together,",
+      "start": 22.89,
+      "end": 24.239
+    },
+    {
+      "word": "加",
+      "start": 24.417,
+      "end": 24.595
+    },
+    {
+      "word": "(jiā)",
+      "start": 24.684,
+      "end": 24.995
+    },
+    {
+      "word": "means",
+      "start": 25.007,
+      "end": 25.069
+    },
+    {
+      "word": "shouting",
+      "start": 25.135,
+      "end": 25.661
+    },
+    {
+      "word": "encouragement",
+      "start": 25.704,
+      "end": 26.254
+    },
+    {
+      "word": "to",
+      "start": 26.412,
+      "end": 26.728
+    },
+    {
+      "word": "add",
+      "start": 26.758,
+      "end": 26.847
+    },
+    {
+      "word": "physical",
+      "start": 26.899,
+      "end": 27.321
+    },
+    {
+      "word": "strength!",
+      "start": 27.373,
+      "end": 28.299
+    },
+    {
+      "word": "Now",
+      "start": 28.424,
+      "end": 28.802
+    },
+    {
+      "word": "look",
+      "start": 28.838,
+      "end": 28.98
+    },
+    {
+      "word": "at",
+      "start": 29.059,
+      "end": 29.217
+    },
+    {
+      "word": "油",
+      "start": 29.631,
+      "end": 29.632
+    },
+    {
+      "word": "(yóu).",
+      "start": 29.633,
+      "end": 29.93
+    },
+    {
+      "word": "On",
+      "start": 30.227,
+      "end": 30.819
+    },
+    {
+      "word": "the",
+      "start": 30.834,
+      "end": 30.879
+    },
+    {
+      "word": "left,",
+      "start": 30.95,
+      "end": 31.471
+    },
+    {
+      "word": "氵",
+      "start": 31.59,
+      "end": 31.61
+    },
+    {
+      "word": "(shuǐ)",
+      "start": 31.619,
+      "end": 31.886
+    },
+    {
+      "word": "is",
+      "start": 32.004,
+      "end": 32.241
+    },
+    {
+      "word": "flowing",
+      "start": 32.293,
+      "end": 32.656
+    },
+    {
+      "word": "fluid.",
+      "start": 32.725,
+      "end": 33.516
+    },
+    {
+      "word": "On",
+      "start": 33.664,
+      "end": 33.96
+    },
+    {
+      "word": "the",
+      "start": 33.975,
+      "end": 34.019
+    },
+    {
+      "word": "right,",
+      "start": 34.079,
+      "end": 34.612
+    },
+    {
+      "word": "由",
+      "start": 34.701,
+      "end": 34.789
+    },
+    {
+      "word": "(yóu)",
+      "start": 34.79,
+      "end": 35.087
+    },
+    {
+      "word": "is",
+      "start": 35.185,
+      "end": 35.383
+    },
+    {
+      "word": "an",
+      "start": 35.422,
+      "end": 35.501
+    },
+    {
+      "word": "ancient",
+      "start": 35.561,
+      "end": 35.976
+    },
+    {
+      "word": "oil",
+      "start": 36.035,
+      "end": 36.213
+    },
+    {
+      "word": "press.",
+      "start": 36.292,
+      "end": 37.279
+    },
+    {
+      "word": "Together,",
+      "start": 37.345,
+      "end": 38.109
+    },
+    {
+      "word": "油",
+      "start": 38.227,
+      "end": 38.227
+    },
+    {
+      "word": "(yóu)",
+      "start": 38.257,
+      "end": 38.346
+    },
+    {
+      "word": "is",
+      "start": 38.366,
+      "end": 38.405
+    },
+    {
+      "word": "fuel",
+      "start": 38.425,
+      "end": 38.524
+    },
+    {
+      "word": "that",
+      "start": 38.622,
+      "end": 39.235
+    },
+    {
+      "word": "keeps",
+      "start": 39.314,
+      "end": 39.768
+    },
+    {
+      "word": "lamps",
+      "start": 39.818,
+      "end": 40.064
+    },
+    {
+      "word": "burning",
+      "start": 40.139,
+      "end": 40.657
+    },
+    {
+      "word": "and",
+      "start": 40.716,
+      "end": 40.894
+    },
+    {
+      "word": "engines",
+      "start": 40.946,
+      "end": 41.309
+    },
+    {
+      "word": "running!",
+      "start": 41.353,
+      "end": 41.783
+    },
+    {
+      "word": "Put",
+      "start": 42.005,
+      "end": 42.672
+    },
+    {
+      "word": "them",
+      "start": 42.684,
+      "end": 42.731
+    },
+    {
+      "word": "together,",
+      "start": 42.77,
+      "end": 43.442
+    },
+    {
+      "word": "and",
+      "start": 43.501,
+      "end": 43.679
+    },
+    {
+      "word": "加油",
+      "start": 43.916,
+      "end": 44.45
+    },
+    {
+      "word": "(jiāyóu)",
+      "start": 44.598,
+      "end": 45.0
+    },
+    {
+      "word": "literally",
+      "start": 45.004,
+      "end": 45.042
+    },
+    {
+      "word": "means:",
+      "start": 45.111,
+      "end": 45.842
+    },
+    {
+      "word": "boost",
+      "start": 45.907,
+      "end": 46.227
+    },
+    {
+      "word": "your",
+      "start": 46.239,
+      "end": 46.287
+    },
+    {
+      "word": "power,",
+      "start": 46.346,
+      "end": 46.701
+    },
+    {
+      "word": "fuel",
+      "start": 46.832,
+      "end": 47.353
+    },
+    {
+      "word": "the",
+      "start": 47.383,
+      "end": 47.472
+    },
+    {
+      "word": "flame,",
+      "start": 47.531,
+      "end": 47.887
+    },
+    {
+      "word": "and",
+      "start": 48.02,
+      "end": 48.42
+    },
+    {
+      "word": "go",
+      "start": 48.519,
+      "end": 48.716
+    },
+    {
+      "word": "for",
+      "start": 48.761,
+      "end": 48.894
+    },
+    {
+      "word": "it!",
+      "start": 48.973,
+      "end": 49.25
+    }
+  ],
+  "screenTimestamps": {
+    "screen1EndSec": 14.031,
+    "screen1EndFrame": 842,
+    "screen2EndSec": 28.424,
+    "screen2EndFrame": 1705,
+    "screen3EndSec": 42.005,
+    "screen3EndFrame": 2520,
+    "lessonTotalSec": 49.293061,
+    "lessonTotalFrames": 2958
+  },
+  "animationTimestamps": {
+    "screen1": {
+      "startFrame": 0,
+      "endFrame": 842,
+      "clothMention": {
+        "startFrame": 341,
+        "endFrame": 455
+      },
+      "wallMention": {
+        "startFrame": 361,
+        "endFrame": 455
+      },
+      "altarMention": {
+        "startFrame": 469,
+        "endFrame": 829
+      },
+      "muscleMention": {
+        "startFrame": 489,
+        "endFrame": 829
+      }
+    },
+    "screen2": {
+      "startFrame": 842,
+      "endFrame": 1705,
+      "topBang": {
+        "startFrame": 842,
+        "endFrame": 1196
+      },
+      "bottomJin": {
+        "startFrame": 1196,
+        "endFrame": 1373
+      },
+      "wholeBang": {
+        "startFrame": 1373,
+        "endFrame": 1705
+      }
+    },
+    "screen3": {
+      "startFrame": 1705,
+      "endFrame": 2520,
+      "wholeZhuIntro": {
+        "startFrame": 1705,
+        "endFrame": 1705
+      },
+      "leftQie": {
+        "startFrame": 1705,
+        "endFrame": 2020
+      },
+      "rightLi": {
+        "startFrame": 2020,
+        "endFrame": 2241
+      },
+      "wholeZhuOutro": {
+        "startFrame": 2241,
+        "endFrame": 2520
+      }
+    },
+    "screen4": {
+      "startFrame": 2520,
+      "endFrame": 2958,
+      "bangHighlightEndFrame": 2810
+    }
+  },
+  "lessonDurationInFrames": 2958,
+  "outroDurationInFrames": 0
+}
