@@ -142,6 +142,12 @@ Based on field reports from creator communities (`r/StableDiffusion`, `r/comfyui
   * **Angle B (Maya's shot):** Facing the interior wall, front-lit.
 * **Why:** Diffusion models will strictly animate whatever background is in the reference image. You must establish the 3D geometry of the room *before* sending the images to MiniMax H3.
 
+### Rule 8: Mandatory Cloud GPU Video Generation (Do Not Skip)
+* ❌ **DO NOT** take the static character keyframes (Stage 1) and feed them directly into the Remotion composition.
+* ✅ **DO** execute the `scripts/gcp_cloud_gpu/batch_render_chicu.sh` (or equivalent) to dispatch the keyframes and audio to the MiniMax H3 cloud GPU. You must wait for the cloud rendering to finish and download the resulting `.mp4` files before moving to Stage 4 (Remotion).
+* **Why:** The keyframes are merely the starting reference points. Skipping Stage 3 results in a slideshow instead of an animated anime dialogue.
+
+
 
 ---
 
