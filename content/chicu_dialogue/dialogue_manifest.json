@@ -1,0 +1,52 @@
+[
+  {
+    "id": "cut1_maya",
+    "speaker": "Maya",
+    "text": "佳佳！他要是出轨了！我真的必须喝醋吗？！",
+    "prompt_text": "[loud anime girl, projecting voice outwards, shocked and high-pitched] 佳佳！他要是出轨了！我真的必须喝醋吗？！",
+    "english": "Jiajia! If he cheats! Do I REALLY have to drink vinegar?!",
+    "audio_file": "/Users/peterridilla/Documents/fun/kanshu/videos/content/chicu_dialogue/cut1_maya.mp3",
+    "alignment_file": "/Users/peterridilla/Documents/fun/kanshu/videos/content/chicu_dialogue/cut1_maya_alignment.json",
+    "duration": 4.89
+  },
+  {
+    "id": "cut2_jia",
+    "speaker": "Jia",
+    "text": "哈？！你在说什么胡话呀！",
+    "prompt_text": "[sharp witty anime girl, projecting voice outwards, loud scoffing tone] 哈？！你在说什么胡话呀！",
+    "english": "Huh?! What kind of nonsense are you talking about?!",
+    "audio_file": "/Users/peterridilla/Documents/fun/kanshu/videos/content/chicu_dialogue/cut2_jia.mp3",
+    "alignment_file": "/Users/peterridilla/Documents/fun/kanshu/videos/content/chicu_dialogue/cut2_jia_alignment.json",
+    "duration": 3.06
+  },
+  {
+    "id": "cut3_jia",
+    "speaker": "Jia",
+    "text": "“吃醋”是指嫉妒！唐朝宰相夫人的典故！可不是让你真喝！",
+    "prompt_text": "[energetic anime explanation, loud and fast rhythmic delivery, projecting outwards] “吃醋”是指嫉妒！唐朝宰相夫人的典故！可不是让你真喝！",
+    "english": "‘Eating vinegar’ means being jealous! It's a Tang dynasty story! Not an actual drink challenge!",
+    "audio_file": "/Users/peterridilla/Documents/fun/kanshu/videos/content/chicu_dialogue/cut3_jia.mp3",
+    "alignment_file": "/Users/peterridilla/Documents/fun/kanshu/videos/content/chicu_dialogue/cut3_jia_alignment.json",
+    "duration": 5.84
+  },
+  {
+    "id": "cut4_maya",
+    "speaker": "Maya",
+    "text": "咦？！他！他居然在跟别的女生聊天？！",
+    "prompt_text": "[sudden loud anime shock, gasped startled exclamation, high-pitched] 咦？！他！他居然在跟别的女生聊天？！",
+    "english": "Wait?! He! He's chatting with another girl right now?!",
+    "audio_file": "/Users/peterridilla/Documents/fun/kanshu/videos/content/chicu_dialogue/cut4_maya.mp3",
+    "alignment_file": "/Users/peterridilla/Documents/fun/kanshu/videos/content/chicu_dialogue/cut4_maya_alignment.json",
+    "duration": 5.13
+  },
+  {
+    "id": "cut5_maya",
+    "speaker": "Maya",
+    "text": "吨、吨、吨！我今天就要把这瓶醋全吃了！",
+    "prompt_text": "[loud determined anime protagonist battle cry, shouting heroically] 吨、吨、吨！我今天就要把这瓶醋全吃了！",
+    "english": "Gulp, gulp, gulp! I am going to eat this whole bottle of vinegar today!",
+    "audio_file": "/Users/peterridilla/Documents/fun/kanshu/videos/content/chicu_dialogue/cut5_maya.mp3",
+    "alignment_file": "/Users/peterridilla/Documents/fun/kanshu/videos/content/chicu_dialogue/cut5_maya_alignment.json",
+    "duration": 5.36
+  }
+]

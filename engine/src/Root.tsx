@@ -21,6 +21,7 @@ import mashangConfig from '../../content/13_etymology_mashang/config.json';
 import jiayouConfig from '../../content/15_etymology_jiayou/config.json';
 import { MaodunMasterComposition, MAODUN_TOTAL_FRAMES } from './scenes/MaodunMasterComposition';
 import { MoyuEpisodeComposition, MOYU_TOTAL_FRAMES } from './scenes/MoyuEpisodeComposition';
+import { ChicuEpisodeComposition, CHICU_TOTAL_FRAMES } from './scenes/ChicuEpisodeComposition';
 
 // ────────────────────────────────────────────────────────────
 // FONT LOADER GUARD
@@ -335,6 +336,20 @@ export const Root: React.FC = () => {
           </FontLoader>
         )}
         durationInFrames={MOYU_TOTAL_FRAMES}
+        fps={24}
+        width={720}
+        height={1280}
+      />
+
+      {/* Chicu Episode Anime Dialogue Composition */}
+      <Composition
+        id="ChicuEpisode"
+        component={() => (
+          <FontLoader>
+            <ChicuEpisodeComposition />
+          </FontLoader>
+        )}
+        durationInFrames={CHICU_TOTAL_FRAMES}
         fps={24}
         width={720}
         height={1280}

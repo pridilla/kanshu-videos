@@ -111,7 +111,18 @@ Based on field reports from creator communities (`r/StableDiffusion`, `r/comfyui
   Listener Motion: <Subject 2> (Maya on the right) does NOT speak; her mouth remains closed in a sheepish pout as she listens and blinks with gentle head nods.
   ```
 
-### Rule 3: Authentic Anime Cadence Post-Pass (12 FPS on Twos)
+### Rule 3: MiniMax H3 Prompt Formatting (Natural Language vs API Style)
+* ❌ **DO NOT** use structured pseudo-code or JSON-like syntax (e.g., `subject_definitions:`, `- Motion:`). MiniMax H3 was trained on VLM captions, not code blocks. Structured prompts break the model's physical interpolation.
+* ✅ **DO** use the professional cinematic formula: `[Camera Shot] + [Subject referencing <Picture 1>] + [Action referencing <Audio 1>] + [Environment] + [Art Style]`.
+* *Example:* `[Medium close-up shot] The young anime woman shown in <Picture 1> wearing a cream cardigan. She leans forward aggressively, chest heaving, maintaining intense eye contact with the viewer. Her mouth moves in strict 1:1 synchronization with <Audio 1>. They are in a traditional warm teahouse. High-end 2D Japanese anime cel animation, crisp ink contours, fluid motion.`
+* *Pro-Tip:* Always use an "Anti-Lens Stare" prompt (`maintains intense eye contact` or `darts eyes off-camera`) to force micro-expressions.
+
+### Rule 4: The "Ghost" Driving Video Conflict
+* ❌ **DO NOT** leave old LivePortrait driving videos (`ref_video_0`) in your JSON workflows if you are doing pure Image-to-Video. 
+* **Why:** If you feed H3 a driving video of a real human saying Line A, but feed it an audio track of an anime character saying Line B, the multi-modal conflict causes the model to collapse and output a completely static, lifeless video.
+* ✅ **DO** use pure I2V JSON templates (`ref_images` + `ref_audios`) when you don't have a perfectly matched driving actor. 
+
+### Rule 5: Authentic Anime Cadence Post-Pass (12 FPS on Twos)
 * **Problem:** Raw AI video outputs continuously warp sub-pixels at 24/30 FPS. This produces an uncanny, rubbery 3D CGI morphing look that does not match authentic hand-drawn Japanese/Chinese anime.
 * **Solution:** Run an instant `ffmpeg` frame decimation and duplication pass:
   ```bash
@@ -119,7 +130,7 @@ Based on field reports from creator communities (`r/StableDiffusion`, `r/comfyui
   ```
   This snaps mouth openings and character gestures to stepped 12 FPS keyframes ("on twos") within a 24 FPS container, producing traditional anime cel timing.
 
-### Rule 4: Dynamic Frame Duration Matching
+### Rule 6: Dynamic Frame Duration Matching
 * **Never hardcode generic frame lengths** (e.g. 243 frames).
 * Calculate target frames dynamically: `frames = round(duration_seconds * 24)`.
 * Padding frames beyond audio duration causes mouth-sync to drift and freezes the character in an awkward loop.
@@ -130,6 +141,8 @@ Based on field reports from creator communities (`r/StableDiffusion`, `r/comfyui
 
 | Problem Called Out | Root Cause | Engineering Solution Implemented |
 | :--- | :--- | :--- |
+| **"Generation looks static/lifeless"** | Old Moyu driving video was left in the Chicu JSON workflow. The conflicting human motion and anime audio caused model collapse. | Stripped `VHS_LoadVideo` from the JSON templates and moved to pure `ref_images` + `ref_audios` architecture. |
+| **"Prompt generated rigid motion"** | Used `subject_definitions:` and bullet points, confusing the VLM text encoder. | Rewrote prompts into natural, flowing cinematic paragraphs with explicit action verbs (e.g., `chest heaving`). |
 | **"Mouth movements look too smooth, not like anime"** | Continuous sub-pixel AI morphing at 24 FPS creates rubbery 3D look. | Decimated motion with `fps=12,fps=24` filter to enforce stepped cel animation on twos. |
 | **"Bubble looks like an app UI, not anime"** | Rounded card with speaker names, profile badges, and learner/native tags felt like a software tutorial. | Stripped all UI tags/names; replaced with **4px solid ink outlines (`#18181B`)**, manga drop-shadows, and sharp action tails. |
 | **"Pinyin font has broken special characters"** | Comic display fonts lacked native Unicode tone diacritics (`ō, ǎ, ù`), causing misaligned fallback glyphs. | Switched Pinyin to **`Roboto Bold (700)`** with exact diacritic metrics above each vowel. |
@@ -145,28 +158,35 @@ Based on field reports from creator communities (`r/StableDiffusion`, `r/comfyui
 
 ## 6. Algorithmic Retention Architecture (Why the First Video Dropped & How to Win)
 
-### The Empirical Drop-Off Curve Analysis
+### The Empirical Drop-Off Curve Analysis (Chicu Case)
 ```
 0.0s: 100%
-1.0s:  70%  (-30% immediate drop)
-2.0s:  33%  (-37% catastrophic drop at second 2!)
-3.0s:  25%  (Benchmark requires ≥ 50%–65%)
+1.0s:  62%  (-38% immediate drop)
+2.0s:  27%  (-73% catastrophic drop at second 2!)
+7.0s:  11%  (Dead in the algorithm)
 ```
 
-### The 3 Critical Algorithmic Killers Identified:
-1. **The 100% Spoken Mandarin Hook Without English Context:**
-   * Western TikTok viewers scrolling at high speed hear rapid Mandarin at 0.0s. Without an instant English hook, they assume the video is untranslated foreign content and swipe within 1.5s.
-2. **Speech Bubble Placed at the Top (`y: 70px`):**
-   * Top 120px–160px is covered by TikTok's UI tabs (*Following \| For You*) and search bar.
-   * Viewers look at the center/lower-third for subtitles. Darting eyes up to the top caused visual fatigue and cognitive friction.
-3. **Voice Was Too Soft and Realistic:**
-   * Conversational podcast voices lack the **1.5 kHz – 4.5 kHz acoustic transient shock** required to break the user's scroll trance on phone micro-speakers.
+### The 3 Critical Algorithmic Killers & Case Study Fixes:
+
+#### 1. The "Foreign Content" Immediate Swipe
+*   **The Problem:** Western TikTok viewers scrolling at high speed hear rapid Mandarin at 0.0s. Without context, they assume it's untranslated foreign content and swipe immediately.
+*   **The "Xiaomanyc" Case Study Fix:** Massive language creator Xiaomanyc (6B+ views) beats this by using a permanent, high-contrast English text banner at the top of the screen (e.g., "White guy speaks perfect Mandarin..."). 
+*   **Implementation:** Add a Top 1-Line Curiosity Banner (`top: 180px`) like `"WHY CHINESE SAYS 'TOUCHING FISH' 🐟"`. The viewer stays to resolve the English text premise, bypassing the language barrier panic.
+
+#### 2. The "Classroom Lecture" Fatigue
+*   **The Problem:** Viewers swipe when they feel like they are in a classroom.
+*   **The "Duolingo" Case Study Fix:** Duolingo abandoned traditional "teacher on a whiteboard" content for fast-paced, unhinged comedic skits with their mascot, skyrocketing their engagement rate to 11% (vs 2% industry average).
+*   **Implementation:** Don't let characters just stand at a table explaining lore. Frame every video as an aggressive, high-energy comedic skit first, and a language lesson second.
+
+#### 3. Subtitle Friction (The 80% Rule)
+*   **The Problem:** Subtitles placed at the top (`y: 70px`) collide with TikTok UI tabs, causing eye strain. Furthermore, 69% of people watch on mute in public.
+*   **The "Verizon Media" Case Study Fix:** Studies show viewers are **80% more likely to finish a video** if captions are present and readable.
+*   **Implementation:** Use Dual Subtitles (Target language + English) anchored in the direct center/lower-third (`top: 720px - 820px`). This locks the viewer's eyes to the middle of the screen and prevents swipe fatigue.
 
 ### The Winning Retention Checklist for Future Dialogue Skits:
-* [ ] **Top 1-Line Curiosity Banner (Frame 0–75):** Place a static, high-contrast English headline at `top: 180px`:
-  `"WHY CHINESE SAYS 'TOUCHING FISH' 🐟"`
+* [ ] **Top 1-Line Curiosity Banner (Frame 0–75):** Place a static, high-contrast English headline at `top: 180px`.
 * [ ] **Speech Bubbles in Lower Third (`top: 720px - 820px`):** Position bubbles just beneath character chins, with the tail pointing **upward**, directly in the viewer's natural reading gaze.
-* [ ] **Piercing Anime Voice Delivery:** Use high-octave, theatrical Seiyuu voice acting (lower ElevenLabs stability to 0.30, use `[high-pitched, energetic anime]` prompt tags, or use Speech-to-Speech).
+* [ ] **Piercing Anime Voice Delivery:** Use high-octave, theatrical Seiyuu voice acting (lower ElevenLabs stability to 0.30).
 * [ ] **Micro-SFX on First Syllable:** Sync an acoustic transient (table slap, snap zoom whoosh) at `0.00s` to trigger the brain's P300 orienting reflex.
 * [ ] **Compressed Pacing:** Keep the full dialogue skit under **12–15 seconds total** so the comedic payoff hits before attention fatigue sets in.
 
@@ -186,4 +206,3 @@ Based on field reports from creator communities (`r/StableDiffusion`, `r/comfyui
   [`content/moyu_dialogue/SOCIAL_POSTS.md`](file:///Users/peterridilla/Documents/fun/kanshu/videos/content/moyu_dialogue/SOCIAL_POSTS.md)
 - **Verification Stills & Walkthrough:**
   [`walkthrough.md`](file:///Users/peterridilla/.gemini/antigravity/brain/c6e7bc4c-4aa8-4c0e-ab96-62ca0cb3959a/walkthrough.md)
-

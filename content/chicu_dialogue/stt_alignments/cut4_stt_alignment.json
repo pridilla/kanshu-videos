@@ -1,0 +1,121 @@
+{
+  "language_code": "zho",
+  "language_probability": 0.9998321533203125,
+  "text": "咦？他，他居然在跟别的女生聊天。",
+  "words": [
+    {
+      "text": "咦",
+      "start": 0.779,
+      "end": 0.979,
+      "type": "word",
+      "logprob": -0.5238334536552429
+    },
+    {
+      "text": "？",
+      "start": 0.979,
+      "end": 1.599,
+      "type": "word",
+      "logprob": -0.038749001920223236
+    },
+    {
+      "text": "他",
+      "start": 1.599,
+      "end": 1.74,
+      "type": "word",
+      "logprob": -1.3828182090946939e-05
+    },
+    {
+      "text": "，",
+      "start": 1.74,
+      "end": 2.619,
+      "type": "word",
+      "logprob": -2.50339189733495e-06
+    },
+    {
+      "text": "他",
+      "start": 2.619,
+      "end": 2.739,
+      "type": "word",
+      "logprob": -1.1920928244535389e-07
+    },
+    {
+      "text": "居",
+      "start": 2.74,
+      "end": 2.839,
+      "type": "word",
+      "logprob": -1.5497195136049413e-06
+    },
+    {
+      "text": "然",
+      "start": 2.839,
+      "end": 2.96,
+      "type": "word",
+      "logprob": -1.5497195136049413e-06
+    },
+    {
+      "text": "在",
+      "start": 2.96,
+      "end": 3.259,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": "跟",
+      "start": 3.259,
+      "end": 3.419,
+      "type": "word",
+      "logprob": -1.1920928244535389e-07
+    },
+    {
+      "text": "别",
+      "start": 3.419,
+      "end": 3.46,
+      "type": "word",
+      "logprob": -2.0265558760002023e-06
+    },
+    {
+      "text": "的",
+      "start": 3.46,
+      "end": 3.639,
+      "type": "word",
+      "logprob": -2.0265558760002023e-06
+    },
+    {
+      "text": "女",
+      "start": 3.639,
+      "end": 3.819,
+      "type": "word",
+      "logprob": -1.4781842764932662e-05
+    },
+    {
+      "text": "生",
+      "start": 3.819,
+      "end": 3.899,
+      "type": "word",
+      "logprob": -1.4781842764932662e-05
+    },
+    {
+      "text": "聊",
+      "start": 3.899,
+      "end": 4.279,
+      "type": "word",
+      "logprob": -7.152555099310121e-07
+    },
+    {
+      "text": "天",
+      "start": 4.279,
+      "end": 4.5,
+      "type": "word",
+      "logprob": -7.152555099310121e-07
+    },
+    {
+      "text": "。",
+      "start": 4.5,
+      "end": 4.5,
+      "type": "word",
+      "logprob": -0.013837006874382496
+    }
+  ],
+  "transcription_id": "A9MHkmxxhaWa39AFftTV",
+  "audio_duration_secs": 5.152
+}
