@@ -147,6 +147,20 @@ Based on field reports from creator communities (`r/StableDiffusion`, `r/comfyui
 * ✅ **DO** execute the `scripts/gcp_cloud_gpu/batch_render_chicu.sh` (or equivalent) to dispatch the keyframes and audio to the MiniMax H3 cloud GPU. You must wait for the cloud rendering to finish and download the resulting `.mp4` files before moving to Stage 4 (Remotion).
 * **Why:** The keyframes are merely the starting reference points. Skipping Stage 3 results in a slideshow instead of an animated anime dialogue.
 
+### Rule 9: Re-Use Keyframes for Recurring Camera Angles (Cut 1 vs Cut 5)
+* ❌ **DO NOT** generate a completely new keyframe if the camera cuts back to the same character in the same angle (e.g., Maya reacting in Cut 1, and speaking again in Cut 5). This causes their clothing, hair, and background to morph, breaking temporal consistency.
+* ✅ **DO** reuse the exact same source keyframe image for H3 generation for any recurring angles. 
+
+### Rule 10: The Double Audio Echo (H3 Native Audio vs Remotion)
+* ❌ **DO NOT** play the original ElevenLabs `.mp3` audio simultaneously with the MiniMax H3 `.mp4` video in the Remotion timeline. 
+* **Why:** MiniMax H3 natively bakes the reference audio into its generated `.mp4`. Playing both causes a noticeable sound overlap/echo.
+* ✅ **DO** mute the video track and keep the pristine `.mp3`, or rely entirely on the `.mp4` audio. Only layer extra non-diegetic SFX (like table slaps) in Remotion.
+
+### Rule 11: Subtitle Alignment Requires ElevenLabs STT (Do Not Guess)
+* ❌ **DO NOT** attempt to guess subtitle word timings mathematically or distribute them evenly across the video duration. This causes subtitles to drift out of sync and videos to cut off prematurely.
+* ✅ **DO** use the ElevenLabs `with-timestamps` endpoint (Speech-To-Text) to extract the exact millisecond timestamps for every word/character. Feed this `.json` alignment file directly into the Remotion `AnimeSpeechBubble` component for perfect 1:1 synchronization.
+
+
 
 
 ---
@@ -166,6 +180,9 @@ Based on field reports from creator communities (`r/StableDiffusion`, `r/comfyui
 | **"Weird word coloring"** | Pre-coloring words before speech caused confusion. | Standardized: **Currently spoken word = Electric Yellow marker (`#FEF08A`)**; **Target Slang (`摸鱼`) = Crimson Red (`#DC2626`)**; All other words = Jet Black ink (`#18181B`). |
 | **"Remove outro"** | Outro lengthened video to 29.5s and diluted comedy punchline. | Trimmed composition immediately after Maya's Cut 5 punchline (**22.46s / 538 frames**). |
 | **"Voice sounded too timid and real"** | Default ElevenLabs stability and voice selection sounded like a polite podcast, lacking Seiyuu treble bite. | Calibrated voice profile: lowered stability to 0.30, added acting bracket directives, and documented Speech-to-Speech (STS) workflow. |
+| **"Cut 1 and Cut 5 are not consistent"** | Generated completely new keyframes for the same camera angle, causing the character's clothing and background to morph. | Reused the exact same keyframe asset for recurring cuts. |
+| **"Sound overlap / echo in final video"** | Remotion was playing both the original `.mp3` and the audio baked natively into the H3 `.mp4`. | Muted the duplicate dialogue audio track in Remotion; kept only SFX overlays. |
+| **"Subtitles are misaligned and videos cut at the end"** | Guessed word timings mathematically instead of using true STT data. | Pulled precise word-level JSON timings using ElevenLabs `with-timestamps` STT endpoint. |
 | **"Top bubble placement caused drop-off"** | `top: 70px` collided with TikTok header tabs and violated mobile reading gaze. | Re-anchored subtitle architecture to the lower-third with upward-pointing tails and top 1-line English hook. |
 
 ---
