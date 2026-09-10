@@ -135,6 +135,14 @@ Based on field reports from creator communities (`r/StableDiffusion`, `r/comfyui
 * Calculate target frames dynamically: `frames = round(duration_seconds * 24)`.
 * Padding frames beyond audio duration causes mouth-sync to drift and freezes the character in an awkward loop.
 
+### Rule 7: Spatial Realism & Background Geometry in Keyframes
+* ❌ **DO NOT** use the exact same 1:1 background image for both characters when they are talking to each other. It breaks spatial reality and makes it look like they are standing in the exact same spot.
+* ✅ **DO** generate opposing background angles for the reference keyframes. If the scene is a dialogue:
+  * **Angle A (Jia's shot):** Facing the window, backlit.
+  * **Angle B (Maya's shot):** Facing the interior wall, front-lit.
+* **Why:** Diffusion models will strictly animate whatever background is in the reference image. You must establish the 3D geometry of the room *before* sending the images to MiniMax H3.
+
+
 ---
 
 ## 5. Problems Encountered & User Feedback Analysis
