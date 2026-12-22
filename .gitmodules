@@ -1,0 +1,3 @@
+[submodule ".hermes-core"]
+	path = .hermes-core
+	url = /Users/peterridilla/Documents/fun/hermes-studio-core

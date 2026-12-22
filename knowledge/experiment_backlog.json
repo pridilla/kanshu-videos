@@ -1,0 +1,132 @@
+{
+  "schema_version": 2,
+  "updated_at": "2026-12-22",
+  "explore_exploit_ratio_target": {
+    "exploit_proven_formats": "65%",
+    "explore_new_formats_and_hooks": "35%"
+  },
+  "experiments": [
+    {
+      "id": "exp_01_watercolor_penguin_business_goose",
+      "slug": "penguin_business_goose",
+      "mode": "EXPLOIT",
+      "studio_format": "watercolor_studio",
+      "hook_archetype": "bizarre_literal_compound",
+      "hypothesis_id": "H2",
+      "title_en": "Why 'Penguin' in Chinese is Literally 'Standing Business Goose' (企鹅)",
+      "hook_banner_en": "PENGUIN = TIPTOE GOOSE?! 🐧",
+      "target_sentence_zh": "小企鹅站在冰山上，低头看水里的鱼。",
+      "target_sentence_pinyin": "Xiǎo qǐ'é zhàn zài bīngshān shàng, dītóu kàn shuǐ lǐ de yú.",
+      "target_sentence_en": "The little penguin stands on the iceberg, looking down at the fish in the water.",
+      "core_visual_decoys": [
+        "企 (qǐ = person standing on tiptoe expectantly) + 鹅 (é = goose) -> morphs into a dapper watercolor penguin!",
+        "冰山 (bīngshān = ice + mountain -> glistening watercolor iceberg)",
+        "低头看 (dītóu kàn = lower + head + hand-over-eye look -> penguin peers into shimmering water)"
+      ],
+      "spoken_comment_trigger": "Did you read that whole 14-character Chinese sentence at the end? Tell me which word clicked fastest: tiptoe-goose or ice-mountain!",
+      "target_duration_sec": 26,
+      "status": "queued"
+    },
+    {
+      "id": "exp_02_remotion_25s_sentence_decode_bet",
+      "slug": "decode_dragon_volcano_tea",
+      "mode": "EXPLOIT",
+      "studio_format": "remotion_decode",
+      "hook_archetype": "instant_decode_bet",
+      "hypothesis_id": "H2_H3",
+      "title_en": "Bet You Can Read This 8-Character Chinese Sentence in 24 Seconds",
+      "hook_banner_en": "READ CHINESE IN 24 SECONDS 🧠",
+      "target_sentence_zh": "大人坐火山口喝茶",
+      "target_sentence_pinyin": "Dàrén zuò huǒshānkǒu hē chá.",
+      "target_sentence_en": "A grown-up sits on the volcano crater drinking tea.",
+      "core_visual_decoys": [
+        "人 (person) -> 大 (arms stretched wide = big) -> 大人 (grown-up / VIP)",
+        "土 (earth) + 两人 (two people on ground) = 坐 (sit)",
+        "火 (flames) + 山 (three peaks) + 口 (open mouth) = 火山口 (volcano crater!)",
+        "口 + 喝 (drink) + 茶 (grass leaves + person + tree = tea)"
+      ],
+      "spoken_comment_trigger": "Pause before I say it — comment what 大人坐火山口喝茶 means if you decoded all 8 characters!",
+      "target_duration_sec": 25,
+      "status": "queued"
+    },
+    {
+      "id": "exp_03_rough_sketch_panda_bear_cat",
+      "slug": "panda_bear_cat_debate",
+      "mode": "EXPLORE",
+      "studio_format": "rough_studio",
+      "hook_archetype": "contradiction_slang",
+      "hypothesis_id": "H3",
+      "title_en": "Chinese Couldn't Decide If a Panda Is a Bear or a Cat — So It Used Both (熊猫)",
+      "hook_banner_en": "PANDA = BEAR-CAT?! 🐻🐱🐼",
+      "target_sentence_zh": "大熊猫坐在竹林里，慢慢吃竹子。",
+      "target_sentence_pinyin": "Dà xióngmāo zuò zài zhúlín lǐ, mànmàn chī zhúzi.",
+      "target_sentence_en": "The giant panda sits in the bamboo forest, slowly eating bamboo.",
+      "core_visual_decoys": [
+        "Boiling rough.js sketch Bear (熊) collides with Sketch Cat (猫) -> puffs into chubby Giant Panda (熊猫)!",
+        "竹 (bamboo stalks pictograph) doubles into 林 (forest) -> 竹林 (bamboo forest)"
+      ],
+      "spoken_comment_trigger": "Be honest: is a panda more BEAR (熊) or more CAT (猫)? Vote in the comments!",
+      "target_duration_sec": 24,
+      "status": "queued"
+    },
+    {
+      "id": "exp_04_zdog_3d_computer_electric_brain",
+      "slug": "electric_brain_everyday_tech",
+      "mode": "EXPLORE",
+      "studio_format": "zdog_studio",
+      "hook_archetype": "bizarre_literal_compound",
+      "hypothesis_id": "H2",
+      "title_en": "Modern Tech in Chinese Sounds Like Sci-Fi Poetry (电脑 = Electric Brain)",
+      "hook_banner_en": "CHINESE TECH WORDS ARE GENIUS ⚡🧠",
+      "target_sentence_zh": "我关掉电脑，打开手机看书。",
+      "target_sentence_pinyin": "Wǒ guāndiào diànnǎo, dǎkāi shǒujī kànshū.",
+      "target_sentence_en": "I turn off my computer and open my phone to read a book.",
+      "core_visual_decoys": [
+        "3D Zdog lightning bolt (电) plugs into glowing pink brain (脑) -> rotates into laptop (电脑 = computer)!",
+        "3D hand (手) + machine gear (机) -> snaps into smartphone (手机 = cell phone)!",
+        "Hand-over-eye (看) + open 3D book (书) -> 看书 (kànshū = reading books!)"
+      ],
+      "spoken_comment_trigger": "Which literal invention wins: Electric Brain for computer, or Hand Machine for phone?",
+      "target_duration_sec": 26,
+      "status": "queued"
+    },
+    {
+      "id": "exp_05_papercraft_slacking_touching_fish",
+      "slug": "papercraft_moyu_touching_fish",
+      "mode": "EXPLORE",
+      "studio_format": "papercraft_studio",
+      "hook_archetype": "contradiction_slang",
+      "hypothesis_id": "H2",
+      "title_en": "Why Procrastinating at Work Is Called 'Touching Fish' (摸鱼) in China",
+      "hook_banner_en": "SLACKING OFF = TOUCHING FISH?! 🐟",
+      "target_sentence_zh": "老板不在办公室，大家都在偷偷摸鱼！",
+      "target_sentence_pinyin": "Lǎobǎn bú zài bàngōngshì, dàjiā dōu zài tōutōu mōyú!",
+      "target_sentence_en": "The boss isn't in the office — everyone is secretly touching fish (slacking off)!",
+      "core_visual_decoys": [
+        "Handmade layered paper cutout desk worker sneaking a giant shimmering paper koi fish (摸鱼) behind a laptop while the boss walks out!"
+      ],
+      "spoken_comment_trigger": "Are you 'touching fish' (摸鱼) right now watching TikTok? Confess below!",
+      "target_duration_sec": 23,
+      "status": "queued"
+    },
+    {
+      "id": "exp_06_watercolor_little_prince_fox_sentence",
+      "slug": "little_prince_chinese_sentence",
+      "mode": "EXPLOIT",
+      "studio_format": "watercolor_studio",
+      "hook_archetype": "famous_book_sentence",
+      "hypothesis_id": "H2_H3",
+      "title_en": "Read The Little Prince's Most Famous Line in Chinese, Word by Word",
+      "hook_banner_en": "THE LITTLE PRINCE IN CHINESE 🦊🌹",
+      "target_sentence_zh": "真正重要的东西，用眼睛是看不见的。",
+      "target_sentence_pinyin": "Zhēnzhèng zhòngyào de dōngxi, yòng yǎnjing shì kànbújiàn de.",
+      "target_sentence_en": "What is truly essential is invisible to the eye.",
+      "core_visual_decoys": [
+        "Progressive p5.brush watercolor Little Prince, glowing desert rose, and little fox appearing above the open book as each word is tapped: 东西 (east-west = things), 眼睛 (eyes), 看不见 (look-not-perceive = invisible)!"
+      ],
+      "spoken_comment_trigger": "Comment the next book you want to read one sentence of in Chinese!",
+      "target_duration_sec": 28,
+      "status": "queued"
+    }
+  ]
+}

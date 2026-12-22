@@ -1,0 +1,89 @@
+{
+  "brand_id": "kanshu",
+  "brand_name": "Kanshu (@kanshu.app)",
+  "language": "en-zh",
+  "block_cloud_gpu": true,
+  "models": {
+    "animator": "Gemini Carbon (High)",
+    "critic_gate1": "Gemini Neon (XHigh)",
+    "critic_gate2_visual_snob": "Gemini Neon (High)"
+  },
+  "inner_loop": {
+    "max_iterations": 10,
+    "plateau_pivot_after_stalls": 2,
+    "plateau_min_delta": 0.25,
+    "require_visual_snob_gate2": true,
+    "require_pairwise_benchmark": true,
+    "min_red_team_flaws": 3
+  },
+  "critic": {
+    "min_overall_pass": 8.7,
+    "min_pillar_pass": 8.0,
+    "min_visual_snob_pass": 8.5,
+    "gold_benchmark_proxy": "knowledge/benchmarks/gold_benchmark_proxy.mp4",
+    "pillars": {
+      "hook_0_3s_score": 0.22,
+      "visual_craft_and_clarity_score": 0.18,
+      "pacing_and_motion_score": 0.15,
+      "hanzi_pinyin_and_safezone_score": 0.12,
+      "audio_tones_and_sync_score": 0.15,
+      "engagement_and_learning_payoff_score": 0.10,
+      "loop_and_ending_score": 0.08
+    },
+    "binary_disqualifiers": [
+      "ugly_or_amateur_visuals",
+      "stiff_or_robotic_motion",
+      "weak_0_3s_hook",
+      "foreign_language_swipe_risk",
+      "broken_hanzi_or_pinyin_diacritics",
+      "safezone_or_text_collision",
+      "flat_or_unsynced_audio_or_tones",
+      "no_aha_or_spoken_comment_trigger",
+      "bloated_dead_outro",
+      "fails_viral_benchmark_bar"
+    ]
+  },
+  "video_specs": {
+    "allowed_resolutions": [
+      [1080, 1920],
+      [720, 1280]
+    ],
+    "min_duration_sec": 10.0,
+    "max_duration_sec": 65.0
+  },
+  "tiktok": {
+    "expected_handle": "@kanshu.app",
+    "profile_url": "https://www.tiktok.com/@kanshu.app",
+    "vpn_location": "London",
+    "vpn_country_codes": ["GB", "UK"],
+    "browser_mode": "isolated_brave",
+    "profile_dir": "~/.hermes-studio/profiles/kanshu",
+    "default_schedule_time": "17:00",
+    "timezone": "Europe/London",
+    "scheduled_upload_mode": "draft"
+  },
+  "studios": [
+    "watercolor_studio",
+    "rough_studio",
+    "zdog_studio",
+    "papercraft_studio",
+    "remotion_decode",
+    "remotion_walkthrough",
+    "remotion_etymology",
+    "new_web_canvas"
+  ],
+  "brand_skills": {
+    "script": "kanshu-concept-script",
+    "audio": "kanshu-audio-pacing",
+    "visual": "kanshu-studio-router"
+  },
+  "paths": {
+    "backlog": "knowledge/experiment_backlog.json",
+    "ledger": "analytics/published_videos.json",
+    "runs_dir": "analytics/runs",
+    "memory": "hermes/MEMORY.md",
+    "soul": "hermes/SOUL.md",
+    "evolution_log": "hermes/EVOLUTION_LOG.md",
+    "cache_dir": ".cache"
+  }
+}
