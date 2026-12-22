@@ -212,6 +212,24 @@
         "hold_3s_pct": null,
         "watched_full_video_pct": null
       }
+    },
+    {
+      "episode_id": "spot_the_impostor_hanzi_3level",
+      "title": "Spot the 1 Impostor Chinese Character (3 Levels: 木/本, 王/玉, 土/士)",
+      "tiktok_url": "https://www.tiktok.com/tiktokstudio/content?tab=draft",
+      "published_at": "2026-12-22T14:44:32.434101+00:00",
+      "studio_format": "new_web_canvas",
+      "content_format": "visual_perception_impostor_grid",
+      "audience_angle": "interactive_brain_game",
+      "hook_archetype": "timed_visual_impostor_challenge",
+      "mention_app": false,
+      "audio_experiment": null,
+      "hypothesis_id": "H11_IMPOSTOR_GRID_READING_UNLOCK",
+      "iterations_taken": 10,
+      "critic_report_path": "analytics/runs/spot_the_impostor_hanzi_3level/inner_critic_report.json",
+      "manifest_path": "content/spot_the_impostor_hanzi_3level/episode_manifest.json",
+      "metrics_24h_path": null,
+      "status": "pending_24h_review"
     }
   ]
 }
