@@ -3,6 +3,12 @@
   "brand_name": "Kanshu (@kanshu.app)",
   "language": "en-zh",
   "block_cloud_gpu": true,
+  "funnel": {
+    "north_star_goal": "Drive organic iOS App Store conversions for Kanshu (id6762062368) via high-variance, value-first viral TikToks (<=10% explicit app mentions)",
+    "ios_app_store_url": "https://apps.apple.com/app/kanshu-app-ai-chinese-reader/id6762062368",
+    "max_app_mention_rate": 0.10,
+    "min_explore_variance_ratio": 0.45
+  },
   "models": {
     "animator": "Gemini Carbon (High)",
     "critic_gate1": "Gemini Neon (XHigh)",
@@ -22,24 +28,25 @@
     "min_visual_snob_pass": 8.5,
     "gold_benchmark_proxy": "knowledge/benchmarks/gold_benchmark_proxy.mp4",
     "pillars": {
-      "hook_0_3s_score": 0.22,
-      "visual_craft_and_clarity_score": 0.18,
-      "pacing_and_motion_score": 0.15,
-      "hanzi_pinyin_and_safezone_score": 0.12,
-      "audio_tones_and_sync_score": 0.15,
-      "engagement_and_learning_payoff_score": 0.10,
-      "loop_and_ending_score": 0.08
+      "hook_0_2s_scroll_stop_score": 0.24,
+      "concept_originality_and_viewer_value_score": 0.16,
+      "visual_craft_and_clarity_score": 0.16,
+      "pacing_and_retention_arc_score": 0.14,
+      "typography_safezone_and_language_accuracy_score": 0.10,
+      "audio_energy_and_sync_score": 0.12,
+      "funnel_curiosity_and_comment_trigger_score": 0.08
     },
     "binary_disqualifiers": [
+      "boring_or_predictable_concept",
+      "weak_0_2s_scroll_stop_hook",
       "ugly_or_amateur_visuals",
-      "stiff_or_robotic_motion",
-      "weak_0_3s_hook",
-      "foreign_language_swipe_risk",
-      "broken_hanzi_or_pinyin_diacritics",
+      "stiff_or_dead_pacing",
+      "unintended_foreign_language_swipe_barrier",
+      "broken_typography_or_mandarin_diacritics_or_tones",
       "safezone_or_text_collision",
-      "flat_or_unsynced_audio_or_tones",
-      "no_aha_or_spoken_comment_trigger",
-      "bloated_dead_outro",
+      "flat_or_unsynced_audio",
+      "zero_comment_share_or_profile_curiosity_trigger",
+      "unauthorized_app_pitch_violation",
       "fails_viral_benchmark_bar"
     ]
   },
@@ -48,7 +55,7 @@
       [1080, 1920],
       [720, 1280]
     ],
-    "min_duration_sec": 10.0,
+    "min_duration_sec": 7.0,
     "max_duration_sec": 65.0
   },
   "tiktok": {
@@ -63,17 +70,16 @@
     "scheduled_upload_mode": "draft"
   },
   "studios": [
+    "google_flow_hybrid",
+    "remotion_kinetic",
     "watercolor_studio",
     "rough_studio",
     "zdog_studio",
     "papercraft_studio",
-    "remotion_decode",
-    "remotion_walkthrough",
-    "remotion_etymology",
-    "google_flow_hybrid",
     "new_web_canvas"
   ],
   "brand_skills": {
+    "ideator": "kanshu-growth-ideator",
     "script": "kanshu-concept-script",
     "audio": "kanshu-audio-pacing",
     "visual": "kanshu-studio-router"

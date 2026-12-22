@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-22",
+  "instructions": "Evolving gene pool of 0.0-2.0s scroll-stopping hook mechanisms. Updated recursively by hermes-self-evolution and kanshu-growth-ideator after empirical TikTok runs.",
+  "hook_genes": [
+    {
+      "gene_id": "HG01_method_betrayal_attack",
+      "psych_mechanism": "Attacks a painful sunk-cost habit our target iOS user currently suffers from (streaks/flashcards without reading ability).",
+      "template": "You can have a [N]-day [habit] streak and still fail to read [tiny real-world Chinese thing] — because [1-line twist].",
+      "example": "You can have a 500-day flashcard streak and still freeze on a 4-word Shanghai coffee menu.",
+      "win_weight": 1.20,
+      "times_tested": 0,
+      "status": "active"
+    },
+    {
+      "gene_id": "HG02_ego_level_test",
+      "psych_mechanism": "Turns passive scrolling into an immediate ego/skill game the viewer refuses to lose before Level 3.",
+      "template": "90% of ears miss Level 3 of this Mandarin [sound/reading] test. Level 1: [easy]...",
+      "example": "90% of English speakers fail Level 3 of this 4-tone ear test.",
+      "win_weight": 1.25,
+      "times_tested": 1,
+      "notes": "Decode challenge hit 800 views at 41s; hypothesis: 18-24s 3-level test doubles completion & comments.",
+      "status": "active"
+    },
+    {
+      "gene_id": "HG03_subtitles_lied_fandom",
+      "psych_mechanism": "Hooks massive sci-fi/C-drama/webnovel fandoms by revealing hidden meaning lost in English translation.",
+      "template": "English subtitles translated this iconic [Show/Book] warning as '[bland English]'. The actual Chinese is 10x darker.",
+      "example": "Netflix translated Three-Body's famous warning as 'Do not answer.' The actual 4 Chinese characters hit way colder.",
+      "win_weight": 1.30,
+      "times_tested": 0,
+      "status": "active"
+    },
+    {
+      "gene_id": "HG04_declarative_absurdity_shock",
+      "psych_mechanism": "Instant bizarre juxtaposition on Frame 0 (proven top @kanshu.app historical performer: 925 views on 喜欢, 824 on 猫头鹰).",
+      "template": "[Everyday concept] in Chinese is literally [absurd concrete image] — and once you see it, you can't unsee it.",
+      "example": "Chinese has no chill: 'I like you' literally combines beating a war drum with cheering breathless.",
+      "win_weight": 1.15,
+      "times_tested": 5,
+      "notes": "Proven ~820-925 view baseline, 2.4-2.8% likes; needs spoken debate/test ending to break 1k+ comment barrier.",
+      "status": "active"
+    },
+    {
+      "gene_id": "HG05_relatable_pain_smash_pov",
+      "psych_mechanism": "8-14s high-velocity comedic contrast (modeled on @duolingo 2.5M-view teardown & 819-view 9s Hagrid dialogue).",
+      "template": "POV: [Confident textbook milestone] vs [brutal/hilarious real Chinese reality 0.8s later].",
+      "example": "POV: Acing HSK 3 vs opening an actual Chinese group chat for 4 seconds.",
+      "win_weight": 1.20,
+      "times_tested": 1,
+      "status": "active"
+    },
+    {
+      "gene_id": "HG06_passive_classroom_question",
+      "psych_mechanism": "Rhetorical teacher question ('Ever wondered why the character X means Y?').",
+      "template": "Why does the character [X] contain [Y]?",
+      "example": "Why does 爱情 contain a friend and a heart?",
+      "win_weight": 0.30,
+      "times_tested": 6,
+      "notes": "EMPIRICALLY RETIRED: Triggers passive school fatigue & 336-view slump unless reframed as bizarre declarative shock.",
+      "status": "retired"
+    }
+  ]
+}

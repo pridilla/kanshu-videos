@@ -1,25 +1,23 @@
-# AGENTS.md — Kanshu (@kanshu.app) Autonomous Video Studio Rules
+# AGENTS.md — Kanshu (@kanshu.app) Autonomous iOS Growth & Viral Lab Rules
 
 Inherits universal Hermes laws from `.hermes-core/plugins/hermes-studio-core/rules/AGENTS.md` (mounted via `.agents/plugins.json`).
 
-## Session Start Protocol (Mandatory)
-1. Read `studio.json`, `hermes/SOUL.md`, and `hermes/MEMORY.md`.
-2. Check `knowledge/experiment_backlog.json` and `analytics/published_videos.json`.
+## North Star & Session Start Protocol
+- **Ultimate Goal:** Drive organic iOS App Store conversions for **Kanshu** (`https://apps.apple.com/app/kanshu-app-ai-chinese-reader/id6762062368` / `kanshu.app`).
+- **Zero Format Dogma:** NEVER assume videos must be "short stories" or "etymology." Always run `.agents/skills/kanshu-growth-ideator/SKILL.md` (as a dedicated **`Gemini Neon (XHigh)`** Ideator Subagent) + `hermes-viral-benchmark` to explore live target-audience trends and invent high-variance formats.
+- Read `studio.json`, `hermes/SOUL.md`, `hermes/MEMORY.md`, `knowledge/hook_patterns.json`, and `knowledge/target_audience_radar.json` at session start.
 
-## Kanshu-Specific Non-Negotiables
-1. **Zero Cloud GPU Bills & Zero Local Diffusion Models — Strict Google Flow Browser Rule:**
-   - Remote cloud GPU (`gcp_cloud_gpu`, Vertex/Veo REST APIs, MiniMax H3, Runway, Kling) AND local heavy diffusion video models (local ComfyUI, Wan, AnimateDiff) are **strictly forbidden**.
-   - Build programmatic animations locally via `watercolor_studio/`, `rough_studio/`, `zdog_studio/`, `papercraft_studio/`, `engine/` (Remotion), or newly authored HTML5 Canvas/SVG/GSAP studios.
-   - **Whenever you need realistic/cinematic video OR diffusion-animated 2D/3D video shots (`google_flow_hybrid`)**, **STRICTLY use Google Flow 2.0 via browser (`google-flow-ui-video` on `https://flow.google.com/` over Brave port `9223` / `~/.brave-flow-mcp` with CyberGhost VPN disconnected)** to generate textless 9:16 visual clips at \$0.00 API cost, then composite crisp Hanzi, `Roboto Bold` Pinyin, Frame-0 English Curiosity Banners, and `eleven_v3` audio on top in Remotion!
-2. **Animator vs. Blind Two-Gate Critic Split (Up to 10 Iterations):**
-   - Delegate all animation coding and visual iterations to **`Gemini Carbon (High)`** (`invoke_subagent`).
-   - Run **up to 10 Inner-Loop iterations** through `hermes-multimodal-critic`:
-     - **Gate 1:** Fresh stateless **`Gemini Neon (XHigh)`** subagent (zero iteration count disclosed!) watching `review_proxy` + `contact_sheet` + `gold_benchmark_proxy` (`overall >= 8.7`, `min_pillar >= 8.0`, `0` binary disqualifiers, `>= 3` red-team flaws).
-     - **Gate 2:** Fresh stateless **`Gemini Neon (High)`** Visual Craft Snob inspecting visuals ONLY without audio/script halo effect (`>= 8.5`, `0` visual defects).
-   - If scores stall (`< 0.25` lift over 2 iterations), force a **bold creative/visual redesign** instead of cosmetic nudges.
-3. **Mandarin & Mobile Retention Laws:**
-   - **Never trigger the Foreign-Content Immediate Swipe:** Frame 0 MUST display an instant, high-contrast English curiosity hook (`top: 210–250px`) or spoken cognitive-dissonance English opener inside `0.0–1.5s`.
-   - **Tone & Pinyin Accuracy:** Always synthesize Mandarin via `eleven_v3` (or `eleven_v4` when verified on Chinese tones — NEVER `eleven_multilingual_v2`, which flattens Mandarin tones) and render Unicode Pinyin tone diacritics (`ā á ǎ à`) cleanly (`Roboto Bold` / `Inter`).
-   - **Safe Zone (1080×1920):** `top >= 210px`, `bottom >= 440px`, `left >= 84px`, `right >= 168px`.
-4. **Isolated TikTok Ops (`@kanshu.app` + London VPN):**
-   - Always connect CyberGhost VPN to **London** (`python3 .hermes-core/cli/cyberghost_vpn.py connect --config studio.json`) before launching the isolated Brave profile (`~/.hermes-studio/profiles/kanshu`) via `node .hermes-core/cli/tiktok_studio_ops.mjs`, verify `@kanshu.app`, and ALWAYS disconnect VPN immediately afterward.
+## Kanshu Non-Negotiables
+1. **The 90 / 10 Value-to-Conversion Funnel (`<= 10%` App Mentions!):**
+   - Run `python3 .hermes-core/cli/evolution_tracker.py app-mention-budget --config studio.json` before scripting.
+   - **>= 90% of videos (`mention_app: false`)** MUST contain **ZERO** mention of Kanshu, `"app"`, logo outros, or `"link in bio"` in the video or caption — converting purely via viewer delight, comment debates, and `@kanshu.app` profile curiosity (`unauthorized_app_pitch_violation` triggers instant Critic hard-fail).
+   - **<= 10% of videos (`mention_app: true`)** are unlocked only after 9 pure-value videos ship, framed as authentic founder/learner stories or comment-reply demos.
+2. **High Variance & Recursive Meta-Improvement:**
+   - Run `python3 .hermes-core/cli/evolution_tracker.py variance-audit --config studio.json`. Never repeat the prior video's `(content_format, hook_archetype)` and keep `>= 45%` Explore/Wildcard variance.
+   - Treat research, hooks (`knowledge/hook_patterns.json`), hunting cohorts (`knowledge/target_audience_radar.json`), and `kanshu-growth-ideator/SKILL.md` as **recursively self-improving systems** updated every Outer-Loop cycle — never one-off static docs!
+3. **Zero Cloud GPU / Zero Local Video Diffusion — Strict Google Flow Browser Rule:**
+   - Remote cloud GPU (`gcp_cloud_gpu`, paid Veo/MiniMax/Runway/Kling APIs) and local heavy diffusion models (ComfyUI/Wan/AnimateDiff) are **forbidden**.
+   - Use programmatic studios (`remotion`, `watercolor_studio`, `rough_studio`, `zdog_studio`, `papercraft_studio`, or brand-new `new_web_canvas` HTML5/SVG/GSAP games/visuals coded by **`Gemini Carbon (High)`**), OR **`google_flow_hybrid`** (strictly generating textless realistic or 2D/3D diffusion shots via **Google Flow 2.0 in Brave port `9223` `~/.brave-flow-mcp`** with VPN disconnected, composited in Remotion).
+4. **Up to 10× Blind Two-Gate Anti-Complacency Critic + Isolated `@kanshu.app` TikTok Ops:**
+   - Gate 1 (`Gemini Neon (XHigh)`, `>= 8.7` overall, `>= 8.0` min, 11 binary disqualifiers, pairwise Gold Benchmark, `>= 3` red-team flaws) + Gate 2 (`Gemini Neon (High)` Visual Craft Snob `>= 8.5`).
+   - Connect CyberGhost VPN to **London** via `.hermes-core/cli/cyberghost_vpn.py` mutex before launching isolated Brave (`~/.hermes-studio/profiles/kanshu`), assert `@kanshu.app`, and disconnect VPN immediately afterward.

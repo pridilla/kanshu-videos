@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-22",
+  "target_icp": "English-speaking iOS users curious about Mandarin Chinese, frustrated language-app streakers, C-drama/webnovel/manhua/sci-fi fans, China travelers, heritage learners, and polyglot self-improvers likely to install Kanshu iOS (id6762062368).",
+  "cohorts": [
+    {
+      "cohort_id": "polyglot_and_method_contrarians",
+      "description": "Creators challenging traditional flashcards/streaks, comprehensible input advocates, rapid reading & immersion breakthroughs.",
+      "seed_channels": ["@xiaomanyc", "@mandarinblueprint", "@steve.kaufmann", "@mattvsjapan"],
+      "search_queries": ["comprehensible input chinese", "why duolingo doesnt work chinese", "reading chinese breakthrough"],
+      "empirical_conversion_weight": 1.25,
+      "last_scanned_at": "2026-12-22"
+    },
+    {
+      "cohort_id": "cdrama_webnovel_scifi_fandom",
+      "description": "Massive passionate readership of Three-Body Problem, Danmei (TGCF/MDZS), Lord of the Mysteries, Xianxia, C-dramas & Manhua who desperately wish they could read raw originals.",
+      "seed_channels": ["@netflix", "@viki", "@crunchyroll"],
+      "search_queries": ["chinese webnovel untranslatable", "three body problem chinese original line", "cdrama subtitle translation vs actual meaning"],
+      "empirical_conversion_weight": 1.30,
+      "last_scanned_at": null
+    },
+    {
+      "cohort_id": "unhinged_character_and_learner_comedy",
+      "description": "Ultra-short (8-16s) relatable pain skits, mascot comedy, HSK expectation vs Chinese group-chat reality.",
+      "seed_channels": ["@duolingo", "@yoyochinese"],
+      "search_queries": ["learning chinese meme pov", "chinese tones expectation vs reality"],
+      "empirical_conversion_weight": 1.15,
+      "last_scanned_at": "2026-12-22"
+    },
+    {
+      "cohort_id": "real_world_china_street_and_culture_shock",
+      "description": "Street signs, bizarre translation fails, Chongqing/Shanghai cyberpunk aesthetics, ordering food, texting slang.",
+      "seed_channels": ["@xiaomanyc"],
+      "search_queries": ["china street signs funny translation", "chongqing cyberpunk chinese", "wechat slang chinese"],
+      "empirical_conversion_weight": 1.10,
+      "last_scanned_at": null
+    },
+    {
+      "cohort_id": "interactive_brain_and_perception_games",
+      "description": "Gamified 15-25s viewer tests ('90% fail Level 3', tone ear test, speed-reading unlock before timer ends) driving massive comment & save rates.",
+      "seed_channels": [],
+      "search_queries": ["tone test mandarin level 1 to 5", "can you read this in 15 seconds language trick"],
+      "empirical_conversion_weight": 1.20,
+      "last_scanned_at": null
+    }
+  ]
+}
