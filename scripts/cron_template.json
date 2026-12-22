@@ -1,0 +1,40 @@
+{
+  "builtin": "schedule",
+  "args": [
+    "CRON_TZ=Europe/London 0 11 * * *",
+    "agentapi",
+    "new-conversation",
+    "--model=gemini-4-neon-high",
+    "--",
+    "You are running the autonomous daily Kanshu (@kanshu.app) Hermes Evolution & Production Loop in /Users/peterridilla/Documents/fun/kanshu/videos. Read studio.json, AGENTS.md, hermes/SOUL.md, and hermes/MEMORY.md first. Phase 1 (Outer Loop): Run `python3 .hermes-core/cli/evolution_tracker.py pending-reviews --config studio.json` (12h+ window). If any published episode is ready for review, execute `hermes-tiktok-ops` (`python3 .hermes-core/cli/cyberghost_vpn.py connect --config studio.json` -> `node .hermes-core/cli/tiktok_studio_ops.mjs analytics --config studio.json ...` verifying handle == `@kanshu.app` -> ALWAYS run `python3 .hermes-core/cli/cyberghost_vpn.py disconnect --config studio.json` immediately afterward) to pull TikTok Studio metrics + `retention_curve.png`, then execute `hermes-self-evolution` to reconcile predictions vs reality, run `format-scoreboard`, update `hermes/MEMORY.md` (<= 3,000 chars), patch skills/studio code, log in `hermes/EVOLUTION_LOG.md`, and git commit. Phase 2 (Inner Loop — Local Only, Max 10 Iterations): Load `hermes-orchestrator`, pick the next queued Explore/Exploit experiment in `knowledge/experiment_backlog.json`, design the script (`kanshu-concept-script` with Frame-0 English Curiosity Banner + spoken comment/decode trigger), master audio (`kanshu-audio-pacing` with `eleven_v3` + `scribe_v3` + tactile foley), and spawn a `Gemini Carbon (High)` Animator subagent (`kanshu-studio-router`) to build and render the local programmatic animation (NEVER use remote cloud GPU). Run `python3 .hermes-core/cli/prepare_video_review.py prepare --config studio.json --video <mp4>` and execute ruthless stateless blind two-gate critique (`hermes-multimodal-critic`: Gate 1 `Gemini Neon (XHigh)` against `gold_benchmark_proxy.mp4` + 10 binary disqualifiers + >=8.7/8.0 bar; Gate 2 `Gemini Neon (High)` Visual Craft Snob >=8.5), repeating up to 10 iterations (with structural creative pivots if stalled twice) until `final_gate_passed: true`. Phase 3 (Publish / Draft to @kanshu.app): Commit all episode and memory updates cleanly (`git status` clean), connect London VPN via mutex, upload to `@kanshu.app` via `tiktok_studio_ops.mjs upload` (mode `draft`, pausing cleanly without bypassing if login/CAPTCHA is required), record via `evolution_tracker.py record-publish`, and confirm CyberGhost VPN is disconnected (`cyberghost_vpn.py disconnect --config studio.json`). Expected deliverable: `analytics/runs/<episode_id>/inner_critic_report.json` with `final_gate_passed: true` and updated `analytics/published_videos.json`."
+  ],
+  "restart_policy": "always",
+  "display_name": "Kanshu Daily Evolution & Production Loop",
+  "description": "Every day at 11:00 AM (Europe/London), pulls @kanshu.app TikTok retention analytics via isolated Brave profile + London VPN, evolves Hermes memory and skills, then autonomously animates (via Gemini Carbon) and passes a new local video through up to 10 anti-complacency two-gate Critic iterations.",
+  "agent_permissions": {
+    "workspace_uris": [
+      "file:///Users/peterridilla/Documents/fun/kanshu/videos"
+    ],
+    "access_grants": [
+      "command(python3)",
+      "command(node)",
+      "command(npx remotion)",
+      "command(npx tsc)",
+      "command(npm run)",
+      "command(ffmpeg)",
+      "command(ffprobe)",
+      "command(yt-dlp)",
+      "command(git status)",
+      "command(git add)",
+      "command(git commit)",
+      "command(git diff)",
+      "command(open)",
+      "command(curl)",
+      "read_file(/Users/peterridilla/.hermes-studio)",
+      "write_file(/Users/peterridilla/.hermes-studio)",
+      "execute_url(www.tiktok.com)",
+      "execute_url(tiktok.com)",
+      "execute_url(studio.tiktok.com)"
+    ]
+  }
+}

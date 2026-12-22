@@ -2,5 +2,216 @@
   "schema_version": 2,
   "brand_id": "kanshu",
   "expected_handle": "@kanshu.app",
-  "episodes": []
+  "episodes": [
+    {
+      "episode_id": "hp_rough_hagrid_4lines",
+      "title": "Can you follow all 4 lines of Hagrid & Harry conversation in Mandarin?",
+      "tiktok_url": "https://www.tiktok.com/@kanshu.app/video/7698393811675893014",
+      "published_at": "2026-10-19T12:00:00Z",
+      "studio_format": "rough_studio",
+      "hook_archetype": "instant_decode_bet",
+      "is_historical_backfill": true,
+      "metrics_24h_path": "analytics/runs/hp_rough_hagrid_4lines/tiktok_metrics_24h.json",
+      "status": "evolved",
+      "last_reconciliation": {
+        "episode_id": "hp_rough_hagrid_4lines",
+        "studio_format": "rough_studio",
+        "views": 819,
+        "like_rate_pct": 1.22,
+        "share_save_ratio_pct": 0.12,
+        "comment_rate_pct": 0.0,
+        "hold_3s_pct": null,
+        "watched_full_video_pct": null
+      }
+    },
+    {
+      "episode_id": "hp_rough_owl_sketchbook",
+      "title": "Why is owl called a cat-headed eagle in Chinese?! (Sketchbook)",
+      "tiktok_url": "https://www.tiktok.com/@kanshu.app/video/7698010326037564694",
+      "published_at": "2026-10-18T12:00:00Z",
+      "studio_format": "rough_studio",
+      "hook_archetype": "bizarre_literal_compound",
+      "is_historical_backfill": true,
+      "metrics_24h_path": "analytics/runs/hp_rough_owl_sketchbook/tiktok_metrics_24h.json",
+      "status": "evolved",
+      "last_reconciliation": {
+        "episode_id": "hp_rough_owl_sketchbook",
+        "studio_format": "rough_studio",
+        "views": 295,
+        "like_rate_pct": 3.05,
+        "share_save_ratio_pct": 0.0,
+        "comment_rate_pct": 0.0,
+        "hold_3s_pct": null,
+        "watched_full_video_pct": null
+      }
+    },
+    {
+      "episode_id": "hp_watercolor_owl_letter",
+      "title": "Why is owl called a cat-headed eagle in Chinese?! (Watercolor)",
+      "tiktok_url": "https://www.tiktok.com/@kanshu.app/video/7697292047610301718",
+      "published_at": "2026-10-16T12:00:00Z",
+      "studio_format": "watercolor_studio",
+      "hook_archetype": "bizarre_literal_compound",
+      "is_historical_backfill": true,
+      "metrics_24h_path": "analytics/runs/hp_watercolor_owl_letter/tiktok_metrics_24h.json",
+      "status": "evolved",
+      "last_reconciliation": {
+        "episode_id": "hp_watercolor_owl_letter",
+        "studio_format": "watercolor_studio",
+        "views": 824,
+        "like_rate_pct": 1.46,
+        "share_save_ratio_pct": 0.12,
+        "comment_rate_pct": 0.0,
+        "hold_3s_pct": null,
+        "watched_full_video_pct": null
+      }
+    },
+    {
+      "episode_id": "hp_watercolor_dursley_sentence",
+      "title": "Read one sentence of Harry Potter in Chinese with me, word by word",
+      "tiktok_url": "https://www.tiktok.com/@kanshu.app/video/7696919372824186134",
+      "published_at": "2026-10-15T12:00:00Z",
+      "studio_format": "watercolor_studio",
+      "hook_archetype": "famous_book_sentence",
+      "is_historical_backfill": true,
+      "metrics_24h_path": "analytics/runs/hp_watercolor_dursley_sentence/tiktok_metrics_24h.json",
+      "status": "evolved",
+      "last_reconciliation": {
+        "episode_id": "hp_watercolor_dursley_sentence",
+        "studio_format": "watercolor_studio",
+        "views": 812,
+        "like_rate_pct": 2.83,
+        "share_save_ratio_pct": 0.12,
+        "comment_rate_pct": 0.0,
+        "hold_3s_pct": null,
+        "watched_full_video_pct": null
+      }
+    },
+    {
+      "episode_id": "decode_7char_challenge",
+      "title": "7-Character Decode Challenge (人休，看森林火山)",
+      "tiktok_url": "https://www.tiktok.com/@kanshu.app/video/7696605543842008342",
+      "published_at": "2026-10-14T12:00:00Z",
+      "studio_format": "remotion_decode",
+      "hook_archetype": "instant_decode_bet",
+      "is_historical_backfill": true,
+      "metrics_24h_path": "analytics/runs/decode_7char_challenge/tiktok_metrics_24h.json",
+      "status": "evolved",
+      "last_reconciliation": {
+        "episode_id": "decode_7char_challenge",
+        "studio_format": "remotion_decode",
+        "views": 800,
+        "like_rate_pct": 0.62,
+        "share_save_ratio_pct": 0.12,
+        "comment_rate_pct": 0.12,
+        "hold_3s_pct": null,
+        "watched_full_video_pct": null
+      }
+    },
+    {
+      "episode_id": "etymology_15_jiayou",
+      "title": "Why GOOD LUCK in Chinese literally means ADD OIL (加油)",
+      "tiktok_url": "https://www.tiktok.com/@kanshu.app/video/7682857987018394902",
+      "published_at": "2026-09-07T12:00:00Z",
+      "studio_format": "remotion_etymology",
+      "hook_archetype": "bizarre_literal_compound",
+      "is_historical_backfill": true,
+      "metrics_24h_path": "analytics/runs/etymology_15_jiayou/tiktok_metrics_24h.json",
+      "status": "evolved",
+      "last_reconciliation": {
+        "episode_id": "etymology_15_jiayou",
+        "studio_format": "remotion_etymology",
+        "views": 803,
+        "like_rate_pct": 2.62,
+        "share_save_ratio_pct": 0.25,
+        "comment_rate_pct": 0.12,
+        "hold_3s_pct": null,
+        "watched_full_video_pct": null
+      }
+    },
+    {
+      "episode_id": "etymology_14_maodun",
+      "title": "Why CONTRADICTION combines SPEAR + SHIELD (矛盾)",
+      "tiktok_url": "https://www.tiktok.com/@kanshu.app/video/7682328183726771478",
+      "published_at": "2026-09-06T12:00:00Z",
+      "studio_format": "remotion_etymology",
+      "hook_archetype": "bizarre_literal_compound",
+      "is_historical_backfill": true,
+      "metrics_24h_path": "analytics/runs/etymology_14_maodun/tiktok_metrics_24h.json",
+      "status": "evolved",
+      "last_reconciliation": {
+        "episode_id": "etymology_14_maodun",
+        "studio_format": "remotion_etymology",
+        "views": 789,
+        "like_rate_pct": 0.51,
+        "share_save_ratio_pct": 0.0,
+        "comment_rate_pct": 0.0,
+        "hold_3s_pct": null,
+        "watched_full_video_pct": null
+      }
+    },
+    {
+      "episode_id": "etymology_10_xihuan",
+      "title": "Chinese is wild: I LIKE YOU (喜欢) = victory drum + cheering",
+      "tiktok_url": "https://www.tiktok.com/@kanshu.app/video/7674869262837648662",
+      "published_at": "2026-08-17T12:00:00Z",
+      "studio_format": "remotion_etymology",
+      "hook_archetype": "bizarre_literal_compound",
+      "is_historical_backfill": true,
+      "metrics_24h_path": "analytics/runs/etymology_10_xihuan/tiktok_metrics_24h.json",
+      "status": "evolved",
+      "last_reconciliation": {
+        "episode_id": "etymology_10_xihuan",
+        "studio_format": "remotion_etymology",
+        "views": 925,
+        "like_rate_pct": 2.38,
+        "share_save_ratio_pct": 0.11,
+        "comment_rate_pct": 0.11,
+        "hold_3s_pct": null,
+        "watched_full_video_pct": null
+      }
+    },
+    {
+      "episode_id": "legacy_cloud_hot_water",
+      "title": "Why HOT WATER cures everything (Deprecated Cloud Anime)",
+      "tiktok_url": "https://www.tiktok.com/@kanshu.app/video/7688973741069503766",
+      "published_at": "2026-09-24T12:00:00Z",
+      "studio_format": "deprecated_cloud_anime",
+      "hook_archetype": "contradiction_slang",
+      "is_historical_backfill": true,
+      "metrics_24h_path": "analytics/runs/legacy_cloud_hot_water/tiktok_metrics_24h.json",
+      "status": "evolved",
+      "last_reconciliation": {
+        "episode_id": "legacy_cloud_hot_water",
+        "studio_format": "deprecated_cloud_anime",
+        "views": 277,
+        "like_rate_pct": 2.17,
+        "share_save_ratio_pct": 0.36,
+        "comment_rate_pct": 0.0,
+        "hold_3s_pct": null,
+        "watched_full_video_pct": null
+      }
+    },
+    {
+      "episode_id": "legacy_cloud_moyu",
+      "title": "Slacking off = TOUCHING FISH 摸鱼 (Deprecated Cloud Anime)",
+      "tiktok_url": "https://www.tiktok.com/@kanshu.app/video/7683124213040844054",
+      "published_at": "2026-09-08T12:00:00Z",
+      "studio_format": "deprecated_cloud_anime",
+      "hook_archetype": "contradiction_slang",
+      "is_historical_backfill": true,
+      "metrics_24h_path": "analytics/runs/legacy_cloud_moyu/tiktok_metrics_24h.json",
+      "status": "evolved",
+      "last_reconciliation": {
+        "episode_id": "legacy_cloud_moyu",
+        "studio_format": "deprecated_cloud_anime",
+        "views": 272,
+        "like_rate_pct": 2.21,
+        "share_save_ratio_pct": 0.0,
+        "comment_rate_pct": 0.0,
+        "hold_3s_pct": null,
+        "watched_full_video_pct": null
+      }
+    }
+  ]
 }

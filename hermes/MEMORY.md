@@ -2,24 +2,22 @@
 
 > Keep strictly <= 3,000 characters. Compress superseded notes before adding new ones.
 
-## Studio Configuration (v2.0 — Dec 2026)
-- **Channel:** `@kanshu.app` TikTok (London VPN via `.hermes-core/cli/cyberghost_vpn.py`, isolated Brave profile `~/.hermes-studio/profiles/kanshu`).
-- **Local-Only Mandate:** Remote cloud GPU (`gcp_cloud_gpu`, MiniMax H3, Veo) is **deprecated**. 100% local programmatic studios coded by **`Gemini Carbon (High)`**.
-- **Anti-Complacency QC:** Up to **10 iterations**. Blind Gate 1 (`Gemini Neon (XHigh)`, `overall >= 8.7`, `min >= 8.0`, 10 binary disqualifiers, pairwise Gold Benchmark, `>=3` flaws) + isolated Gate 2 Visual Craft Snob (`Gemini Neon (High)`, `>= 8.5` on visuals alone).
+## Studio Config (v2.0 — Dec 2026)
+- **Channel:** `@kanshu.app` TikTok (London VPN via `.hermes-core/cli/cyberghost_vpn.py` mutex; isolated Brave profile `~/.hermes-studio/profiles/kanshu` — 1-time login).
+- **Local-Only:** Cloud GPU (`gcp_cloud_gpu`, H3, Veo) **deprecated**. 100% local code animations by **`Gemini Carbon (High)`**.
+- **Anti-Complacency QC:** Max **10 iterations**. Blind Gate 1 (`Gemini Neon (XHigh)`, `>=8.7` overall, `>=8.0` min, 10 binary hard-fails, pairwise `gold_benchmark_proxy.mp4`, `>=3` red-team flaws) + Gate 2 Visual Craft Snob (`Gemini Neon (High)`, `>=8.5` visuals-only).
 
-## Verified Retention Laws (Kanshu Empirical Corpus)
-- **Chicu Drop-Off Post-Mortem:** `100% (0s) → 62% (1s) → 27% (2s) → 11% (7s)`. Root causes: raw Mandarin at `0.0s` without an English Frame-0 anchor triggered the *Foreign-Content Swipe*; top bubbles (`y: 70px`) hit TikTok header tabs.
-- **Proven Fixes:**
-  1. **Frame-0 English Curiosity Banner (`top: 215–255px`):** Declarative cognitive dissonance (*"OWL IN CHINESE = CAT-HEADED EAGLE"*), never passive school questions (*"Why does X contain Y?"*).
-  2. **Golden Cadence (`22–32s`):** Fast English transitions (`170–185 WPM`) + clear Mandarin target words (`135–150 WPM`) aligned via `scribe_v3`.
-  3. **Tone & Pinyin Fidelity:** Mandatory `eleven_v3` (never `eleven_multilingual_v2`). Use `Roboto Bold` / `Inter` for Pinyin diacritics (`ā á ǎ à`).
-  4. **Lower-Third Reading Strip (`y: 1080–1420px`, `bottom >= 440px`):** Zero scale-jitter on active words.
-  5. **No Dead Ad Outros:** 7s app billboards kill completion; weave word-by-word book tapping directly into the story stage or end on an interactive decode challenge.
+## Real `@kanshu.app` Backfill Findings (22 Published Videos)
+- **Top Winners (`800–925` views, Tier-2 ceiling):**
+  1. `remotion_etymology` `喜欢` (30s): **`925` views, `22` likes (`2.38%`)** — declarative `"Chinese is wild..."` dissonance hook.
+  2. `watercolor_studio` Harry Potter (`28–32s`): **`824` views (`猫头鹰` owl) & `812` views / `23` likes (`2.83%`, #1 like rate!)** — word-by-word painted stage above open book.
+  3. `rough_studio` **Format-Match Split:** `28s` single-sentence owl got only **`295` views (`-64%` vs watercolor!)**, whereas `9s` fast 4-line Hagrid/Harry dialogue hit **`819` views**! Use `rough_studio` for rapid `9–18s` 2-character banter, `watercolor_studio` for `24–30s` book sentences.
+  4. `remotion_decode` (`41s` 7-char sentence): **`800` views**, low `0.6%` likes (`41s` too long; tighten decode bets to `22–26s`).
+- **Deprecated Cloud Anime Confirmed Loser:** `摸鱼` (`272` views), `喝热水` (`277` views), `100d meme` (`256` views) — `3×` fewer views than local `watercolor_studio`!
+- **#1 Channel Bottleneck (Why All Capped `<= 925` Views):** `16/22` videos had **`0` comments** (max `1` comment on any video!) because comment prompts lived ONLY in `caption.txt`, never spoken aloud inside the video.
 
-## Local Studios (`format-scoreboard` Pending Backfill)
-- `watercolor_studio` (`p5.brush` 24fps), `rough_studio` (`rough.js` 24fps), `zdog_studio` (`Zdog` 24fps), `papercraft_studio` (`p5.js` cutouts), `remotion_decode` / `remotion_walkthrough` / `remotion_etymology` (`engine/` 60fps), `new_web_canvas`.
-
-## Active Hypotheses
-- **H1:** Backfill `@kanshu.app` historical TikTok metrics to calibrate Critic cold-feed anchors.
-- **H2:** `watercolor_studio` word-by-word book reveal vs `remotion_decode` 24s sentence bet on 3s hold, completion & saves.
-- **H3:** Spoken 4s "read without Pinyin" challenge + comment prompt lifts comments `>= 1.5%`.
+## Non-Negotiable Retention Laws
+1. **Frame-0 English Banner (`top: 215–255px`):** Beat the `-73%` 2s Foreign-Content Swipe (`"OWL = CAT-HEADED EAGLE 🐱🦅"`), zero passive school questions.
+2. **Audio & Tones:** `eleven_v3` mandatory; English `170–185 WPM`, Mandarin `135–150 WPM` (`scribe_v3` synced); `Roboto Bold` Pinyin diacritics (`ā á ǎ à`).
+3. **Safe Zone:** `top >= 210px`, `bottom >= 440px`, `right >= 168px`; zero active-word scale jitter; zero 7s dead ad outros.
+4. **Spoken Comment Trigger:** Speak a concrete decode test or A-vs-B vote ALOUD in the final 4 seconds to break the `0`-comment `925`-view ceiling.

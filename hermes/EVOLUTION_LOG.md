@@ -14,3 +14,12 @@ Every mutation to `hermes/MEMORY.md`, `studio.json`, `.agents/skills/*/SKILL.md`
   4. Enforced two-gate anti-complacency review: stateless blind **`Gemini Neon (XHigh)`** Gate 1 (`overall >= 8.7`, `min >= 8.0`, 10 binary hard-fail disqualifiers, pairwise Gold Viral Benchmark, `>= 3` red-team flaws) + isolated **`Gemini Neon (High)`** Gate 2 Visual Craft Snob (`>= 8.5` on 1080p stills + muted visuals).
   5. Created Kanshu's 3 diverging brand skills (`kanshu-concept-script`, `kanshu-audio-pacing`, `kanshu-studio-router`), consolidated `knowledge/viral_research.md`, and seeded `knowledge/experiment_backlog.json`.
 - **Expected Impact:** Zero-cost 100% local artistic video generation, zero cross-posting risk with `@nahor.sk`, ruthless visual/pedagogical quality control before publish, and daily compounding format/hook learning on `@kanshu.app`.
+
+---
+
+## Entry #002 — 2026-12-22 — Day-0 `@kanshu.app` 22-Video Backfill, Gold Benchmark Teardowns & Anti-Complacency Critic Calibration
+- **Episode Scope:** Historical channel audit + Loop 0 viral baseline + Gate 1 Critic smoke test
+- **Empirical Findings:**
+  1. **22-Video `@kanshu.app` Audit:** Top local formats are `remotion_etymology` (`喜欢` `925` views, `2.38%` likes) and `watercolor_studio` (`猫头鹰` `824` views; Dursley sentence `812` views & `#1` `2.83%` like rate) — outperforming deprecated cloud GPU anime (`274.5` mean views) by **3×**. `rough_studio` showed a format-duration split (`819` views on 9s Hagrid 4-line dialogue vs `295` views on 28s owl monologue). Universal bottleneck: `16/22` videos had `0` comments because comment prompts lived only in `caption.txt`.
+  2. **Viral Benchmark Teardowns:** Analyzed `@duolingo` (`2.5M` views, promoted to `knowledge/benchmarks/gold_benchmark_proxy.mp4`) and `@xiaomanyc` (`4.9M` views) into `knowledge/competitor_teardowns/`.
+  3. **Live Gate 1 Critic Verification (`Gemini Neon XHigh`):** Tested on legacy `out/kanshu_watercolor_storybook.mp4` — ruthlessly rejected at **`4.77 / 10.0` (`FAIL`, 8/10 binary disqualifiers)**, catching `y=74–214px` top banner and `y=1320–1759px` book safe-zone breaches, drifted `má guā` combining macron, 3.6s delayed hook, flattened tones, and 5s static logo outro.

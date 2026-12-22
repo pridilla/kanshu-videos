@@ -45,5 +45,13 @@ Short-form seed cohorts (`200–500` cold viewers) gate further distribution on 
 
 ---
 
-## 5. Live Competitor Teardowns Log
-*(Populated automatically via `.hermes-core/cli/viral_benchmark.py` + `hermes-viral-benchmark` into `knowledge/competitor_teardowns/`.)*
+## 5. Live Competitor Teardowns Log (Dec 2026)
+
+- **[20261222_duolingo_7719551936734694670.md](./competitor_teardowns/20261222_duolingo_7719551936734694670.md)** (`@duolingo` / `@leah`, **2.5M views**, `428.6k` likes, `9.05s`, promoted as **`gold_benchmark_proxy.mp4`**):
+  - `0.00s` rhythmic vocal hook (`<0.04s` silence) + tactile 3D-beveled word-bank tiles (`[I] [want] [a] / [hamburger]`, `y: 325–625px`).
+  - Visual state swap every **`0.70–1.35s`** (pose-to-pose eye/mouth expressions + `50–75%` alpha "thought-ghost" overlays).
+  - Drops to **`0` text zones** during reverse-shot reaction comedy (`3.85–6.65s`), then loops cleanly on a cheeky `"And soda"` beat.
+- **[20261222_xiaomanyc_7540122679504882958.md](./competitor_teardowns/20261222_xiaomanyc_7540122679504882958.md)** (`@xiaomanyc`, **4.9M views**, `356.8k` likes, `68.13s`):
+  - High-contrast curiosity banner holds `0.0–3.55s` while keeping the first `7.1s` in **100% English** before dropping Mandarin (`红茶还是绿茶？`), eliminating the Foreign-Content Swipe.
+  - Banner dissolves after `3.55s`, leaving **strictly 1 gaze-locked lower-third reading pill** (`y: 1020–1380px`, `bottom >= 540px`).
+  - Hard-cuts at peak reaction payoff with **`0.0s` outro**.
