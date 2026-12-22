@@ -127,6 +127,25 @@
       "spoken_comment_trigger": "Comment the next book you want to read one sentence of in Chinese!",
       "target_duration_sec": 28,
       "status": "queued"
+    },
+    {
+      "id": "exp_07_google_flow_changan_east_west_things",
+      "slug": "flow_changan_dongxi_market",
+      "mode": "EXPLORE",
+      "studio_format": "google_flow_hybrid",
+      "hook_archetype": "bizarre_literal_compound",
+      "hypothesis_id": "H4_FLOW",
+      "title_en": "Why 'Buying Things' in Chinese Literally Means 'Buying East-West' (买东西)",
+      "hook_banner_en": "THINGS = EAST-WEST?! 🧭🏮",
+      "target_sentence_zh": "晚上我去长安街买一点好东西。",
+      "target_sentence_pinyin": "Wǎnshang wǒ qù Cháng'ān jiē mǎi yìdiǎn hǎo dōngxi.",
+      "target_sentence_en": "At night I go to Chang'an Street to buy some good things.",
+      "core_visual_decoys": [
+        "Google Flow 2.0 realistic cinematic 9:16 cuts (Strictly NO text in Flow): lantern-lit Tang Dynasty East Market silk stalls & West Market spice stalls, composited in Remotion with razor-sharp 东 (East) + 西 (West) -> 东西 (Things) word-by-word highlights!"
+      ],
+      "spoken_comment_trigger": "Did you know why Chinese says 'buy East-West' instead of 'buy North-South'? Drop your guess in the comments!",
+      "target_duration_sec": 26,
+      "status": "queued"
     }
   ]
 }

@@ -3,9 +3,9 @@ name: kanshu-studio-router
 description: Routes @kanshu.app episode_manifest.json builds to 100% local programmatic animation studios (watercolor_studio, rough_studio, zdog_studio, papercraft_studio, Remotion engine/, or brand-new HTML5 Canvas/SVG/GSAP studios) by explicitly spawning a Gemini Carbon (High) Animator Subagent. Enforces handmade visual craft, contact-sheet pre-checks, Pinyin diacritics, and strict TikTok safe zones.
 ---
 
-# kanshu-studio-router — Local Multi-Studio Animation Builder (Gemini Carbon)
+# kanshu-studio-router — Programmatic & Google Flow Hybrid Studio Router (Gemini Carbon)
 
-**STRICT MANDATE:** Remote cloud GPU video generation is **100% deprecated**. Every Kanshu video is authored and rendered **locally on this Mac** using programmatic code-driven animation studios.
+**STRICT MANDATE:** Remote cloud GPU VMs/APIs and local video-diffusion models (ComfyUI/Wan/AnimateDiff) are **strictly forbidden**. Every Kanshu video is built via **local programmatic animation studios** OR **`google_flow_hybrid`** (generating textless realistic or 2D/3D diffusion clips strictly through **Google Flow 2.0 in Brave browser** via shared `google-flow-ui-video`, then compositing crisp Hanzi/Pinyin/Audio in Remotion!).
 
 ## Mandatory Model Routing: `Gemini Carbon (High)`
 Whenever creating a new animation or applying Critic iteration fixes (`1..10`), spawn or message an Animator Subagent pinned explicitly to **`Model: "Gemini Carbon (High)"`** (`TypeName: "self"`, `Role: "Kanshu Programmatic Animator"`):
@@ -22,6 +22,7 @@ Whenever creating a new animation or applying Critic iteration fixes (`1..10`), 
 | `zdog_studio` | `zdog_studio/` (`Zdog` pseudo-3D round flat-shaded engine) | Tactile designer-toy 3D props & characters rotating smoothly on word taps (`node render.mjs --clip --audio=<mp3> --out=../out/<slug>.mp4`). |
 | `papercraft_studio` | `papercraft_studio/` (`p5.js` textured layered paper cutouts) | Handmade stop-motion paper-cutout characters with drop-shadows and boiling edges (`node render.mjs --clip --audio=<mp3> --out=../out/<slug>.mp4`). |
 | `remotion_decode` / `remotion_walkthrough` / `remotion_etymology` | `engine/` (Remotion 4 React/SVG/Canvas @ 60fps) | High-speed 7-character sentence decode challenges, interactive book tap walkthroughs, and radical spotlight morphs (`cd engine && npx remotion render src/index.ts <CompId> ../out/<slug>.mp4 --image-format=jpeg --jpeg-quality=92 --concurrency=4`). |
+| `google_flow_hybrid` | `google-flow-ui-video` (`https://flow.google.com/` via Brave port `9223` `~/.brave-flow-mcp`) + `engine/` (Remotion) | **Realistic cinematic B-roll OR rich diffusion-animated 2D/watercolor/anime micro-cuts** (`Strictly NO text` in Flow prompt; postprocessed via `decode_and_qa_clip.py --mode realistic` or `--mode animated_2d` at `1080x1920`), composited in Remotion (`<OffthreadVideo muted>`) with razor-sharp Hanzi, `Roboto Bold` Pinyin, Frame-0 English banner, and `eleven_v3` voiceover! *(Ensure CyberGhost VPN is DISCONNECTED before calling Google Flow.)* |
 | `new_web_canvas` | `<new_studio>/` (HTML5 Canvas / SVG / GSAP / Matter.js / Three.js + `render.mjs`) | **EXPLORE Slot:** Whenever `hermes-viral-benchmark` uncovers a compelling new viral visual format, Gemini Carbon builds a lightweight self-contained local studio cloned from `rough_studio/render.mjs`! |
 
 ---

@@ -7,7 +7,10 @@ Inherits universal Hermes laws from `.hermes-core/plugins/hermes-studio-core/rul
 2. Check `knowledge/experiment_backlog.json` and `analytics/published_videos.json`.
 
 ## Kanshu-Specific Non-Negotiables
-1. **100% Local Programmatic Studios Only (Zero Remote Cloud GPU):** Remote cloud GPU (`gcp_cloud_gpu`, Veo, MiniMax H3, Runway, Kling) is **permanently deprecated**. Build and render all videos locally via `watercolor_studio/`, `rough_studio/`, `zdog_studio/`, `papercraft_studio/`, `engine/` (Remotion), or newly authored local HTML5 Canvas/SVG/GSAP studios.
+1. **Zero Cloud GPU Bills & Zero Local Diffusion Models — Strict Google Flow Browser Rule:**
+   - Remote cloud GPU (`gcp_cloud_gpu`, Vertex/Veo REST APIs, MiniMax H3, Runway, Kling) AND local heavy diffusion video models (local ComfyUI, Wan, AnimateDiff) are **strictly forbidden**.
+   - Build programmatic animations locally via `watercolor_studio/`, `rough_studio/`, `zdog_studio/`, `papercraft_studio/`, `engine/` (Remotion), or newly authored HTML5 Canvas/SVG/GSAP studios.
+   - **Whenever you need realistic/cinematic video OR diffusion-animated 2D/3D video shots (`google_flow_hybrid`)**, **STRICTLY use Google Flow 2.0 via browser (`google-flow-ui-video` on `https://flow.google.com/` over Brave port `9223` / `~/.brave-flow-mcp` with CyberGhost VPN disconnected)** to generate textless 9:16 visual clips at \$0.00 API cost, then composite crisp Hanzi, `Roboto Bold` Pinyin, Frame-0 English Curiosity Banners, and `eleven_v3` audio on top in Remotion!
 2. **Animator vs. Blind Two-Gate Critic Split (Up to 10 Iterations):**
    - Delegate all animation coding and visual iterations to **`Gemini Carbon (High)`** (`invoke_subagent`).
    - Run **up to 10 Inner-Loop iterations** through `hermes-multimodal-critic`:

@@ -4,7 +4,7 @@
 
 ## Studio Config (v2.0 — Dec 2026)
 - **Channel:** `@kanshu.app` TikTok (London VPN via `.hermes-core/cli/cyberghost_vpn.py` mutex; isolated Brave profile `~/.hermes-studio/profiles/kanshu` — 1-time login).
-- **Local-Only:** Cloud GPU (`gcp_cloud_gpu`, H3, Veo) **deprecated**. 100% local code animations by **`Gemini Carbon (High)`**.
+- **Zero Cloud/Local Diffusion Bills:** Cloud GPU (`gcp_cloud_gpu`, `kanshu-spot-render` + 200GB disk deleted!) & local video diffusion (ComfyUI/Wan) **forbidden**. Programmatic code animations by **`Gemini Carbon (High)`**; whenever realistic or diffusion-animated video is needed (`google_flow_hybrid`), **strictly use Google Flow 2.0 via browser** (`google-flow-ui-video`, Brave port `9223` `~/.brave-flow-mcp`, VPN disconnected, textless clips + Remotion Hanzi/Pinyin overlay).
 - **Anti-Complacency QC:** Max **10 iterations**. Blind Gate 1 (`Gemini Neon (XHigh)`, `>=8.7` overall, `>=8.0` min, 10 binary hard-fails, pairwise `gold_benchmark_proxy.mp4`, `>=3` red-team flaws) + Gate 2 Visual Craft Snob (`Gemini Neon (High)`, `>=8.5` visuals-only).
 
 ## Real `@kanshu.app` Backfill Findings (22 Published Videos)

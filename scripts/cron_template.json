@@ -32,6 +32,8 @@
       "command(curl)",
       "read_file(/Users/peterridilla/.hermes-studio)",
       "write_file(/Users/peterridilla/.hermes-studio)",
+      "read_file(/Users/peterridilla/.brave-flow-mcp)",
+      "execute_url(flow.google.com)",
       "execute_url(www.tiktok.com)",
       "execute_url(tiktok.com)",
       "execute_url(studio.tiktok.com)"
