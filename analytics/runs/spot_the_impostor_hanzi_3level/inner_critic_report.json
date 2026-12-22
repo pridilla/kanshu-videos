@@ -1,0 +1,120 @@
+{
+  "generated_at": "2026-12-22T14:26:30.127839+00:00",
+  "brand_id": "kanshu",
+  "video": "/Users/peterridilla/Documents/fun/kanshu/videos/out/spot_the_impostor_hanzi_3level.mp4",
+  "reviewer_runtime": "antigravity-native-blind-subagent",
+  "preflight": {
+    "ok": true,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "duration_sec": 24.07,
+    "size_mb": 23.97,
+    "audio_codec": "aac",
+    "sample_rate": "44100",
+    "issues": []
+  },
+  "gate1_verdict": "FAIL",
+  "gate1_failure_reasons": [
+    "Binary hard-fail disqualifiers triggered: ['stiff_or_dead_pacing', 'fails_viral_benchmark_bar']",
+    "Failed pairwise Gold Viral Benchmark check (`beats_or_matches_viral_bar != true`).",
+    "Weighted overall_score 8.15 < required 8.7.",
+    "Minimum pillar score 7.3 < required 8.0.",
+    "3 critical_blockers remain unresolved."
+  ],
+  "visual_snob_required": true,
+  "visual_snob_verdict": "BLOCKED_BY_GATE1",
+  "final_gate_passed": false,
+  "verdict_data": {
+    "pillars": {
+      "hook_0_2s_scroll_stop_score": 8.0,
+      "concept_originality_and_viewer_value_score": 8.8,
+      "visual_craft_and_clarity_score": 8.1,
+      "pacing_and_retention_arc_score": 7.3,
+      "typography_safezone_and_language_accuracy_score": 8.6,
+      "audio_energy_and_sync_score": 8.2,
+      "funnel_curiosity_and_comment_trigger_score": 8.3
+    },
+    "red_team_flaws": [
+      "DEAD 1.0s FRAME-0 FREEZE & STUTTERING COUNTDOWN CADENCE (0:00-0:01, 0:13-0:14): On Frame 0, nothing on screen moves for a full second while the countdown bar sits frozen at '3', and Boss Level 3 again freezes on '3' for >1.2s (contact sheet Tiles 7 and 8 both show '3'). Once active, the 3->2->1 digits drain unevenly in ~1.7s (~0.57s/digit) without locked arcade tick beats, killing Frame-0 scroll-stop momentum compared to the instant-motion Gold Benchmark.",
+      "4.07s PREMATURE OUTRO WITH 2.85s STATIC FREEZE (0:20.0-0:24.07): Nearly 17% of the video is an ending summary card where the 'BEAT LEVEL 3? DROP 1, 2, OR 3' CTA already sits visibly from 0:20.0 and the entire frame freezes nearly static from 0:21.2 to 0:24.07 (contact sheet Tiles 11 and 12 are almost identical). Cold TikTok viewers spot an outro immediately and swipe off 3-4 seconds early.",
+      "35% EMPTY BOTTOM VOID & STATIC FLASHCARD REVEALS (0:03-0:20): Every reveal card terminates around y=1255px on the 1920px canvas, leaving 665px of blank dark gradient below (wasting 225px of prime unobstructed safe-zone space above TikTok's y=1480px UI line). Worse, reveals hard-cut from the grid into stationary 2-tile flashcards with zero smooth zoom continuity and no animated proportion calipers illustrating Earth's wide base (土) vs Warrior's wide shoulders (士).",
+      "TINY UNACCENTED 玉 JEWEL DOT & 0.4s PILL SYNC LAG (0:10.5-0:12.0): On Level 2, the '+1 JEWEL DOT' pill switches on ~0.4s BEFORE the dot on 玉 turns red (visible in contact sheet Tile 6 where the pill says '+1 JEWEL DOT' while the dot is still black), and when the 35x31px dot finally turns red it has zero radial spark/glint halo — making the signature visual payoff easy to miss on a phone screen.",
+      "UNDER-CALIBRATED LEVEL 2 DIFFICULTY & GENERIC PAYOFF LINE: Level 2 places impostor 玉 at (row 3, col 4) right beside dead center where eyes land first, undermining escalating challenge; and the final line 'Six words unlocked' feels like a sterile UI badge instead of an emotional 'You just read six Chinese words!' breakthrough that triggers @kanshu.app profile visits."
+    ],
+    "binary_disqualifiers": {
+      "boring_or_predictable_concept": false,
+      "weak_0_2s_scroll_stop_hook": false,
+      "ugly_or_amateur_visuals": false,
+      "stiff_or_dead_pacing": true,
+      "unintended_foreign_language_swipe_barrier": false,
+      "broken_typography_or_mandarin_diacritics_or_tones": false,
+      "safezone_or_text_collision": false,
+      "flat_or_unsynced_audio": false,
+      "zero_comment_share_or_profile_curiosity_trigger": false,
+      "unauthorized_app_pitch_violation": false,
+      "fails_viral_benchmark_bar": true
+    },
+    "beats_or_matches_viral_bar": false,
+    "overall_score": 8.15,
+    "verdict": "FAIL",
+    "max_simultaneous_text_blocks_observed": 3,
+    "longest_static_stretch_sec": 2.85,
+    "time_to_hook_paradox_sec": 0.3,
+    "strengths": [
+      "High-variance, zero-dogma interactive visual game concept (4x4 -> 5x5 -> Boss 5x5) that eliminates the foreign-language swipe barrier while teaching 6 real Chinese characters via single-stroke minimal pairs (木/本, 王/玉, 土/士).",
+      "Clean beveled ivory Mahjong tile craft with pixel-accurate calligraphic SVG stroke-level recoloring (verified exact stroke matching on 本, 玉, 土, 士), slick 3D wave-flip grid transitions, and emerald-to-crimson Boss mode lighting shift.",
+      "Strict TikTok safe-zone compliance (top >= 232px, bottom >= 608px, right >= 178px), 100% accurate Mandarin 4-tone eleven_v3 voiceover and Pinyin diacritics (mù, běn, wáng, yù, tǔ, shì), crisp -12.7 LUFS audio mix, and strict 90/10 zero-app-pitch compliance in both video and caption."
+    ],
+    "critical_blockers": [
+      {
+        "timestamp_range": "0:00-0:01 & 0:13-0:14",
+        "category": "hook_and_pacing",
+        "issue": "Frame 0 sits completely motionless for ~1.0s with the countdown bar frozen at '3' (and Boss Level 3 again freezes at '3' for >1.2s before moving); once active, digits 3->2->1 burn unevenly in ~1.7s without crisp synced tick accents. Banner phrasing 'SPOT THE 1 IMPOSTOR' is slightly awkward vs spoken 'Spot the impostor!'.",
+        "exact_fix": "Add immediate frame-0 motion (0.25s spring-in tile ripple + subtle specular sheen sweep across tiles) and start the countdown bar sweeping by 0:00.4 (and immediately on Boss Lv3 grid settle at 0:13.3) with zero >0.4s frozen holds. Lock the timer to 3 crisp arcade ticks (0.7s per digit: '3' low tick -> '2' mid tick -> '1' high tick -> '0!' reveal chime + spotlight snap). Tighten top banner to 'FIND THE 1 FAKE TILE' (or 'SPOT THE IMPOSTOR (3s)') + '90% FAIL LEVEL 3'."
+      },
+      {
+        "timestamp_range": "0:03-0:20",
+        "category": "visual_craft_and_av_sync",
+        "issue": "(1) Reveal cards terminate at y=1255px leaving 665px (35% of frame) empty bottom void and wasting 225px of prime safe-zone canvas above y=1480px; (2) Level 2's red dot on 玉 is tiny (35x31px) with zero glint/spark ring and lags ~0.4s behind the '+1 JEWEL DOT' pill switching on; (3) reveals hard-cut from grid to motionless 2-tile flashcards with no zoom continuity and no animated proportion caliper brackets for 土 (wide base) vs 士 (wide shoulders); (4) Level 2 places 玉 at (row 3, col 4) right beside dead center, making Level 2 too easy.",
+        "exact_fix": "1) Expand and vertically rebalance the reveal stage across y=240..1430px (still strictly bottom >= 440px) with ~15% larger reveal tiles and richer radial spotlight table depth so the lower third never feels empty. 2) Morph/zoom smoothly over 0.35s from the spotted impostor tile into the side-by-side comparison and add gentle continuous 2% camera push-in during reveals. 3) Relocate Level 2's 玉 to an outer-edge cell (e.g., row 1 col 4 or row 4 col 1) for real escalating difficulty, and fire a bright cinnabar-gold radial jewel spark + expanding 80px glint ring centered directly on 玉's dot on the exact frame VO says 'jewel dot' (synchronized simultaneously with the '+1 JEWEL DOT' pill). 4) On Level 3 (土 vs 士), animate glowing golden/crimson horizontal width-caliper brackets under 土's bottom stroke and above 士's top stroke to make 'wide base = earth, wide shoulders = warrior' instantly intuitive even muted."
+      },
+      {
+        "timestamp_range": "0:20-0:24",
+        "category": "ending_and_retention",
+        "issue": "Ending recap + CTA drags for 4.07s (17% of video), reveals the 'BEAT LEVEL 3? DROP 1, 2, OR 3' box prematurely at 0:20.0, and sits nearly dead-static for 2.85s (0:21.2-0:24.07) with small low-contrast English glosses and a generic 'Six words unlocked' VO line.",
+        "exact_fix": "Compress the payoff + CTA to ~2.6-2.8s total with zero static stretch >0.8s: (1) Slam in the 3 unlocked pairs over 0:20.0-0:21.1 with larger high-contrast white English glosses (>=34px) and tactile check pops while VO says 'Boom—you just read SIX Chinese words!' (stronger identity breakthrough, zero app mention); (2) Only reveal the CTA box at 0:21.1 with three kinetic score pills [ 1 ] [ 2 ] [ 3 ] popping individually on the exact spoken words 'Drop ONE, TWO, or THREE!' and hard-cut 0.1s after 'three!'."
+      }
+    ],
+    "retention_drop_risks": [
+      {
+        "timestamp_sec": 0.8,
+        "drop_severity": "MEDIUM",
+        "reason": "Cold scrollers see a motionless frame for the first ~1.0s while the timer bar sits frozen at '3' before moving."
+      },
+      {
+        "timestamp_sec": 11.0,
+        "drop_severity": "LOW",
+        "reason": "The +1 JEWEL DOT pill switches early while 玉's dot is still black, and the tiny unaccented 35x31px red dot lacks mobile visual pop."
+      },
+      {
+        "timestamp_sec": 20.5,
+        "drop_severity": "HIGH",
+        "reason": "The CTA card appears prematurely at 0:20.0 and remains near-static for 2.85s until 0:24.07, signaling 'outro' and driving early swipe-offs."
+      }
+    ],
+    "predicted_metrics": {
+      "predicted_3s_hold_pct": 54.0,
+      "predicted_completion_pct": 26.0,
+      "predicted_share_save_potential": "MEDIUM"
+    },
+    "executive_summary": "Strong, genuinely fun wildcard concept with crisp beveled Mahjong tile craft, pixel-accurate calligraphic stroke highlighting, clean eleven_v3 Mandarin tones, and strict safe-zone + 90/10 compliance — but FAILS Gate 1 (weighted 8.15 < 8.70; pacing 7.3 < 8.0; stiff_or_dead_pacing & fails_viral_benchmark_bar triggered). Compared to the instant-motion 2.5M-view Gold Benchmark, this draft leaks retention via a 1.0s dead frame-0 timer freeze, a 4.07s premature outro with a 2.85s static tail, 35% empty bottom void on reveal screens, an unaccented tiny 玉 dot highlight that lags its pill by 0.4s, and missing visual width-calipers on 土 vs 士. Fixing these three surgical animation/sync bottlenecks will immediately push this concept into true viral territory.",
+    "hook_0_2s_scroll_stop_score": 8.0,
+    "concept_originality_and_viewer_value_score": 8.8,
+    "visual_craft_and_clarity_score": 8.1,
+    "pacing_and_retention_arc_score": 7.3,
+    "typography_safezone_and_language_accuracy_score": 8.6,
+    "audio_energy_and_sync_score": 8.2,
+    "funnel_curiosity_and_comment_trigger_score": 8.3
+  }
+}

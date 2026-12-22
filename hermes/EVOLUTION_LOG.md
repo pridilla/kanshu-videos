@@ -35,3 +35,16 @@ Every mutation to `hermes/MEMORY.md`, `studio.json`, `.agents/skills/*/SKILL.md`
   3. Generalized `studio.json` Critic rubric across all viral genres and added deterministic binary disqualifier `unauthorized_app_pitch_violation` whenever `mention_app == false`.
   4. Replaced narrow etymology/story queue in `knowledge/experiment_backlog.json` with a high-variance 3-track portfolio (contrarian 500-day streak myth, *Three-Body* subtitle betrayal, 12s HSK-vs-groupchat comedy POV, 18s 4-tone ear game, street-sign realism, webnovel hook, plus 1 budget-locked `<=10%` founder bridge).
   5. Upgraded `hermes-self-evolution` with **Axis 7 (Recursive Meta-Evolution)** so every cycle rewrites `kanshu-growth-ideator`, `hook_patterns.json`, and `target_audience_radar.json`.
+
+---
+
+## Entry #004 — 2026-12-22 — Ideator 3-Cohort Viral Sweep & `exp_08` (`spot_the_impostor_hanzi_3level`) 10-Iteration Inner Loop (`5.67 → 8.15`)
+- **Episode Scope:** `spot_the_impostor_hanzi_3level` (`exp_08_spot_odd_hanzi_brain_test`, WILDCARD, `mention_app: false`, `new_web_canvas` -> `impostor_grid_studio/`)
+- **Trigger:** Daily autonomous growth loop (`pending-reviews == []`, `app_mention_allowed_next == false`, `must_spawn_fresh_wildcard_ideas == true`).
+- **Ideation & Knowledge Mutations:**
+  1. Dedicated `Gemini Neon (XHigh)` Ideator swept all 3 previously un-scanned cohorts (`interactive_brain_and_perception_games`, `cdrama_webnovel_scifi_fandom`, `real_world_china_street_and_culture_shock`) in `knowledge/target_audience_radar.json`.
+  2. Added 3 fresh hook genes (`HG07_timed_visual_impostor_grid`, `HG08_high_stakes_tone_disaster`, `HG09_cultural_trend_trojan_horse`) to `knowledge/hook_patterns.json` and 3 pure-value experiments (`exp_08`, `exp_09`, `exp_10`) to `knowledge/experiment_backlog.json`.
+- **10-Iteration Blind Critic Progression (Strict Anti-Complacency — Held from Publish):**
+  - Built `impostor_grid_studio/` from scratch via `Gemini Carbon (High)` with exact MakeMeAHanzi `Path2D` calligraphic vector strokes (`scripts/fetch_hanzi_strokes.py` -> `impostor_grid_studio/src/hanzi_strokes.js`), pixel-audited `cx=540` symmetric safe zones (`x: 181..898, y: 231..1321`), and RMS-audited zero-dip `122 BPM` marimba + `132 BPM` dark Boss taiko audio (`scripts/generate_impostor_grid_audio.py`).
+  - Gate 1 scores climbed **`5.67 → 6.81 → 7.89 → 7.85 → 7.52 → 6.99 → 7.29 → 7.05 → 7.56 → 8.15`** (Iter 10 achieved `6/7` pillars `>= 8.0` and `9/11` disqualifiers clean: Hook `8.0`, Concept `8.8`, Visual `8.1`, Typography/SafeZone `8.6`, Audio `8.2`, Funnel `8.3`; only `pacing: 7.3` and pairwise bar remained `0.55` below `8.7`).
+  - Strictly obeyed `max_iterations: 10` and `hermes-tiktok-ops` safety law: **did NOT upload** since `final_gate_passed: false`. Logged exact 3 remaining polish blockers for immediate next-cycle completion.

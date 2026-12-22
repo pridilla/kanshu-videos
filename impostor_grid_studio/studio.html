@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Impostor Grid Studio — Tactile Mahjong Perception Engine (1080x1920 @ 30fps)</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #061012;
+    color: #F4EFE6;
+    font: 13px/1.4 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+    height: 100%;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+  #stage {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 0;
+  }
+  canvas {
+    background: #091618;
+    box-shadow: 0 16px 56px rgba(0, 0, 0, 0.78);
+    max-width: 95vw;
+    max-height: calc(100vh - 46px);
+    width: auto;
+    height: auto;
+    aspect-ratio: 9 / 16;
+  }
+  #bar {
+    height: 40px;
+    background: #0C1A1D;
+    border-top: 1px solid #1E3B3F;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 16px;
+  }
+  #playBtn {
+    background: #17383D;
+    color: #F3E5C8;
+    border: 1px solid #C8A256;
+    border-radius: 6px;
+    padding: 4px 12px;
+    cursor: pointer;
+    font-weight: 700;
+  }
+  #scrub {
+    flex: 1;
+    accent-color: #E2B04A;
+  }
+  #tt {
+    font-variant-numeric: tabular-nums;
+    min-width: 130px;
+    text-align: right;
+    color: #C9B99B;
+  }
+  body.render #bar {
+    display: none;
+  }
+  body.render canvas {
+    max-width: none;
+    max-height: none;
+    width: 1080px;
+    height: 1920px;
+    box-shadow: none;
+  }
+</style>
+</head>
+<body>
+<div id="stage"><canvas id="out" width="1080" height="1920"></canvas></div>
+<div id="bar">
+  <button id="playBtn" type="button">Play</button>
+  <input id="scrub" type="range" min="0" max="24.059" step="0.001" value="0">
+  <span id="tt">0.00s / 24.06s</span>
+</div>
+
+<script>if (location.search.includes('render')) document.body.classList.add('render');</script>
+<script src="src/config.js"></script>
+<script src="src/hanzi_strokes.js"></script>
+<script src="src/glyphs.js"></script>
+<script src="src/tiles.js"></script>
+<script src="src/scenes.js"></script>
+<script src="src/core.js"></script>
+</body>
+</html>

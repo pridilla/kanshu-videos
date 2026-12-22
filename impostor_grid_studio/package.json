@@ -1,0 +1,14 @@
+{
+  "name": "kanshu-impostor-grid-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tactile 3D beveled ivory-and-jade Mahjong tile visual impostor studio (1080x1920 @ 30fps)",
+  "scripts": {
+    "sheet": "node render.mjs --sheet=0.05,3.8,5.6,8.6,10.4,13.5,15.2,18.2,20.5,25.5,29.1,34.2 --cols=4 --w=360 --out=../content/spot_the_impostor_hanzi_3level/check_sheet.jpg",
+    "reveals": "node render.mjs --reveals --out=../content/spot_the_impostor_hanzi_3level/check_reveals.jpg",
+    "video": "node render.mjs --clip --fps=30 --audio=../content/spot_the_impostor_hanzi_3level/audio/master_mix.mp3 --out=../out/spot_the_impostor_hanzi_3level.mp4"
+  },
+  "dependencies": {
+    "puppeteer-core": "^25.11.0"
+  }
+}

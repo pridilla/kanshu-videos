@@ -1,0 +1,602 @@
+{
+  "episode_id": "spot_the_impostor_hanzi_3level",
+  "total_duration_sec": 24.058776,
+  "master_audio_path": "/Users/peterridilla/Documents/fun/kanshu/videos/content/spot_the_impostor_hanzi_3level/audio/master_mix.mp3",
+  "vo_stem_path": "/Users/peterridilla/Documents/fun/kanshu/videos/content/spot_the_impostor_hanzi_3level/audio/vo_stem_master.wav",
+  "beats": [
+    {
+      "id": "b1_hook_lvl1_scan",
+      "phase": "scan",
+      "level": 1,
+      "wav_path": "/Users/peterridilla/Documents/fun/kanshu/videos/.cache/spot_the_impostor_hanzi_3level/audio_v10/b1_spot_go_clean.wav",
+      "vo_duration_sec": 1.2786,
+      "start_sec": 0.0,
+      "vo_start_sec": 0.02,
+      "vo_end_sec": 1.2986,
+      "end_sec": 2.9986
+    },
+    {
+      "id": "b2_lvl1_reveal",
+      "phase": "reveal",
+      "level": 1,
+      "wav_path": "/Users/peterridilla/Documents/fun/kanshu/videos/.cache/spot_the_impostor_hanzi_3level/audio_v10/b2_lvl1_reveal_clean.wav",
+      "vo_duration_sec": 3.2113,
+      "start_sec": 2.9986,
+      "vo_start_sec": 2.9986,
+      "vo_end_sec": 6.2099,
+      "end_sec": 6.2499
+    },
+    {
+      "id": "b3_lvl2_scan",
+      "phase": "scan",
+      "level": 2,
+      "wav_path": "/Users/peterridilla/Documents/fun/kanshu/videos/.cache/spot_the_impostor_hanzi_3level/audio_v10/b3_lvl2_scan_clean.wav",
+      "vo_duration_sec": 1.2207,
+      "start_sec": 6.2499,
+      "vo_start_sec": 6.2499,
+      "vo_end_sec": 7.4706,
+      "end_sec": 9.1706
+    },
+    {
+      "id": "b4_lvl2_reveal",
+      "phase": "reveal",
+      "level": 2,
+      "wav_path": "/Users/peterridilla/Documents/fun/kanshu/videos/.cache/spot_the_impostor_hanzi_3level/audio_v10/b4_lvl2_reveal_clean.wav",
+      "vo_duration_sec": 3.2069,
+      "start_sec": 9.1706,
+      "vo_start_sec": 9.1706,
+      "vo_end_sec": 12.3775,
+      "end_sec": 12.4375
+    },
+    {
+      "id": "b5_lvl3_boss_scan",
+      "phase": "scan",
+      "level": 3,
+      "wav_path": "/Users/peterridilla/Documents/fun/kanshu/videos/.cache/spot_the_impostor_hanzi_3level/audio_v10/b5_boss_90_clean.wav",
+      "vo_duration_sec": 1.9625,
+      "start_sec": 12.4375,
+      "vo_start_sec": 12.4375,
+      "vo_end_sec": 14.4,
+      "end_sec": 16.28
+    },
+    {
+      "id": "b6_lvl3_reveal",
+      "phase": "reveal",
+      "level": 3,
+      "wav_path": "/Users/peterridilla/Documents/fun/kanshu/videos/.cache/spot_the_impostor_hanzi_3level/audio_v10/b6_lvl3_reveal_clean.wav",
+      "vo_duration_sec": 4.0161,
+      "start_sec": 16.28,
+      "vo_start_sec": 16.28,
+      "vo_end_sec": 20.2961,
+      "end_sec": 20.3361
+    },
+    {
+      "id": "b7_climax_finale",
+      "phase": "payoff",
+      "level": 4,
+      "wav_path": "/Users/peterridilla/Documents/fun/kanshu/videos/.cache/spot_the_impostor_hanzi_3level/audio_v10/b7_climax_single_clean.wav",
+      "vo_duration_sec": 3.5959,
+      "start_sec": 20.3361,
+      "vo_start_sec": 20.3361,
+      "vo_end_sec": 23.932,
+      "end_sec": 24.012
+    }
+  ],
+  "mandarin_markers": {
+    "mu": {
+      "start": 3.72,
+      "end": 3.94,
+      "text": "木"
+    },
+    "root_cue": {
+      "start": 4.74,
+      "end": 4.86,
+      "text": "One"
+    },
+    "ben": {
+      "start": 5.61,
+      "end": 5.86
+    },
+    "wang": {
+      "start": 9.9,
+      "end": 10.1,
+      "text": "王"
+    },
+    "jewel_cue": {
+      "start": 10.9,
+      "end": 11.04,
+      "text": "One"
+    },
+    "yu": {
+      "start": 11.74,
+      "end": 11.86,
+      "text": "玉"
+    },
+    "tu": {
+      "start": 17.06,
+      "end": 17.22,
+      "text": "土"
+    },
+    "shi": {
+      "start": 18.64,
+      "end": 18.8,
+      "text": "士"
+    }
+  },
+  "scan_ticks": {
+    "level_1": [
+      1.3186,
+      1.8786,
+      2.4386
+    ],
+    "level_2": [
+      7.4906,
+      8.0506,
+      8.6106
+    ],
+    "level_3": [
+      14.42,
+      15.04,
+      15.66
+    ]
+  },
+  "sfx_events": [
+    {
+      "sfx": "tile_riffle",
+      "t": 0.0,
+      "vol": 0.44
+    },
+    {
+      "sfx": "woodblock_tick",
+      "t": 1.3186,
+      "vol": 0.52
+    },
+    {
+      "sfx": "tick_boss2",
+      "t": 1.8786,
+      "vol": 0.58
+    },
+    {
+      "sfx": "tick_boss3",
+      "t": 2.4386,
+      "vol": 0.65
+    },
+    {
+      "sfx": "reveal_chime",
+      "t": 2.9786,
+      "vol": 0.48
+    },
+    {
+      "sfx": "tile_riffle",
+      "t": 6.2499,
+      "vol": 0.44
+    },
+    {
+      "sfx": "woodblock_tick",
+      "t": 7.4906,
+      "vol": 0.52
+    },
+    {
+      "sfx": "tick_boss2",
+      "t": 8.0506,
+      "vol": 0.58
+    },
+    {
+      "sfx": "tick_boss3",
+      "t": 8.6106,
+      "vol": 0.65
+    },
+    {
+      "sfx": "reveal_chime",
+      "t": 9.1506,
+      "vol": 0.48
+    },
+    {
+      "sfx": "boss_impact",
+      "t": 12.4375,
+      "vol": 0.62
+    },
+    {
+      "sfx": "woodblock_tick",
+      "t": 14.42,
+      "vol": 0.56
+    },
+    {
+      "sfx": "boss_taiko",
+      "t": 14.42,
+      "vol": 0.58
+    },
+    {
+      "sfx": "tick_boss2",
+      "t": 15.04,
+      "vol": 0.62
+    },
+    {
+      "sfx": "boss_taiko",
+      "t": 15.04,
+      "vol": 0.68
+    },
+    {
+      "sfx": "tick_boss3",
+      "t": 15.66,
+      "vol": 0.7
+    },
+    {
+      "sfx": "boss_taiko",
+      "t": 15.66,
+      "vol": 0.78
+    },
+    {
+      "sfx": "reveal_chime",
+      "t": 16.26,
+      "vol": 0.48
+    },
+    {
+      "sfx": "payoff_boom",
+      "t": 20.3161,
+      "vol": 0.56
+    },
+    {
+      "sfx": "woodblock_tick",
+      "t": 20.336,
+      "vol": 0.42
+    },
+    {
+      "sfx": "tick_boss2",
+      "t": 20.556,
+      "vol": 0.42
+    },
+    {
+      "sfx": "tick_boss3",
+      "t": 20.776,
+      "vol": 0.42
+    },
+    {
+      "sfx": "reveal_chime",
+      "t": 5.57,
+      "vol": 0.3
+    },
+    {
+      "sfx": "reveal_chime",
+      "t": 11.700000000000001,
+      "vol": 0.3
+    },
+    {
+      "sfx": "reveal_chime",
+      "t": 18.6,
+      "vol": 0.3
+    }
+  ],
+  "words": [
+    {
+      "text": "Spot",
+      "start": 0.1,
+      "end": 0.3,
+      "type": "word"
+    },
+    {
+      "text": "the",
+      "start": 0.34,
+      "end": 0.38,
+      "type": "word"
+    },
+    {
+      "text": "imposter.",
+      "start": 0.42,
+      "end": 0.88,
+      "type": "word"
+    },
+    {
+      "text": "Go!",
+      "start": 1.04,
+      "end": 1.24,
+      "type": "word"
+    },
+    {
+      "text": "There!",
+      "start": 3.1,
+      "end": 3.38,
+      "type": "word"
+    },
+    {
+      "text": "木",
+      "start": 3.72,
+      "end": 3.94,
+      "type": "word"
+    },
+    {
+      "text": "is",
+      "start": 4.0,
+      "end": 4.14,
+      "type": "word"
+    },
+    {
+      "text": "tree.",
+      "start": 4.22,
+      "end": 4.52,
+      "type": "word"
+    },
+    {
+      "text": "One",
+      "start": 4.74,
+      "end": 4.86,
+      "type": "word"
+    },
+    {
+      "text": "root",
+      "start": 4.92,
+      "end": 5.06,
+      "type": "word"
+    },
+    {
+      "text": "stroke.",
+      "start": 5.12,
+      "end": 5.38,
+      "type": "word"
+    },
+    {
+      "text": "苯",
+      "start": 5.52,
+      "end": 5.7,
+      "type": "word"
+    },
+    {
+      "text": ",",
+      "start": 5.7,
+      "end": 5.7,
+      "type": "word"
+    },
+    {
+      "text": "root.",
+      "start": 5.92,
+      "end": 6.18,
+      "type": "word"
+    },
+    {
+      "text": "Level",
+      "start": 6.34,
+      "end": 6.52,
+      "type": "word"
+    },
+    {
+      "text": "two,",
+      "start": 6.62,
+      "end": 6.86,
+      "type": "word"
+    },
+    {
+      "text": "go!",
+      "start": 7.14,
+      "end": 7.38,
+      "type": "word"
+    },
+    {
+      "text": "Got",
+      "start": 9.28,
+      "end": 9.44,
+      "type": "word"
+    },
+    {
+      "text": "it?",
+      "start": 9.5,
+      "end": 9.62,
+      "type": "word"
+    },
+    {
+      "text": "王",
+      "start": 9.9,
+      "end": 10.1,
+      "type": "word"
+    },
+    {
+      "text": "is",
+      "start": 10.16,
+      "end": 10.3,
+      "type": "word"
+    },
+    {
+      "text": "king.",
+      "start": 10.38,
+      "end": 10.7,
+      "type": "word"
+    },
+    {
+      "text": "One",
+      "start": 10.9,
+      "end": 11.04,
+      "type": "word"
+    },
+    {
+      "text": "jewel",
+      "start": 11.12,
+      "end": 11.3,
+      "type": "word"
+    },
+    {
+      "text": "dot.",
+      "start": 11.36,
+      "end": 11.58,
+      "type": "word"
+    },
+    {
+      "text": "玉",
+      "start": 11.74,
+      "end": 11.86,
+      "type": "word"
+    },
+    {
+      "text": ",",
+      "start": 11.86,
+      "end": 11.86,
+      "type": "word"
+    },
+    {
+      "text": "jade.",
+      "start": 12.04,
+      "end": 12.36,
+      "type": "word"
+    },
+    {
+      "text": "Final",
+      "start": 12.54,
+      "end": 12.78,
+      "type": "word"
+    },
+    {
+      "text": "boss,",
+      "start": 12.84,
+      "end": 13.16,
+      "type": "word"
+    },
+    {
+      "text": "90%",
+      "start": 13.42,
+      "end": 13.96,
+      "type": "word"
+    },
+    {
+      "text": "miss.",
+      "start": 14.04,
+      "end": 14.38,
+      "type": "word"
+    },
+    {
+      "text": "Right",
+      "start": 16.36,
+      "end": 16.5,
+      "type": "word"
+    },
+    {
+      "text": "there!",
+      "start": 16.56,
+      "end": 16.82,
+      "type": "word"
+    },
+    {
+      "text": "土",
+      "start": 17.06,
+      "end": 17.22,
+      "type": "word"
+    },
+    {
+      "text": ",",
+      "start": 17.22,
+      "end": 17.22,
+      "type": "word"
+    },
+    {
+      "text": "wide",
+      "start": 17.4,
+      "end": 17.6,
+      "type": "word"
+    },
+    {
+      "text": "base,",
+      "start": 17.68,
+      "end": 17.94,
+      "type": "word"
+    },
+    {
+      "text": "earth.",
+      "start": 18.1,
+      "end": 18.42,
+      "type": "word"
+    },
+    {
+      "text": "士",
+      "start": 18.64,
+      "end": 18.8,
+      "type": "word"
+    },
+    {
+      "text": ",",
+      "start": 18.8,
+      "end": 18.8,
+      "type": "word"
+    },
+    {
+      "text": "wide",
+      "start": 18.98,
+      "end": 19.18,
+      "type": "word"
+    },
+    {
+      "text": "shoulders,",
+      "start": 19.22,
+      "end": 19.62,
+      "type": "word"
+    },
+    {
+      "text": "warrior.",
+      "start": 19.84,
+      "end": 20.26,
+      "type": "word"
+    },
+    {
+      "text": "Six",
+      "start": 20.48,
+      "end": 20.68,
+      "type": "word"
+    },
+    {
+      "text": "words",
+      "start": 20.74,
+      "end": 20.96,
+      "type": "word"
+    },
+    {
+      "text": "unlocked.",
+      "start": 21.02,
+      "end": 21.54,
+      "type": "word"
+    },
+    {
+      "text": "Beat",
+      "start": 21.7,
+      "end": 21.84,
+      "type": "word"
+    },
+    {
+      "text": "level",
+      "start": 21.88,
+      "end": 22.08,
+      "type": "word"
+    },
+    {
+      "text": "three?",
+      "start": 22.12,
+      "end": 22.36,
+      "type": "word"
+    },
+    {
+      "text": "Drop",
+      "start": 22.56,
+      "end": 22.78,
+      "type": "word"
+    },
+    {
+      "text": "one,",
+      "start": 22.9,
+      "end": 23.06,
+      "type": "word"
+    },
+    {
+      "text": "two,",
+      "start": 23.22,
+      "end": 23.4,
+      "type": "word"
+    },
+    {
+      "text": "or",
+      "start": 23.5,
+      "end": 23.58,
+      "type": "word"
+    },
+    {
+      "text": "three.",
+      "start": 23.64,
+      "end": 23.9,
+      "type": "word"
+    }
+  ]
+}

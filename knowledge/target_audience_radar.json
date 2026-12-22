@@ -6,42 +6,102 @@
     {
       "cohort_id": "polyglot_and_method_contrarians",
       "description": "Creators challenging traditional flashcards/streaks, comprehensible input advocates, rapid reading & immersion breakthroughs.",
-      "seed_channels": ["@xiaomanyc", "@mandarinblueprint", "@steve.kaufmann", "@mattvsjapan"],
-      "search_queries": ["comprehensible input chinese", "why duolingo doesnt work chinese", "reading chinese breakthrough"],
+      "seed_channels": [
+        "@xiaomanyc",
+        "@mandarinblueprint",
+        "@steve.kaufmann",
+        "@mattvsjapan"
+      ],
+      "search_queries": [
+        "comprehensible input chinese",
+        "why duolingo doesnt work chinese",
+        "reading chinese breakthrough"
+      ],
       "empirical_conversion_weight": 1.25,
       "last_scanned_at": "2026-12-22"
     },
     {
       "cohort_id": "cdrama_webnovel_scifi_fandom",
-      "description": "Massive passionate readership of Three-Body Problem, Danmei (TGCF/MDZS), Lord of the Mysteries, Xianxia, C-dramas & Manhua who desperately wish they could read raw originals.",
-      "seed_channels": ["@netflix", "@viki", "@crunchyroll"],
-      "search_queries": ["chinese webnovel untranslatable", "three body problem chinese original line", "cdrama subtitle translation vs actual meaning"],
-      "empirical_conversion_weight": 1.30,
-      "last_scanned_at": null
+      "description": "Massive passionate readership of Three-Body Problem, Danmei (TGCF/MDZS/The Untamed), Lord of the Mysteries, Xianxia, C-dramas & Manhua who desperately wish they could read raw originals.",
+      "seed_channels": [
+        "@netflix",
+        "@viki",
+        "@crunchyroll",
+        "@wetv_official",
+        "@shuoshuochinese"
+      ],
+      "search_queries": [
+        "cdrama subtitle translation vs actual meaning",
+        "zhiji untamed danmei censorship subtext tiktok",
+        "three body problem luo ji chinese pun original",
+        "chinese webnovel untranslatable chengyu"
+      ],
+      "empirical_conversion_weight": 1.32,
+      "last_scanned_at": "2026-12-22",
+      "latest_insights": [
+        "Danmei/C-drama TikTok (#Cdramatok, #BookTok) explodes over censorship-dodging romantic subtext flattened by official subtitles—especially 知己 (zhījǐ) rendered as 'friend/confidant' instead of 'the soul-twin for whom Yu Boya shattered his guqin forever'.",
+        "Pronoun & address shifts (formal vs intimate titles like 哥哥 gēge / 师尊 shīzūn) collapsed into flat English 'you' spark high-save fandom explanation threads.",
+        "For Three-Body Problem, untranslatable phonetic character puns (罗辑 Luó Jí = 逻辑 logic; 程心 Chéng Xīn = 诚心/从心) and classical/Mao-era prose register carry a far tighter translation-gap payoff than literal lines like 不要回答."
+      ]
     },
     {
       "cohort_id": "unhinged_character_and_learner_comedy",
       "description": "Ultra-short (8-16s) relatable pain skits, mascot comedy, HSK expectation vs Chinese group-chat reality.",
-      "seed_channels": ["@duolingo", "@yoyochinese"],
-      "search_queries": ["learning chinese meme pov", "chinese tones expectation vs reality"],
+      "seed_channels": [
+        "@duolingo",
+        "@yoyochinese"
+      ],
+      "search_queries": [
+        "learning chinese meme pov",
+        "chinese tones expectation vs reality"
+      ],
       "empirical_conversion_weight": 1.15,
       "last_scanned_at": "2026-12-22"
     },
     {
       "cohort_id": "real_world_china_street_and_culture_shock",
-      "description": "Street signs, bizarre translation fails, Chongqing/Shanghai cyberpunk aesthetics, ordering food, texting slang.",
-      "seed_channels": ["@xiaomanyc"],
-      "search_queries": ["china street signs funny translation", "chongqing cyberpunk chinese", "wechat slang chinese"],
-      "empirical_conversion_weight": 1.10,
-      "last_scanned_at": null
+      "description": "Street signs, bizarre translation fails, #Chinamaxxing / #BecomingChinese wellness wave, Chongqing/Shanghai cyberpunk aesthetics, ordering food, texting slang.",
+      "seed_channels": [
+        "@xiaomanyc",
+        "@sherryxiiruii",
+        "@chinesewithmia"
+      ],
+      "search_queries": [
+        "chinamaxxing becoming chinese tiktok slang yangsheng",
+        "point and read china street signs pov",
+        "china street signs funny translation",
+        "chongqing cyberpunk chinese",
+        "wechat slang chinese"
+      ],
+      "empirical_conversion_weight": 1.18,
+      "last_scanned_at": "2026-12-22",
+      "latest_insights": [
+        "Mainstream 2025-2026 TikTok wave #Chinamaxxing / #BecomingChinese ('You met me at a very Chinese time in my life', sparked by @sherryxiiruii + RedNote 小红书 crossover + IShowSpeed China streams) gives China-curious Western Gen Z instant cultural entry into real vocabulary like 养生 (yǎngshēng).",
+        "Point-and-read urban POV freeze-frames decoding high-frequency public signs (出口 exit, 小心滑 slippery, 严禁烟火 no open flames) convert travelers and beginners via immediate practical utility."
+      ]
     },
     {
       "cohort_id": "interactive_brain_and_perception_games",
-      "description": "Gamified 15-25s viewer tests ('90% fail Level 3', tone ear test, speed-reading unlock before timer ends) driving massive comment & save rates.",
-      "seed_channels": [],
-      "search_queries": ["tone test mandarin level 1 to 5", "can you read this in 15 seconds language trick"],
-      "empirical_conversion_weight": 1.20,
-      "last_scanned_at": null
+      "description": "Gamified 15-24s viewer tests ('Spot the 1 odd character in 3s', '90% fail Level 3 tone trap') driving 130-180% pause/rewatch loops and massive comment velocity.",
+      "seed_channels": [
+        "@MandarinClick",
+        "@chinesewithmia",
+        "@learnchinesewithjinnie",
+        "@gracemandarinchinese"
+      ],
+      "search_queries": [
+        "hanzi spot the odd character 找茬",
+        "90 percent fail level 3 chinese tone test",
+        "mandarin tone trap dumplings sleep shuijiao",
+        "can you spot the different chinese character in 3 seconds"
+      ],
+      "empirical_conversion_weight": 1.30,
+      "last_scanned_at": "2026-12-22",
+      "latest_insights": [
+        "汉字找茬王 / 'Spot the Odd Chinese Character' visual grids (木 vs 本, 太 vs 犬, 土 vs 士, 日 vs 曰) pull hundreds of thousands to tens of millions of views with ZERO language barrier, triggering 130-180% pause-and-rewatch loops and involuntary coordinate/score comments.",
+        "Generic puzzle pages waste the traffic because they teach nothing; turning each 1.5s impostor reveal into a visual Hanzi logic unlock ('one root stroke turns 木 Tree into 本 Book/Root') converts cold puzzle scrollers into curious future Chinese readers.",
+        "Progressive Level 1->3 Mandarin tone ear tests (@MandarinClick style) convert best when anchored on hilarious high-stakes social disasters: 水饺 (shuǐjiǎo dumplings) vs 睡觉 (shuìjiào sleep), 请问 (qǐngwèn excuse me) vs 请吻 (qǐngwěn kiss me), 熊猫 (xióngmāo panda) vs 胸毛 (xiōngmáo chest hair), and 买 (mǎi buy) vs 卖 (mài sell)."
+      ]
     }
   ]
 }

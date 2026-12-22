@@ -19,16 +19,17 @@
       "example": "90% of English speakers fail Level 3 of this 4-tone ear test.",
       "win_weight": 1.25,
       "times_tested": 1,
-      "notes": "Decode challenge hit 800 views at 41s; hypothesis: 18-24s 3-level test doubles completion & comments.",
+      "notes": "Decode challenge hit 800 views at 41s; 2026-12-22 @MandarinClick cohort sweep confirms progressive Level 1->3 pacing in 18-24s maximizes comment score-dropping and Tone 2 vs 3 debates.",
       "status": "active"
     },
     {
       "gene_id": "HG03_subtitles_lied_fandom",
-      "psych_mechanism": "Hooks massive sci-fi/C-drama/webnovel fandoms by revealing hidden meaning lost in English translation.",
-      "template": "English subtitles translated this iconic [Show/Book] warning as '[bland English]'. The actual Chinese is 10x darker.",
-      "example": "Netflix translated Three-Body's famous warning as 'Do not answer.' The actual 4 Chinese characters hit way colder.",
-      "win_weight": 1.30,
+      "psych_mechanism": "Hooks massive sci-fi/C-drama/webnovel fandoms by revealing hidden poetic, romantic, or pun meaning erased by English subtitles.",
+      "template": "English subtitles translated this iconic [Show/Book] word as '[bland English]'. In Chinese it actually means '[devastating/vivid real meaning]'.",
+      "example": "Subtitles translated 知己 as 'best friend.' In Chinese it means 'if you die, I shatter my instrument forever.'",
+      "win_weight": 1.32,
       "times_tested": 0,
+      "notes": "2026-12-22 #Cdramatok/#BookTok sweep: use genuine untranslatable gaps (知己 censorship subtext, 罗辑=逻辑 pun) rather than near-literal translations.",
       "status": "active"
     },
     {
@@ -38,7 +39,7 @@
       "example": "Chinese has no chill: 'I like you' literally combines beating a war drum with cheering breathless.",
       "win_weight": 1.15,
       "times_tested": 5,
-      "notes": "Proven ~820-925 view baseline, 2.4-2.8% likes; needs spoken debate/test ending to break 1k+ comment barrier.",
+      "notes": "Proven ~820-925 view baseline, 2.4-2.8% likes; currently over-represented in recent 10 videos—rest temporarily while testing fresh genes.",
       "status": "active"
     },
     {
@@ -59,6 +60,36 @@
       "times_tested": 6,
       "notes": "EMPIRICALLY RETIRED: Triggers passive school fatigue & 336-view slump unless reframed as bizarre declarative shock.",
       "status": "retired"
+    },
+    {
+      "gene_id": "HG07_timed_visual_impostor_grid",
+      "psych_mechanism": "Involuntary visual-cortex lock-on + 130-180% pause/rewatch loop transplanted from viral 汉字找茬王 odd-character grid puzzles, mutated so each reveal triggers a sudden real Chinese reading epiphany.",
+      "template": "SPOT THE 1 FAKE CHARACTER IN 3 SECONDS — [tight countdown grid] -> [1-stroke reveal turns visual trick into effortless Hanzi reading].",
+      "example": "SPOT THE 1 DIFFERENT CHARACTER IN 3 SECONDS 👁️ (木 Tree vs 本 Book → 太 Too Much vs 犬 Dog → 土 Earth vs 士 Warrior).",
+      "win_weight": 1.35,
+      "times_tested": 0,
+      "notes": "Added 2026-12-22 from interactive_brain_and_perception_games sweep. Zero foreign-language swipe barrier on Frame 0, explosive pause/rewatch loops, and natural score/coordinate comments.",
+      "status": "active"
+    },
+    {
+      "gene_id": "HG08_high_stakes_tone_disaster",
+      "psych_mechanism": "Social-embarrassment danger hook paired with a live ear test: one pitch slip turns a polite phrase into hilarious chaos, driving high shares and 'which one got you?' comment threads.",
+      "template": "Say ONE pitch wrong in China and '[innocent phrase]' becomes '[hilarious disaster]' — can your ear survive all 3 levels?",
+      "example": "One wrong tone turns 'dumplings' into 'sleep' — and 'excuse me' into 'please kiss me.' Can your ear pass Level 3?",
+      "win_weight": 1.28,
+      "times_tested": 0,
+      "notes": "Added 2026-12-22 from Mandarin tone-trap teardown (水饺/睡觉, 请问/请吻, 熊猫/胸毛, 买/卖).",
+      "status": "active"
+    },
+    {
+      "gene_id": "HG09_cultural_trend_trojan_horse",
+      "psych_mechanism": "Rides an active mainstream TikTok cultural wave (#Chinamaxxing / #BecomingChinese / RedNote) on Frame 0, then delivers insider Chinese character decoding viewers didn't expect.",
+      "template": "Everyone is [viral cultural trend] right now — here's the 2-character Chinese word ([汉字]) you're accidentally practicing.",
+      "example": "Everyone's 'Chinamaxxing' with hot water & house slippers — here's the 2,000-year-old Chinese word (养生) you're actually doing.",
+      "win_weight": 1.22,
+      "times_tested": 0,
+      "notes": "Added 2026-12-22 from real_world_china_street_and_culture_shock sweep (@sherryxiiruii / #Chinamaxxing trend).",
+      "status": "active"
     }
   ]
 }
