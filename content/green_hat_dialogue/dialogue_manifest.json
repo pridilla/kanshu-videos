@@ -1,0 +1,52 @@
+[
+  {
+    "id": "cut1_jia",
+    "speaker": "Jia",
+    "text": "小雅，你疯了吗？！绝对不能送绿帽子！",
+    "prompt_text": "[panicked, aggressive fast whisper-shout, high head voice] 小雅，你疯了吗？！绝对不能送绿帽子！",
+    "english": "Maya, are you crazy?! You absolutely cannot gift a green hat!",
+    "audio_file": "/Users/peterridilla/Documents/fun/kanshu/videos/content/green_hat_dialogue/cut1_jia.mp3",
+    "alignment_file": "/Users/peterridilla/Documents/fun/kanshu/videos/content/green_hat_dialogue/cut1_jia_alignment.json",
+    "duration": 3.6
+  },
+  {
+    "id": "cut2_maya",
+    "speaker": "Maya",
+    "text": "为什么？他最喜欢绿色啊！",
+    "prompt_text": "[confused, cute anime pout, slightly offended] 为什么？他最喜欢绿色啊！",
+    "english": "Why? Green is his favorite color!",
+    "audio_file": "/Users/peterridilla/Documents/fun/kanshu/videos/content/green_hat_dialogue/cut2_maya.mp3",
+    "alignment_file": "/Users/peterridilla/Documents/fun/kanshu/videos/content/green_hat_dialogue/cut2_maya_alignment.json",
+    "duration": 4.0
+  },
+  {
+    "id": "cut3_jia",
+    "speaker": "Jia",
+    "text": "在中国，‘戴绿帽子’的意思是……你背叛了他！",
+    "prompt_text": "[serious, low intense whisper, slow build up to shock] 在中国，‘戴绿帽子’的意思是……你背叛了他！",
+    "english": "In China, 'wearing a green hat' means... you cheated on him!",
+    "audio_file": "/Users/peterridilla/Documents/fun/kanshu/videos/content/green_hat_dialogue/cut3_jia.mp3",
+    "alignment_file": "/Users/peterridilla/Documents/fun/kanshu/videos/content/green_hat_dialogue/cut3_jia_alignment.json",
+    "duration": 6.64
+  },
+  {
+    "id": "cut4_maya",
+    "speaker": "Maya",
+    "text": "啊？！那我刚刚已经寄出去了！",
+    "prompt_text": "[sudden high-pitched anime gasp, sheer panic and terror] 啊？！那我刚刚已经寄出去了！",
+    "english": "Ah?! But I just mailed it!",
+    "audio_file": "/Users/peterridilla/Documents/fun/kanshu/videos/content/green_hat_dialogue/cut4_maya.mp3",
+    "alignment_file": "/Users/peterridilla/Documents/fun/kanshu/videos/content/green_hat_dialogue/cut4_maya_alignment.json",
+    "duration": 3.44
+  },
+  {
+    "id": "cut5_jia",
+    "speaker": "Jia",
+    "text": "完了，他现在肯定在哭。",
+    "prompt_text": "[facepalm, exhausted anime sigh, deadpan despair] 完了，他现在肯定在哭。",
+    "english": "It's over, he's definitely crying right now.",
+    "audio_file": "/Users/peterridilla/Documents/fun/kanshu/videos/content/green_hat_dialogue/cut5_jia.mp3",
+    "alignment_file": "/Users/peterridilla/Documents/fun/kanshu/videos/content/green_hat_dialogue/cut5_jia_alignment.json",
+    "duration": 3.28
+  }
+]

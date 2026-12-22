@@ -1,0 +1,5 @@
+file '/Users/peterridilla/Documents/fun/kanshu/videos/content/hot_water_dialogue/renders/cut1_amy_edition.mp4'
+file '/Users/peterridilla/Documents/fun/kanshu/videos/content/hot_water_dialogue/renders/cut2_amy_edition.mp4'
+file '/Users/peterridilla/Documents/fun/kanshu/videos/content/hot_water_dialogue/renders/cut3_amy_edition.mp4'
+file '/Users/peterridilla/Documents/fun/kanshu/videos/content/hot_water_dialogue/renders/cut4_amy_edition.mp4'
+file '/Users/peterridilla/Documents/fun/kanshu/videos/content/hot_water_dialogue/renders/cut5_amy_edition.mp4'

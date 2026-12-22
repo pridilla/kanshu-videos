@@ -1,0 +1,647 @@
+{
+  "durationSeconds": 41.325,
+  "durationFrames60": 2479,
+  "speedFactor": 1.25,
+  "words": [
+    {
+      "word": "This",
+      "start": 0.0,
+      "end": 0.192
+    },
+    {
+      "word": "Chinese",
+      "start": 0.232,
+      "end": 0.512
+    },
+    {
+      "word": "sentence",
+      "start": 0.554,
+      "end": 0.896
+    },
+    {
+      "word": "looks",
+      "start": 0.95,
+      "end": 1.216
+    },
+    {
+      "word": "impossible.",
+      "start": 1.298,
+      "end": 2.24
+    },
+    {
+      "word": "In",
+      "start": 2.272,
+      "end": 2.368
+    },
+    {
+      "word": "twenty",
+      "start": 2.404,
+      "end": 2.623
+    },
+    {
+      "word": "seconds,",
+      "start": 2.671,
+      "end": 3.069
+    },
+    {
+      "word": "you'll",
+      "start": 3.085,
+      "end": 3.197
+    },
+    {
+      "word": "read",
+      "start": 3.235,
+      "end": 3.388
+    },
+    {
+      "word": "every",
+      "start": 3.442,
+      "end": 3.707
+    },
+    {
+      "word": "word",
+      "start": 3.745,
+      "end": 3.898
+    },
+    {
+      "word": "yourself.",
+      "start": 3.962,
+      "end": 4.536
+    },
+    {
+      "word": "Watch.",
+      "start": 4.568,
+      "end": 5.088
+    },
+    {
+      "word": "A",
+      "start": 5.088,
+      "end": 5.184
+    },
+    {
+      "word": "tree's",
+      "start": 5.235,
+      "end": 5.503
+    },
+    {
+      "word": "branches",
+      "start": 5.552,
+      "end": 5.949
+    },
+    {
+      "word": "and",
+      "start": 5.981,
+      "end": 6.077
+    },
+    {
+      "word": "roots",
+      "start": 6.13,
+      "end": 6.396
+    },
+    {
+      "word": "morph",
+      "start": 6.438,
+      "end": 6.651
+    },
+    {
+      "word": "into",
+      "start": 6.715,
+      "end": 6.97
+    },
+    {
+      "word": "木",
+      "start": 7.225,
+      "end": 7.48
+    },
+    {
+      "word": "(mù).",
+      "start": 7.624,
+      "end": 7.735
+    },
+    {
+      "word": "Two",
+      "start": 7.743,
+      "end": 7.767
+    },
+    {
+      "word": "trees",
+      "start": 7.831,
+      "end": 8.149
+    },
+    {
+      "word": "make",
+      "start": 8.187,
+      "end": 8.34
+    },
+    {
+      "word": "woods,",
+      "start": 8.414,
+      "end": 8.976
+    },
+    {
+      "word": "林",
+      "start": 9.149,
+      "end": 9.338
+    },
+    {
+      "word": "(lín).",
+      "start": 9.496,
+      "end": 9.671
+    },
+    {
+      "word": "Three",
+      "start": 9.698,
+      "end": 9.751
+    },
+    {
+      "word": "trees",
+      "start": 9.825,
+      "end": 10.197
+    },
+    {
+      "word": "make",
+      "start": 10.236,
+      "end": 10.389
+    },
+    {
+      "word": "a",
+      "start": 10.42,
+      "end": 10.452
+    },
+    {
+      "word": "deep",
+      "start": 10.516,
+      "end": 10.771
+    },
+    {
+      "word": "forest,",
+      "start": 10.862,
+      "end": 11.584
+    },
+    {
+      "word": "森 (sēn).",
+      "start": 11.647,
+      "end": 12.152
+    },
+    {
+      "word": "Two",
+      "start": 12.231,
+      "end": 12.326
+    },
+    {
+      "word": "walking",
+      "start": 12.366,
+      "end": 12.645
+    },
+    {
+      "word": "legs",
+      "start": 12.709,
+      "end": 12.963
+    },
+    {
+      "word": "become",
+      "start": 13.0,
+      "end": 13.218
+    },
+    {
+      "word": "a",
+      "start": 13.25,
+      "end": 13.282
+    },
+    {
+      "word": "person,",
+      "start": 13.337,
+      "end": 13.84
+    },
+    {
+      "word": "人",
+      "start": 13.981,
+      "end": 14.17
+    },
+    {
+      "word": "(rén).",
+      "start": 14.344,
+      "end": 14.471
+    },
+    {
+      "word": "Lean",
+      "start": 14.491,
+      "end": 14.567
+    },
+    {
+      "word": "that",
+      "start": 14.593,
+      "end": 14.695
+    },
+    {
+      "word": "person",
+      "start": 14.74,
+      "end": 15.013
+    },
+    {
+      "word": "against",
+      "start": 15.045,
+      "end": 15.268
+    },
+    {
+      "word": "a",
+      "start": 15.3,
+      "end": 15.332
+    },
+    {
+      "word": "tree,",
+      "start": 15.396,
+      "end": 15.778
+    },
+    {
+      "word": "and",
+      "start": 15.794,
+      "end": 15.842
+    },
+    {
+      "word": "you",
+      "start": 15.874,
+      "end": 15.969
+    },
+    {
+      "word": "get",
+      "start": 16.033,
+      "end": 16.224
+    },
+    {
+      "word": "休",
+      "start": 16.446,
+      "end": 16.467
+    },
+    {
+      "word": "(xiū)—to",
+      "start": 16.478,
+      "end": 16.951
+    },
+    {
+      "word": "rest.",
+      "start": 17.039,
+      "end": 17.504
+    },
+    {
+      "word": "A",
+      "start": 17.504,
+      "end": 17.584
+    },
+    {
+      "word": "roaring",
+      "start": 17.631,
+      "end": 17.965
+    },
+    {
+      "word": "flame",
+      "start": 18.039,
+      "end": 18.41
+    },
+    {
+      "word": "is",
+      "start": 18.496,
+      "end": 18.665
+    },
+    {
+      "word": "火",
+      "start": 18.76,
+      "end": 18.808
+    },
+    {
+      "word": "(huǒ),",
+      "start": 18.84,
+      "end": 19.328
+    },
+    {
+      "word": "and",
+      "start": 19.328,
+      "end": 19.423
+    },
+    {
+      "word": "three",
+      "start": 19.455,
+      "end": 19.614
+    },
+    {
+      "word": "peaks",
+      "start": 19.668,
+      "end": 19.933
+    },
+    {
+      "word": "are",
+      "start": 19.98,
+      "end": 20.124
+    },
+    {
+      "word": "a",
+      "start": 20.155,
+      "end": 20.187
+    },
+    {
+      "word": "mountain,",
+      "start": 20.237,
+      "end": 20.792
+    },
+    {
+      "word": "山",
+      "start": 20.997,
+      "end": 21.218
+    },
+    {
+      "word": "(shān).",
+      "start": 21.392,
+      "end": 21.644
+    },
+    {
+      "word": "Together,",
+      "start": 21.653,
+      "end": 21.849
+    },
+    {
+      "word": "火山",
+      "start": 21.944,
+      "end": 22.514
+    },
+    {
+      "word": "(huǒshān)",
+      "start": 22.64,
+      "end": 22.743
+    },
+    {
+      "word": "is",
+      "start": 22.745,
+      "end": 22.752
+    },
+    {
+      "word": "literally",
+      "start": 22.802,
+      "end": 23.261
+    },
+    {
+      "word": "fire",
+      "start": 23.337,
+      "end": 23.643
+    },
+    {
+      "word": "mountain—a",
+      "start": 23.7,
+      "end": 24.296
+    },
+    {
+      "word": "volcano!",
+      "start": 24.367,
+      "end": 24.929
+    },
+    {
+      "word": "Turn",
+      "start": 25.024,
+      "end": 25.167
+    },
+    {
+      "word": "an",
+      "start": 25.21,
+      "end": 25.295
+    },
+    {
+      "word": "eye",
+      "start": 25.359,
+      "end": 25.55
+    },
+    {
+      "word": "upright",
+      "start": 25.598,
+      "end": 25.932
+    },
+    {
+      "word": "for",
+      "start": 26.012,
+      "end": 26.251
+    },
+    {
+      "word": "目",
+      "start": 26.506,
+      "end": 26.761
+    },
+    {
+      "word": "(mù),",
+      "start": 26.904,
+      "end": 26.952
+    },
+    {
+      "word": "and",
+      "start": 26.956,
+      "end": 26.968
+    },
+    {
+      "word": "put",
+      "start": 27.0,
+      "end": 27.095
+    },
+    {
+      "word": "a",
+      "start": 27.127,
+      "end": 27.159
+    },
+    {
+      "word": "hand",
+      "start": 27.21,
+      "end": 27.414
+    },
+    {
+      "word": "above",
+      "start": 27.445,
+      "end": 27.605
+    },
+    {
+      "word": "it",
+      "start": 27.626,
+      "end": 27.668
+    },
+    {
+      "word": "to",
+      "start": 27.732,
+      "end": 27.859
+    },
+    {
+      "word": "peer",
+      "start": 27.898,
+      "end": 28.05
+    },
+    {
+      "word": "out:",
+      "start": 28.13,
+      "end": 28.544
+    },
+    {
+      "word": "看",
+      "start": 28.56,
+      "end": 28.575
+    },
+    {
+      "word": "(kàn)—to",
+      "start": 28.591,
+      "end": 29.111
+    },
+    {
+      "word": "watch.",
+      "start": 29.174,
+      "end": 29.617
+    },
+    {
+      "word": "Now",
+      "start": 29.664,
+      "end": 29.855
+    },
+    {
+      "word": "read",
+      "start": 29.893,
+      "end": 30.046
+    },
+    {
+      "word": "the",
+      "start": 30.062,
+      "end": 30.11
+    },
+    {
+      "word": "top",
+      "start": 30.174,
+      "end": 30.365
+    },
+    {
+      "word": "sentence",
+      "start": 30.407,
+      "end": 30.747
+    },
+    {
+      "word": "yourself:",
+      "start": 30.804,
+      "end": 31.32
+    },
+    {
+      "word": "Person",
+      "start": 31.384,
+      "end": 31.703
+    },
+    {
+      "word": "rests,",
+      "start": 31.788,
+      "end": 32.277
+    },
+    {
+      "word": "watching",
+      "start": 32.32,
+      "end": 32.66
+    },
+    {
+      "word": "the",
+      "start": 32.692,
+      "end": 32.788
+    },
+    {
+      "word": "forest",
+      "start": 32.852,
+      "end": 33.234
+    },
+    {
+      "word": "volcano!",
+      "start": 33.306,
+      "end": 33.936
+    },
+    {
+      "word": "And",
+      "start": 33.984,
+      "end": 34.33
+    },
+    {
+      "word": "看",
+      "start": 34.456,
+      "end": 34.74
+    },
+    {
+      "word": "(kàn),",
+      "start": 34.772,
+      "end": 34.929
+    },
+    {
+      "word": "look,",
+      "start": 35.018,
+      "end": 35.418
+    },
+    {
+      "word": "plus",
+      "start": 35.512,
+      "end": 35.921
+    },
+    {
+      "word": "书",
+      "start": 36.094,
+      "end": 36.126
+    },
+    {
+      "word": "(shū),",
+      "start": 36.142,
+      "end": 36.473
+    },
+    {
+      "word": "book,",
+      "start": 36.552,
+      "end": 37.055
+    },
+    {
+      "word": "is",
+      "start": 37.139,
+      "end": 37.307
+    },
+    {
+      "word": "看书",
+      "start": 37.464,
+      "end": 37.813
+    },
+    {
+      "word": "(kànshū)—reading",
+      "start": 37.923,
+      "end": 38.541
+    },
+    {
+      "word": "books.",
+      "start": 38.615,
+      "end": 39.112
+    },
+    {
+      "word": "Read",
+      "start": 39.128,
+      "end": 39.351
+    },
+    {
+      "word": "Chinese",
+      "start": 39.399,
+      "end": 39.734
+    },
+    {
+      "word": "from",
+      "start": 39.759,
+      "end": 39.861
+    },
+    {
+      "word": "day",
+      "start": 39.909,
+      "end": 40.053
+    },
+    {
+      "word": "one",
+      "start": 40.132,
+      "end": 40.371
+    },
+    {
+      "word": "on",
+      "start": 40.478,
+      "end": 40.69
+    },
+    {
+      "word": "Kanshu.",
+      "start": 40.722,
+      "end": 41.325
+    }
+  ]
+}

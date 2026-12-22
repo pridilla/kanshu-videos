@@ -7,6 +7,7 @@ export interface DialogueWord {
   start: number; // in seconds
   end: number;   // in seconds
   isHighlight?: boolean;
+  breakAfter?: boolean;
 }
 
 export interface AnimeSpeechBubbleProps {
@@ -16,15 +17,16 @@ export interface AnimeSpeechBubbleProps {
   activeStart: number; // in seconds relative to current sequence
   activeEnd: number;   // in seconds relative to current sequence
   yPosition?: number;  // pixel top or bottom offset
+  theme?: 'light' | 'dark';
 }
 
 export const AnimeSpeechBubble: React.FC<AnimeSpeechBubbleProps> = ({
-  tailPosition = 'center',
   englishTranslation,
   words,
   activeStart,
   activeEnd,
-  yPosition = 70,
+  yPosition = 740,
+  theme = 'light',
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -35,20 +37,22 @@ export const AnimeSpeechBubble: React.FC<AnimeSpeechBubbleProps> = ({
     return null;
   }
 
-  // Manga action entry pop
+  // Smooth pop entry animation
   const localFrame = Math.max(0, (currentTime - activeStart) * fps);
   const popSpring = spring({
     frame: localFrame,
     fps,
     config: {
-      damping: 13,
+      damping: 14,
       mass: 0.6,
       stiffness: 220,
     },
   });
 
-  const scale = interpolate(popSpring, [0, 1], [0.85, 1]);
+  const scale = interpolate(popSpring, [0, 1], [0.90, 1]);
   const opacity = interpolate(popSpring, [0, 1], [0, 1]);
+
+  const isDark = theme === 'dark';
 
   return (
     <div
@@ -65,18 +69,21 @@ export const AnimeSpeechBubble: React.FC<AnimeSpeechBubbleProps> = ({
         padding: '0 24px',
         transform: `scale(${scale})`,
         opacity,
-        transformOrigin: tailPosition === 'left' ? '25% 100%' : tailPosition === 'right' ? '75% 100%' : '50% 100%',
-        filter: 'drop-shadow(0 14px 28px rgba(0, 0, 0, 0.45)) drop-shadow(0 4px 10px rgba(0, 0, 0, 0.25))',
       }}
     >
+      {/* Modern Borderless Rounded Rectangle Card */}
       <div
         style={{
-          width: 'fit-content',
+          width: 'max-content',
           maxWidth: '670px',
-          backgroundColor: '#FFFFFF',
-          borderRadius: '26px',
-          padding: '14px 22px 12px',
-          border: '4px solid #18181B', // Classic punchy manga ink border
+          backgroundColor: isDark ? 'rgba(15, 23, 42, 0.90)' : 'rgba(255, 255, 255, 0.96)',
+          backdropFilter: 'blur(16px)',
+          borderRadius: '22px',
+          padding: '16px 24px 14px',
+          border: 'none',
+          boxShadow: isDark
+            ? '0 14px 40px rgba(0, 0, 0, 0.55), 0 4px 12px rgba(0, 0, 0, 0.35)'
+            : '0 12px 32px rgba(0, 0, 0, 0.22), 0 3px 8px rgba(0, 0, 0, 0.10)',
           position: 'relative',
           display: 'flex',
           flexDirection: 'column',
@@ -94,124 +101,98 @@ export const AnimeSpeechBubble: React.FC<AnimeSpeechBubbleProps> = ({
             rowGap: '6px',
             columnGap: '4px',
             lineHeight: 1.15,
+            width: 'max-content',
+            maxWidth: '100%',
           }}
         >
           {words.map((w, idx) => {
             const isCurrentlySpoken = currentTime >= w.start && currentTime <= w.end;
             const isSpecialVocab = !!w.isHighlight;
 
-            // COLOR LOGIC:
-            // 1. Currently spoken word -> Rich amber ink on electric yellow marker box
-            // 2. Target keyword (摸鱼) -> High-contrast crimson red
-            // 3. Normal words -> Jet Black ink (#18181B)
-            let hanziColor = '#18181B';
-            let pinyinColor = '#475569';
+            let hanziColor = isDark ? '#FFFFFF' : '#0F172A';
+            let pinyinColor = isDark ? '#94A3B8' : '#475569';
             let bgColor = 'transparent';
 
             if (isCurrentlySpoken) {
-              hanziColor = '#B45309';
-              pinyinColor = '#B45309';
-              bgColor = '#FEF08A';
+              hanziColor = isDark ? '#000000' : '#B45309';
+              pinyinColor = isDark ? '#000000' : '#B45309';
+              bgColor = isDark ? '#FACC15' : '#FEF08A';
             } else if (isSpecialVocab) {
-              hanziColor = '#DC2626';
-              pinyinColor = '#EF4444';
-              bgColor = 'rgba(254, 226, 226, 0.65)';
+              hanziColor = isDark ? '#F87171' : '#DC2626';
+              pinyinColor = isDark ? '#FCA5A5' : '#EF4444';
+              bgColor = isDark ? 'rgba(239, 68, 68, 0.25)' : 'rgba(254, 226, 226, 0.70)';
             }
 
             return (
-              <ruby
-                key={idx}
-                style={{
-                  display: 'inline-flex',
-                  flexDirection: 'column',
-                  alignItems: 'center',
-                  padding: '2px 5px',
-                  borderRadius: '8px',
-                  backgroundColor: bgColor,
-                  transition: 'background-color 0.05s ease-out',
-                }}
-              >
-                {/* Pinyin on top - Roboto has flawless Unicode tone diacritic support */}
-                <rt
+              <React.Fragment key={idx}>
+                <ruby
                   style={{
-                    fontFamily: 'Roboto, Inter, -apple-system, sans-serif',
-                    fontWeight: 700,
-                    fontSize: '17px',
-                    color: pinyinColor,
-                    lineHeight: '19px',
-                    userSelect: 'none',
-                    letterSpacing: '0.4px',
+                    display: 'inline-flex',
+                    flexDirection: 'column',
+                    alignItems: 'center',
+                    padding: '2px 6px',
+                    borderRadius: '8px',
+                    backgroundColor: bgColor,
+                    transition: 'background-color 0.05s ease-out',
                   }}
                 >
-                  {w.pinyin}
-                </rt>
-                {/* Hanzi below - Bigger 42px ZCOOL KuaiLe brush strokes */}
-                <span
-                  style={{
-                    fontFamily: '"ZCOOL KuaiLe", "Noto Sans SC", sans-serif',
-                    fontWeight: 900,
-                    fontSize: '42px',
-                    color: hanziColor,
-                    letterSpacing: '-0.3px',
-                  }}
-                >
-                  {w.hanzi}
-                </span>
-              </ruby>
+                  {/* Pinyin on top */}
+                  <rt
+                    style={{
+                      fontFamily: 'Roboto, Inter, -apple-system, sans-serif',
+                      fontWeight: 700,
+                      fontSize: '17px',
+                      color: pinyinColor,
+                      lineHeight: '19px',
+                      userSelect: 'none',
+                      letterSpacing: '0.4px',
+                    }}
+                  >
+                    {w.pinyin}
+                  </rt>
+                  {/* Hanzi below */}
+                  <span
+                    style={{
+                      fontFamily: '"PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif',
+                      fontWeight: 900,
+                      fontSize: '38px',
+                      color: hanziColor,
+                      letterSpacing: '-0.3px',
+                    }}
+                  >
+                    {w.hanzi}
+                  </span>
+                </ruby>
+                {w.breakAfter && (
+                  <div
+                    key={`break-${idx}`}
+                    style={{ flexBasis: '100%', height: 0, width: 0 }}
+                  />
+                )}
+              </React.Fragment>
             );
           })}
         </div>
 
-        {/* Tier 2: Centered Contextual English Translation Banner with British Flag */}
+        {/* Tier 2: Large Contextual English Translation Row (No Flag, Bigger Font) */}
         <div
           style={{
-            backgroundColor: '#F4F4F5',
-            borderRadius: '14px',
-            padding: '7px 16px',
+            backgroundColor: isDark ? 'rgba(255, 255, 255, 0.08)' : '#F1F5F9',
+            borderRadius: '12px',
+            padding: '6px 20px',
             display: 'inline-flex',
             alignItems: 'center',
             justifyContent: 'center',
-            gap: '10px',
-            border: '2px solid #E4E4E7',
             width: 'fit-content',
             maxWidth: '100%',
           }}
         >
-          {/* British Flag SVG Badge */}
-          <div
-            style={{
-              width: '22px',
-              height: '15px',
-              borderRadius: '3px',
-              overflow: 'hidden',
-              boxShadow: '0 1px 3px rgba(0,0,0,0.2)',
-              flexShrink: 0,
-              display: 'flex',
-            }}
-          >
-            <svg width="22" height="15" viewBox="0 0 60 40" style={{ width: '100%', height: '100%' }}>
-              <clipPath id="s">
-                <path d="M0,0 v40 h60 v-40 z"/>
-              </clipPath>
-              <clipPath id="t">
-                <path d="M30,20 L60,40 H40 L20,20 H0 L30,40 H20 L0,20 V0 L30,20 L0,0 H10 L30,15 L50,0 H60 L30,20 Z"/>
-              </clipPath>
-              <g clipPath="url(#s)">
-                <path d="M0,0 v40 h60 v-40 z" fill="#012169"/>
-                <path d="M0,0 L60,40 M60,0 L0,40" stroke="#fff" strokeWidth="6"/>
-                <path d="M0,0 L60,40 M60,0 L0,40" clipPath="url(#t)" stroke="#C8102E" strokeWidth="4"/>
-                <path d="M30,0 v40 M0,20 h60" stroke="#fff" strokeWidth="10"/>
-                <path d="M30,0 v40 M0,20 h60" stroke="#C8102E" strokeWidth="6"/>
-              </g>
-            </svg>
-          </div>
-
           <span
             style={{
               fontFamily: 'Inter, -apple-system, sans-serif',
               fontWeight: 700,
-              fontSize: '17px',
-              color: '#18181B',
+              fontSize: '23px',
+              color: isDark ? '#F8FAFC' : '#1E293B',
               lineHeight: 1.25,
               letterSpacing: '-0.2px',
               textAlign: 'center',
@@ -219,32 +200,6 @@ export const AnimeSpeechBubble: React.FC<AnimeSpeechBubbleProps> = ({
           >
             {englishTranslation}
           </span>
-        </div>
-
-        {/* Dynamic Action Manga Bubble Tail */}
-        <div
-          style={{
-            position: 'absolute',
-            bottom: '-22px',
-            left: tailPosition === 'left' ? '72px' : tailPosition === 'right' ? 'auto' : '50%',
-            right: tailPosition === 'right' ? '72px' : 'auto',
-            transform: tailPosition === 'center' ? 'translateX(-50%)' : 'none',
-            width: '32px',
-            height: '24px',
-          }}
-        >
-          <svg width="32" height="24" viewBox="0 0 32 24" fill="none">
-            <path
-              d="M0 0L16 22L32 0"
-              stroke="#18181B"
-              strokeWidth="5"
-              strokeLinejoin="round"
-            />
-            <path
-              d="M2 0L16 20L30 0H2Z"
-              fill="#FFFFFF"
-            />
-          </svg>
         </div>
       </div>
     </div>

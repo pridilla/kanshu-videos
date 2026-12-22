@@ -1,0 +1,77 @@
+<svg viewBox="0 0 1200 1200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Swiss Modular Grid -->
+  <g class="grid-layer">
+    <rect x="150" y="150" width="900" height="900" fill="none" class="grid-major" />
+    <!-- Vertical lines every 75px -->
+    <line x1="225" y1="150" x2="225" y2="1050" class="grid-bg" />
+    <line x1="300" y1="150" x2="300" y2="1050" class="grid-bg" />
+    <line x1="375" y1="150" x2="375" y2="1050" class="grid-bg" />
+    <line x1="450" y1="150" x2="450" y2="1050" class="grid-bg" />
+    <line x1="525" y1="150" x2="525" y2="1050" class="grid-bg" />
+    <line x1="600" y1="100" x2="600" y2="1100" class="grid-major" />
+    <line x1="675" y1="150" x2="675" y2="1050" class="grid-bg" />
+    <line x1="750" y1="150" x2="750" y2="1050" class="grid-bg" />
+    <line x1="825" y1="150" x2="825" y2="1050" class="grid-bg" />
+    <line x1="900" y1="150" x2="900" y2="1050" class="grid-bg" />
+    <line x1="975" y1="150" x2="975" y2="1050" class="grid-bg" />
+
+    <!-- Horizontal lines every 75px -->
+    <line x1="150" y1="225" x2="1050" y2="225" class="grid-bg" />
+    <line x1="150" y1="300" x2="1050" y2="300" class="grid-major" />
+    <line x1="150" y1="375" x2="1050" y2="375" class="grid-bg" />
+    <line x1="150" y1="450" x2="1050" y2="450" class="grid-bg" />
+    <line x1="150" y1="525" x2="1050" y2="525" class="grid-major" />
+    <line x1="150" y1="600" x2="1050" y2="600" class="grid-bg" />
+    <line x1="150" y1="675" x2="1050" y2="675" class="grid-bg" />
+    <line x1="150" y1="750" x2="1050" y2="750" class="grid-major" />
+    <line x1="150" y1="825" x2="1050" y2="825" class="grid-bg" />
+    <line x1="150" y1="900" x2="1050" y2="900" class="grid-bg" />
+    <line x1="150" y1="975" x2="1050" y2="975" class="grid-bg" />
+
+    <!-- Triangular envelope guide lines -->
+    <line x1="600" y1="250" x2="230" y2="750" class="grid-envelope" />
+    <line x1="600" y1="250" x2="970" y2="750" class="grid-envelope" />
+  </g>
+
+  <!--
+    GEOMETRIC ARCHITECTURE (v9):
+    Central Axis: X = 600
+    Bar & Tip Height: H = 95px
+    Narrower Tip: Width = 140px (from X = 530 to 670, apex at 600, Y=250..345)
+    Shaft Width: 80px (from X = 560 to 640)
+    
+    Gaps: Exactly 50px! (Half of previous 100px)
+    - Tip base: Y = 345
+    - Gap 1: 50px (from Y = 345 to 395)
+    - Top Horizontal Bar: Y = 395 to 490 (Height 95px, Width 380px from X = 410 to 790)
+    - Gap 2: 50px (from Y = 490 to 540, identical to Gap 1!)
+    - Bottom Horizontal Bar: Y = 540 to 635 (Height 95px, Width 620px from X = 290 to 910)
+    - Shaft Base: Y = 800
+  -->
+
+  <g class="screenprint-container">
+    <!-- RED PLATE (Offset -11px, -11px) -->
+    <g class="plate-red">
+      <!-- Narrower Triangle Tip -->
+      <polygon points="589,239 519,334 659,334" />
+      <!-- Vertical Shaft -->
+      <rect x="549" y="334" width="80" height="455" />
+      <!-- Top Rectangle Bar (Shorter) -->
+      <rect x="399" y="384" width="380" height="95" />
+      <!-- Bottom Rectangle Bar (Longer) -->
+      <rect x="279" y="529" width="620" height="95" />
+    </g>
+
+    <!-- BLUE PLATE (Offset +11px, +11px) -->
+    <g class="plate-blue">
+      <!-- Narrower Triangle Tip -->
+      <polygon points="611,261 541,356 681,356" />
+      <!-- Vertical Shaft -->
+      <rect x="571" y="356" width="80" height="455" />
+      <!-- Top Rectangle Bar (Shorter) -->
+      <rect x="421" y="406" width="380" height="95" />
+      <!-- Bottom Rectangle Bar (Longer) -->
+      <rect x="301" y="551" width="620" height="95" />
+    </g>
+  </g>
+</svg>

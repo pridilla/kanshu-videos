@@ -1,0 +1,214 @@
+{
+  "project": "Cyberpunk China 0.5s Chengyu Video Engine",
+  "version": "1.0.0",
+  "target_format": {
+    "width": 1080,
+    "height": 1920,
+    "aspect_ratio": "9:16",
+    "fps": 60,
+    "slice_duration_seconds": 0.5,
+    "frames_per_slice": 30
+  },
+  "sources": [
+    {
+      "id": "src_chq_monorail",
+      "video_id": "Unk9D2noKMQ",
+      "title": "Chongqing Liziba Monorail Entering High-Rise",
+      "category": "chongqing",
+      "slices": [
+        {
+          "slice_id": "chq_01_monorail_entry",
+          "start_time": 2.0,
+          "duration": 0.5,
+          "description": "Monorail train head entering the building tunnel"
+        },
+        {
+          "slice_id": "chq_02_monorail_body_glide",
+          "start_time": 4.5,
+          "duration": 0.5,
+          "description": "Monorail cars gliding smoothly across elevated concrete pillars"
+        }
+      ]
+    },
+    {
+      "id": "src_chq_hongyadong",
+      "video_id": "MAdkg8Z_26M",
+      "title": "Chongqing Hongyadong Glowing Golden Pagoda",
+      "category": "chongqing",
+      "slices": [
+        {
+          "slice_id": "chq_03_hongyadong_glow",
+          "start_time": 1.0,
+          "duration": 0.5,
+          "description": "Golden multi-tiered cliff palace glowing in the dark"
+        },
+        {
+          "slice_id": "chq_04_hongyadong_overpass",
+          "start_time": 4.0,
+          "duration": 0.5,
+          "description": "Suspended bridge traffic right above illuminated ancient roofs"
+        }
+      ]
+    },
+    {
+      "id": "src_chq_cyberpunk",
+      "video_id": "UHfH1r6Dloo",
+      "title": "Chongqing 8D Multi-Level City Overpasses & Neon",
+      "category": "chongqing",
+      "slices": [
+        {
+          "slice_id": "chq_05_spiral_highway",
+          "start_time": 1.5,
+          "duration": 0.5,
+          "description": "Multi-tier illuminated spiral highway flyovers"
+        },
+        {
+          "slice_id": "chq_06_neon_canyon",
+          "start_time": 7.0,
+          "duration": 0.5,
+          "description": "Yellow cab streams passing through towering skyscrapers"
+        }
+      ]
+    },
+    {
+      "id": "src_sz_drone_dragon",
+      "video_id": "3G1KBu6H6BM",
+      "title": "Shenzhen 1500 Drones Giant Luminous Dragon",
+      "category": "shenzhen",
+      "slices": [
+        {
+          "slice_id": "sz_01_drone_dragon_head",
+          "start_time": 2.0,
+          "duration": 0.5,
+          "description": "Glowing 3D drone dragon head swooping down"
+        },
+        {
+          "slice_id": "sz_02_drone_dragon_flight",
+          "start_time": 5.0,
+          "duration": 0.5,
+          "description": "Luminous dragon body weaving through the night sky"
+        }
+      ]
+    },
+    {
+      "id": "src_sz_skyline_lightshow",
+      "video_id": "vde20skpMLs",
+      "title": "Shenzhen Futian Synchronized Skyscraper Light Show",
+      "category": "shenzhen",
+      "slices": [
+        {
+          "slice_id": "sz_03_futian_lasers",
+          "start_time": 1.5,
+          "duration": 0.5,
+          "description": "Futian glass supertalls flashing neon pulse waves"
+        },
+        {
+          "slice_id": "sz_04_futian_facade_sweep",
+          "start_time": 6.0,
+          "duration": 0.5,
+          "description": "Dozens of towers pulsating in synchronized blue and magenta"
+        }
+      ]
+    },
+    {
+      "id": "src_sh_lujiazui",
+      "video_id": "kFyWvBw0Dn8",
+      "title": "Shanghai Lujiazui Megatalls Night Flight",
+      "category": "shanghai",
+      "slices": [
+        {
+          "slice_id": "sh_01_shanghai_tower_clouds",
+          "start_time": 2.0,
+          "duration": 0.5,
+          "description": "Shanghai Tower spiral body disappearing into neon fog"
+        },
+        {
+          "slice_id": "sh_02_jinmao_bottle_opener",
+          "start_time": 6.0,
+          "duration": 0.5,
+          "description": "Trio of supertalls lit against deep midnight blue"
+        }
+      ]
+    },
+    {
+      "id": "src_sh_bund",
+      "video_id": "sJnKE1BhA4c",
+      "title": "Shanghai Bund & Huangpu River Neon Reflection",
+      "category": "shanghai",
+      "slices": [
+        {
+          "slice_id": "sh_03_bund_river_neon",
+          "start_time": 1.0,
+          "duration": 0.5,
+          "description": "Electric light reflections dancing on the Huangpu River"
+        },
+        {
+          "slice_id": "sh_04_oriental_pearl_glimmer",
+          "start_time": 4.0,
+          "duration": 0.5,
+          "description": "Oriental Pearl neon globes glittering in the distance"
+        }
+      ]
+    },
+    {
+      "id": "src_cd_3d_star",
+      "video_id": "Ir9y3OxLlBE",
+      "title": "Chengdu Taikoo Li Giant Curved 3D LED Screen",
+      "category": "chengdu",
+      "slices": [
+        {
+          "slice_id": "cd_01_3d_starship_burst",
+          "start_time": 1.5,
+          "duration": 0.5,
+          "description": "Curved 8K naked-eye LED starship piercing through screen frame"
+        },
+        {
+          "slice_id": "cd_02_3d_engine_flare",
+          "start_time": 3.0,
+          "duration": 0.5,
+          "description": "Thruster engine flares blasting toward the street crowd"
+        }
+      ]
+    },
+    {
+      "id": "src_cd_panda",
+      "video_id": "6BXT-gL_KYU",
+      "title": "Chengdu 3D Giant Screen Interactive Cyber Panda",
+      "category": "chengdu",
+      "slices": [
+        {
+          "slice_id": "cd_03_3d_panda_pop",
+          "start_time": 2.0,
+          "duration": 0.5,
+          "description": "Giant naked-eye 3D panda reaching out of building facade"
+        },
+        {
+          "slice_id": "cd_04_3d_panda_wave",
+          "start_time": 5.0,
+          "duration": 0.5,
+          "description": "Panda paw waving over the intersection traffic"
+        }
+      ]
+    },
+    {
+      "id": "src_maglev",
+      "video_id": "u7tHSzP5Q0g",
+      "title": "Shanghai Maglev Speedometer at 431 km/h",
+      "category": "transit",
+      "slices": [
+        {
+          "slice_id": "tr_01_maglev_speed_431",
+          "start_time": 1.5,
+          "duration": 0.5,
+          "description": "Digital speedometer hitting 431 km/h with neon landscape blurring"
+        },
+        {
+          "slice_id": "tr_02_speed_track_dash",
+          "start_time": 5.0,
+          "duration": 0.5,
+          "description": "Extreme kinetic forward velocity along illuminated elevated tracks"
+        }
+      ]
+    }
+  ]
+}

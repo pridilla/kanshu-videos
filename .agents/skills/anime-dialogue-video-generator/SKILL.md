@@ -113,24 +113,36 @@ Based on field reports from creator communities (`r/StableDiffusion`, `r/comfyui
 
 ### Rule 3: MiniMax H3 Prompt Formatting (Natural Language vs API Style)
 * ❌ **DO NOT** use structured pseudo-code or JSON-like syntax (e.g., `subject_definitions:`, `- Motion:`). MiniMax H3 was trained on VLM captions, not code blocks. Structured prompts break the model's physical interpolation.
+* ❌ **DO NOT** use adjectives like `"fluid motion"`, `"dynamic movement"`, or `"continuous pan"` if you want an anime look. H3 naturally wants to generate 60FPS CGI; if you use these words, it will force perfectly smooth interpolation that cannot be decimated cleanly by FFmpeg into snappy anime poses.
 * ✅ **DO** use the professional cinematic formula: `[Camera Shot] + [Subject referencing <Picture 1>] + [Action referencing <Audio 1>] + [Environment] + [Art Style]`.
-* *Example:* `[Medium close-up shot] The young anime woman shown in <Picture 1> wearing a cream cardigan. She leans forward aggressively, chest heaving, maintaining intense eye contact with the viewer. Her mouth moves in strict 1:1 synchronization with <Audio 1>. They are in a traditional warm teahouse. High-end 2D Japanese anime cel animation, crisp ink contours, fluid motion.`
+* ✅ **DO** use limited animation keywords or abrupt verbs to force snappy poses: `"limited animation"`, `"rigid pose-to-pose animation"`, `"gasps suddenly"`, `"violently slaps"`, `"jerks head"`.
+* *Example:* `[Medium close-up shot] The young anime woman shown in <Picture 1> wearing a cream cardigan. She leans forward aggressively, violently slapping the table in panic. Her mouth moves in strict 1:1 synchronization with <Audio 1>. They are in a traditional warm teahouse. High-end 2D Japanese anime cel animation, crisp ink contours, rigid pose-to-pose animation.`
 * *Pro-Tip:* Always use an "Anti-Lens Stare" prompt (`maintains intense eye contact` or `darts eyes off-camera`) to force micro-expressions.
 
-### Rule 4: The "Ghost" Driving Video Conflict
+### Rule 4: The Physics Engine & `shift_video` Config
+* **The Problem:** Even with snappy prompt verbs, pure Text-to-Video generation might still output slow, dreamy, smooth motion that ignores your action prompt.
+* **The Solution:** You must check the underlying `shift_video` parameter (Temporal Noise Variance) in the API JSON. 
+  * `shift_video = 8.0` ("Clean"): Used when you are supplying a LivePortrait *driving video*. It strictly limits frame-to-frame variance, forcing smooth tracking.
+  * `shift_video = 12.0` ("High Variance"): Mandatory for pure Text-to-Video (I2V) without a driving video. This unlocks the variance limit, allowing the model to hallucinate the large physical jumps required for sudden anime snaps.
+
+### Rule 5: The "Ghost" Driving Video Conflict
 * ❌ **DO NOT** leave old LivePortrait driving videos (`ref_video_0`) in your JSON workflows if you are doing pure Image-to-Video. 
 * **Why:** If you feed H3 a driving video of a real human saying Line A, but feed it an audio track of an anime character saying Line B, the multi-modal conflict causes the model to collapse and output a completely static, lifeless video.
 * ✅ **DO** use pure I2V JSON templates (`ref_images` + `ref_audios`) when you don't have a perfectly matched driving actor. 
 
-### Rule 5: Authentic Anime Cadence Post-Pass (12 FPS on Twos)
+### Rule 6: Authentic Anime Cadence Post-Pass (12 FPS or 8 FPS)
 * **Problem:** Raw AI video outputs continuously warp sub-pixels at 24/30 FPS. This produces an uncanny, rubbery 3D CGI morphing look that does not match authentic hand-drawn Japanese/Chinese anime.
 * **Solution:** Run an instant `ffmpeg` frame decimation and duplication pass:
   ```bash
   ffmpeg -y -i raw_h3_cut.mp4 -vf "fps=12,fps=24" -c:v libx264 -pix_fmt yuv420p anime_cadence_cut.mp4
   ```
-  This snaps mouth openings and character gestures to stepped 12 FPS keyframes ("on twos") within a 24 FPS container, producing traditional anime cel timing.
+  This snaps mouth openings and fast character gestures to stepped 12 FPS keyframes ("on twos") within a 24 FPS container.
+* **The "Slow Drift" Danger:** If the original generation is a very slow, continuous movement (like a slow head turn), 12 FPS will still look too smooth. In this case, you must simulate animation "on threes" by decimating down to 8 FPS:
+  ```bash
+  ffmpeg -y -i raw_h3_cut.mp4 -vf "fps=8,fps=24" -c:v libx264 -pix_fmt yuv420p anime_cadence_cut.mp4
+  ```
 
-### Rule 6: Dynamic Frame Duration Matching
+### Rule 7: Dynamic Frame Duration Matching
 * **Never hardcode generic frame lengths** (e.g. 243 frames).
 * Calculate target frames dynamically: `frames = round(duration_seconds * 24)`.
 * Padding frames beyond audio duration causes mouth-sync to drift and freezes the character in an awkward loop.
@@ -170,7 +182,11 @@ Based on field reports from creator communities (`r/StableDiffusion`, `r/comfyui
 | Problem Called Out | Root Cause | Engineering Solution Implemented |
 | :--- | :--- | :--- |
 | **"Generation looks static/lifeless"** | Old Moyu driving video was left in the Chicu JSON workflow. The conflicting human motion and anime audio caused model collapse. | Stripped `VHS_LoadVideo` from the JSON templates and moved to pure `ref_images` + `ref_audios` architecture. |
+| **"Reference Image ignored, output is a random character"** | `MiniMaxH3ReferenceToVideo` node expects dot-notation kwargs (e.g. `ref_images.ref_image_0`), but a standard nested JSON dict was passed. | Formatted the Python workflow builder to explicitly flatten reference arrays into dot-notation strings. |
 | **"Prompt generated rigid motion"** | Used `subject_definitions:` and bullet points, confusing the VLM text encoder. | Rewrote prompts into natural, flowing cinematic paragraphs with explicit action verbs (e.g., `chest heaving`). |
+| **"Character motion looks like smooth 60 FPS CGI, even with 12 FPS FFmpeg pass"** | Used `"fluid motion"` or `"High dynamic movement"` in the prompt, triggering the model's highest interpolation sub-routines. | Banned those adjectives. Replaced with `"limited animation"`, `"rigid pose-to-pose animation"`, and abrupt action verbs (`"slaps violently"`). |
+| **"Pure I2V motion is still too smooth/slow despite snappy prompt verbs"** | The `shift_video` parameter was left at `8.0` (Clean mode, used for driving videos), which clamped the model's temporal variance limit. | Bumped `shift_video` to `12.0` (High Variance mode) to allow the model to hallucinate massive frame-to-frame physical jumps. |
+| **"12 FPS FFmpeg pass still looks too smooth on slow head turns"** | Slow, continuous motion divided by 12 frames still yields linearly smooth interpolation. | Simulating animation "on threes" by dropping the FFmpeg decimation to `fps=8,fps=24` for slower cuts. |
 | **"Mouth movements look too smooth, not like anime"** | Continuous sub-pixel AI morphing at 24 FPS creates rubbery 3D look. | Decimated motion with `fps=12,fps=24` filter to enforce stepped cel animation on twos. |
 | **"Bubble looks like an app UI, not anime"** | Rounded card with speaker names, profile badges, and learner/native tags felt like a software tutorial. | Stripped all UI tags/names; replaced with **4px solid ink outlines (`#18181B`)**, manga drop-shadows, and sharp action tails. |
 | **"Pinyin font has broken special characters"** | Comic display fonts lacked native Unicode tone diacritics (`ō, ǎ, ù`), causing misaligned fallback glyphs. | Switched Pinyin to **`Roboto Bold (700)`** with exact diacritic metrics above each vowel. |

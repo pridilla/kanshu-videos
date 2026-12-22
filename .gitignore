@@ -54,17 +54,23 @@ __pycache__/
 *.tar.gz
 *.pkl
 
-# Video Chunk / Intermediate Stream Buffers
+# Video Chunk / Intermediate Stream Buffers (preserve TypeScript sources!)
 *.ts
+!engine/**/*.ts
+!engine/**/*.tsx
+!scripts/**/*.ts
 *.h264
 *.m4s
 content/**/*.mp4
 content/**/*.mov
 
-# Local Ledgers & Dynamic Logs
-
-
-scripts/gcp_cloud_gpu/cost_ledger.json
+# Local Ledgers, Caches & Dynamic Downloads
+.cache/
+scratch/
+analytics/downloads/
+*.log
+test.mp4
+test2.mp4
 
 # Temporary / Scratch
 tmp/

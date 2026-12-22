@@ -1,0 +1,93 @@
+{
+  "duration": 32.0,
+  "steps": [
+    {
+      "key": "hook",
+      "text": "Read one sentence of Harry Potter in Chinese with me, word by word.",
+      "tap": 0.02,
+      "start": 0.12,
+      "end": 3.67,
+      "dur": 3.55
+    },
+    {
+      "key": "w1",
+      "text": "佩妮姨妈 — Aunt Petunia.",
+      "tap": 3.92,
+      "start": 4.02,
+      "end": 6.11,
+      "dur": 2.09
+    },
+    {
+      "key": "w2",
+      "text": "常说 — always says.",
+      "tap": 6.29,
+      "start": 6.39,
+      "end": 8.36,
+      "dur": 1.97
+    },
+    {
+      "key": "w3",
+      "text": "德思礼先生 — Mr. Dursley.",
+      "tap": 8.54,
+      "start": 8.64,
+      "end": 11.25,
+      "dur": 2.61
+    },
+    {
+      "key": "w4",
+      "text": "马上 — right away.",
+      "tap": 11.43,
+      "start": 11.53,
+      "end": 13.14,
+      "dur": 1.61
+    },
+    {
+      "key": "w5",
+      "text": "要去买 — going to buy.",
+      "tap": 13.32,
+      "start": 13.42,
+      "end": 15.39,
+      "dur": 1.97
+    },
+    {
+      "key": "w6",
+      "text": "东西 — things.",
+      "tap": 15.57,
+      "start": 15.67,
+      "end": 17.21,
+      "dur": 1.54
+    },
+    {
+      "key": "w7",
+      "text": "不能让 — mustn't let.",
+      "tap": 17.39,
+      "start": 17.49,
+      "end": 19.52,
+      "dur": 2.03
+    },
+    {
+      "key": "w8",
+      "text": "那些麻瓜 — those Muggles.",
+      "tap": 19.7,
+      "start": 19.8,
+      "end": 22.6,
+      "dur": 2.8
+    },
+    {
+      "key": "w9",
+      "text": "看见 — see.",
+      "tap": 22.78,
+      "start": 22.88,
+      "end": 24.56,
+      "dur": 1.68
+    },
+    {
+      "key": "full",
+      "text": "佩妮姨妈常说，德思礼先生马上要去买东西，不能让那些麻瓜看见。",
+      "tap": 24.91,
+      "start": 25.01,
+      "end": 31.41,
+      "dur": 6.4
+    }
+  ]
+}

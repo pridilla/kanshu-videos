@@ -1,0 +1,41 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Kanshu Zdog 3D Studio (1080x1920)</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,400;1,600&family=Finger+Paint&family=Inter:wght@400;500;600;700;800&family=Noto+Serif+SC:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=ZCOOL+KuaiLe&display=swap">
+<style>
+  @font-face {
+    font-family: 'Finger Paint';
+    src: url('assets/fonts/FingerPaint-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: 'ZCOOL KuaiLe';
+    src: url('assets/fonts/ZCOOLKuaiLe-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+  }
+  html, body { margin: 0; background: #0f1322; color: #f6eee0; font: 13px 'Inter', system-ui, sans-serif; }
+  main { padding: 12px; display: grid; gap: 8px; justify-items: center; }
+  #out { width: min(100%, 540px); aspect-ratio: 9 / 16; height: auto; background: #0f172a; box-shadow: 0 12px 40px rgba(0,0,0,0.55); }
+  .bar { display: flex; gap: 10px; align-items: center; width: min(100%, 540px); }
+  #scrub { flex: 1; accent-color: #FF6F59; }
+  #tt { font-variant-numeric: tabular-nums; min-width: 190px; }
+</style>
+<script src="vendor/zdog.min.js"></script>
+</head>
+<body>
+<main>
+  <canvas id="out" width="1080" height="1920"></canvas>
+  <div class="bar"><input id="scrub" type="range" min="0" max="28" step="0.0417" value="0"><span id="tt">loading…</span></div>
+</main>
+<!-- engine -->
+<script src="src/config.js"></script>
+<script src="src/core.js"></script>
+<script src="src/cast.js"></script>
+<script src="src/props.js"></script>
+<script src="src/scenes/storybook.js"></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Kanshu Rough.js + Pts.js + Vivus + Rough Notation Studio (9:16 Vertical)</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600;700;800&family=Noto+Serif+SC:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap">
+<style>
+  @font-face {
+    font-family: 'Finger Paint';
+    src: url('assets/fonts/FingerPaint-Regular.ttf') format('truetype');
+    font-weight: 400;
+  }
+  @font-face {
+    font-family: 'ZCOOL KuaiLe';
+    src: url('assets/fonts/ZCOOLKuaiLe-Regular.ttf') format('truetype');
+    font-weight: 400;
+  }
+  html, body {
+    margin: 0; padding: 0; background: #0B1120; color: #eee;
+    font: 13px/1.4 'Plus Jakarta Sans', -apple-system, sans-serif;
+    height: 100%; overflow: hidden; display: flex; flex-direction: column;
+  }
+  #stage { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 0; }
+  canvas {
+    background: #FAF6F0;
+    box-shadow: 0 12px 48px rgba(0,0,0,.7);
+    max-width: 95vw; max-height: calc(100vh - 46px);
+    width: auto; height: auto; aspect-ratio: 9 / 16;
+  }
+  #bar {
+    height: 38px; background: #141A29; border-top: 1px solid #263147;
+    display: flex; align-items: center; gap: 10px; padding: 0 14px;
+  }
+  #bar button {
+    background: #23304C; color: #eee; border: 1px solid #35466B;
+    border-radius: 4px; padding: 4px 10px; cursor: pointer; font: inherit;
+  }
+  #scrub { flex: 1; accent-color: #FF6F59; }
+  #tt { font-variant-numeric: tabular-nums; min-width: 110px; text-align: right; color: #94A3B8; }
+  body.render #bar { display: none; }
+  body.render canvas { max-width: none; max-height: none; width: 1080px; height: 1920px; box-shadow: none; }
+</style>
+</head>
+<body>
+<div id="stage"><canvas id="out" width="1080" height="1920"></canvas></div>
+<div id="bar">
+  <input id="scrub" type="range" min="0" max="28" step="0.001" value="0">
+  <span id="tt">0.00s</span>
+</div>
+
+<script>if (location.search.includes('render')) document.body.classList.add('render');</script>
+<script src="vendor/rough.min.js"></script>
+<script src="vendor/pts.min.js"></script>
+<script src="src/config.js"></script>
+<script src="src/core.js"></script>
+<script src="src/cast.js"></script>
+<script src="src/props.js"></script>
+<script src="src/scenes/storybook.js"></script>
+<script src="src/scenes/wizard_dialogue.js"></script>
+</body>
+</html>

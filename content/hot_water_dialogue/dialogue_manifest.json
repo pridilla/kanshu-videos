@@ -1,0 +1,52 @@
+[
+  {
+    "id": "cut1_maya",
+    "speaker": "Maya",
+    "text": "阿嚏！头好疼，我是不是感冒了？",
+    "prompt_text": "阿嚏！头好疼，我是不是感冒了？",
+    "english": "Achoo! My head hurts... did I catch a cold?",
+    "audio_file": "/Users/peterridilla/Documents/fun/kanshu/videos/content/hot_water_dialogue/cut1_maya.mp3",
+    "alignment_file": "/Users/peterridilla/Documents/fun/kanshu/videos/content/hot_water_dialogue/cut1_maya_alignment.json",
+    "duration": 4.8
+  },
+  {
+    "id": "cut2_jia",
+    "speaker": "Jia",
+    "text": "快！趁热喝，多喝热水！",
+    "prompt_text": "[sharp, high head voice, playful anime urgency] 快！趁热喝，多喝热水！",
+    "english": "Quick! Drink it while it's hot! Drink more hot water!",
+    "audio_file": "/Users/peterridilla/Documents/fun/kanshu/videos/content/hot_water_dialogue/cut2_jia.mp3",
+    "alignment_file": "/Users/peterridilla/Documents/fun/kanshu/videos/content/hot_water_dialogue/cut2_jia_alignment.json",
+    "duration": 2.56
+  },
+  {
+    "id": "cut3_maya",
+    "speaker": "Maya",
+    "text": "可是，这里面连药都没有，就是开水啊！",
+    "prompt_text": "可是，这里面连药都没有，就是开水啊！",
+    "english": "Wait... there's not even medicine in this, it's just boiling water!",
+    "audio_file": "/Users/peterridilla/Documents/fun/kanshu/videos/content/hot_water_dialogue/cut3_maya.mp3",
+    "alignment_file": "/Users/peterridilla/Documents/fun/kanshu/videos/content/hot_water_dialogue/cut3_maya_alignment.json",
+    "duration": 5.04
+  },
+  {
+    "id": "cut4_jia",
+    "speaker": "Jia",
+    "text": "头疼喝热水，胃疼喝热水，就算你失恋了，也必须喝热水！",
+    "prompt_text": "[sharp, high head voice, rhythmic witty anime breakdown] 头疼喝热水，胃疼喝热水，就算你失恋了，也必须喝热水！",
+    "english": "Headache? Hot water. Stomach ache? Hot water. Even if you get dumped, DRINK HOT WATER!",
+    "audio_file": "/Users/peterridilla/Documents/fun/kanshu/videos/content/hot_water_dialogue/cut4_jia.mp3",
+    "alignment_file": "/Users/peterridilla/Documents/fun/kanshu/videos/content/hot_water_dialogue/cut4_jia_alignment.json",
+    "duration": 6.4
+  },
+  {
+    "id": "cut5_maya",
+    "speaker": "Maya",
+    "text": "所以，热水是魔法药水吗？",
+    "prompt_text": "所以，热水是魔法药水吗？",
+    "english": "So... hot water is a magic potion?",
+    "audio_file": "/Users/peterridilla/Documents/fun/kanshu/videos/content/hot_water_dialogue/cut5_maya.mp3",
+    "alignment_file": "/Users/peterridilla/Documents/fun/kanshu/videos/content/hot_water_dialogue/cut5_maya_alignment.json",
+    "duration": 3.28
+  }
+]

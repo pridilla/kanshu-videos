@@ -22,6 +22,15 @@ import jiayouConfig from '../../content/15_etymology_jiayou/config.json';
 import { MaodunMasterComposition, MAODUN_TOTAL_FRAMES } from './scenes/MaodunMasterComposition';
 import { MoyuEpisodeComposition, MOYU_TOTAL_FRAMES } from './scenes/MoyuEpisodeComposition';
 import { ChicuEpisodeComposition, CHICU_TOTAL_FRAMES } from './scenes/ChicuEpisodeComposition';
+import { GreenHatComposition, GREEN_HAT_TOTAL_FRAMES } from './scenes/GreenHatComposition';
+import { SlovakiaInequalityVideo, SWISS_TOTAL_FRAMES, SWISS_FPS } from './scenes/swiss/SlovakiaInequalityVideo';
+import { Meme100DaysComposition, MEME_TOTAL_FRAMES } from './scenes/Meme100DaysComposition';
+import { HotWaterAnimeCut1, HOT_WATER_CUT1_FRAMES } from './scenes/HotWaterAnimeCut1';
+import { HotWaterAnimeSmashCut, SMASH_CUT_TOTAL_FRAMES } from './scenes/HotWaterAnimeSmashCut';
+import { HotWaterEpisodeComposition, HOT_WATER_TOTAL_FRAMES } from './scenes/HotWaterEpisodeComposition';
+import { BangzhuMasterCinematicComposition, BANGZHU_MASTER_FRAMES } from './scenes/BangzhuMasterCinematicComposition';
+import { DecodeChallengeComposition } from './scenes/decode_challenge/DecodeChallengeComposition';
+import { BookWalkthroughComposition } from './scenes/book_walkthrough/BookWalkthroughComposition';
 
 // ────────────────────────────────────────────────────────────
 // FONT LOADER GUARD
@@ -145,6 +154,20 @@ export const Root: React.FC = () => {
 
   return (
     <>
+      {/* Slovak Infographic #01: Income Inequality (Swiss Style) */}
+      <Composition
+        id="SlovakiaIncomeInequality"
+        component={() => (
+          <FontLoader>
+            <SlovakiaInequalityVideo />
+          </FontLoader>
+        )}
+        durationInFrames={SWISS_TOTAL_FRAMES}
+        fps={SWISS_FPS}
+        width={1080}
+        height={1920}
+      />
+
       {/* Etymology Video #15: 加油 (jiāyóu) Master Composition */}
       <Composition
         id="EtymologyJiayou"
@@ -353,6 +376,108 @@ export const Root: React.FC = () => {
         fps={24}
         width={720}
         height={1280}
+      />
+
+      {/* Green Hat Episode Anime Dialogue Composition */}
+      <Composition
+        id="GreenHatEpisode"
+        component={() => (
+          <FontLoader>
+            <GreenHatComposition />
+          </FontLoader>
+        )}
+        durationInFrames={GREEN_HAT_TOTAL_FRAMES}
+        fps={24}
+        width={720}
+        height={1280}
+      />
+
+      {/* Hot Water Episode Cut 1 Anime (2D Stepped Cel Demo) */}
+      <Composition
+        id="HotWaterCut1Anime"
+        component={() => (
+          <FontLoader>
+            <HotWaterAnimeCut1 />
+          </FontLoader>
+        )}
+        durationInFrames={HOT_WATER_CUT1_FRAMES}
+        fps={24}
+        width={720}
+        height={1280}
+      />
+
+      {/* Hot Water Episode Cut 1 Anime (Smash Cut Shot 1A -> Shot 1B) */}
+      <Composition
+        id="HotWaterCut1SmashCut"
+        component={() => (
+          <FontLoader>
+            <HotWaterAnimeSmashCut />
+          </FontLoader>
+        )}
+        durationInFrames={SMASH_CUT_TOTAL_FRAMES}
+        fps={24}
+        width={720}
+        height={1280}
+      />
+
+      {/* Hot Water Episode Anime Dialogue Full Episode */}
+      <Composition
+        id="HotWaterEpisode"
+        component={() => (
+          <FontLoader>
+            <HotWaterEpisodeComposition />
+          </FontLoader>
+        )}
+        durationInFrames={HOT_WATER_TOTAL_FRAMES}
+        fps={24}
+        width={720}
+        height={1280}
+      />
+
+      {/* 100 Days Reading Chinese Meme Composition */}
+      <Composition
+        id="Meme100Days"
+        component={() => (
+          <FontLoader>
+            <Meme100DaysComposition />
+          </FontLoader>
+        )}
+        durationInFrames={MEME_TOTAL_FRAMES}
+        fps={24}
+        width={720}
+        height={1280}
+      />
+
+      {/* Cinematic Masterwork Etymology Composition (Video #4: 帮助 bāngzhù) */}
+      <Composition
+        id="DecodeChallengeMaster"
+        component={DecodeChallengeComposition}
+        durationInFrames={2479}
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+
+      <Composition
+        id="HarryPotterKanshuWalkthrough"
+        component={BookWalkthroughComposition}
+        durationInFrames={1675}
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+
+      <Composition
+        id="BangzhuCinematicMaster"
+        component={() => (
+          <FontLoader>
+            <BangzhuMasterCinematicComposition />
+          </FontLoader>
+        )}
+        durationInFrames={BANGZHU_MASTER_FRAMES} // 3241 frames (54.02s @ 60fps)
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
       />
 
       {/* Etymology Video Template Composition (Video #4: 帮助) */}

@@ -1,0 +1,2032 @@
+{
+  "language_code": "slk",
+  "language_probability": 0.8756404519081116,
+  "text": "Slovensko má obrovský problém s príjmovou nerovnosťou. Máme ju totiž zúfalo, ale zúfalo málo. Ekonómovia merajú nerovnosť takzvaným Giniho koeficientom, čiže nula znamená, že všetci zarábajú presne rovnako a sto znamená, že jeden človek vlastní úplne všetko. A hádaj, kde je Slovensko. Rok čo rok sme podľa Eurostatu na úplnom čele Európskej únie. Máme jednu z najnižších príjmových nerovností na celom svete. Znie to ako sociálny raj? Ani náhodou. Znamená to rovnosť v chudobe. Keď štát zoberie každému, kto vytrčá z radu. Špičkoví lekári, vedci a podnikatelia jednoducho zbalia kufre a odídu do Česka alebo Rakúska. Takže keď ti nabudúce nejaký politik bude tvrdiť, že Slovensko potrebuje viac prerozdeľovania a vyššie dane pre spravodlivosť, buď netuší, o čom hovorí, alebo ti bezostyšne klame, aby ti vytiahol ďalšie peniaze z vrecka. Mali by sme brať úspešným ešte viac, alebo konečne nechať ľudí zarobiť? Napíš do komentára.",
+  "words": [
+    {
+      "text": "Slovensko",
+      "start": 1.339,
+      "end": 1.819,
+      "type": "word",
+      "logprob": -0.0008100048170389426
+    },
+    {
+      "text": " ",
+      "start": 1.819,
+      "end": 1.86,
+      "type": "spacing",
+      "logprob": -0.0004948345012962818
+    },
+    {
+      "text": "má",
+      "start": 1.86,
+      "end": 2.039,
+      "type": "word",
+      "logprob": -0.0004948345012962818
+    },
+    {
+      "text": " ",
+      "start": 2.039,
+      "end": 2.079,
+      "type": "spacing",
+      "logprob": -2.50339189733495e-06
+    },
+    {
+      "text": "obrovský",
+      "start": 2.079,
+      "end": 2.519,
+      "type": "word",
+      "logprob": -0.00010356994073390524
+    },
+    {
+      "text": " ",
+      "start": 2.519,
+      "end": 2.639,
+      "type": "spacing",
+      "logprob": -0.00011205045302631333
+    },
+    {
+      "text": "problém",
+      "start": 2.639,
+      "end": 2.98,
+      "type": "word",
+      "logprob": -0.00011205045302631333
+    },
+    {
+      "text": " ",
+      "start": 2.98,
+      "end": 3.039,
+      "type": "spacing",
+      "logprob": -8.106198947643861e-06
+    },
+    {
+      "text": "s",
+      "start": 3.039,
+      "end": 3.139,
+      "type": "word",
+      "logprob": -8.106198947643861e-06
+    },
+    {
+      "text": " ",
+      "start": 3.139,
+      "end": 3.179,
+      "type": "spacing",
+      "logprob": -0.009972038678824902
+    },
+    {
+      "text": "príjmovou",
+      "start": 3.179,
+      "end": 3.559,
+      "type": "word",
+      "logprob": -0.004638996114307601
+    },
+    {
+      "text": " ",
+      "start": 3.559,
+      "end": 3.559,
+      "type": "spacing",
+      "logprob": -0.0017830915749073029
+    },
+    {
+      "text": "nerovnosťou.",
+      "start": 3.559,
+      "end": 4.319,
+      "type": "word",
+      "logprob": -0.0023200558249338124
+    },
+    {
+      "text": " ",
+      "start": 4.319,
+      "end": 4.819,
+      "type": "spacing",
+      "logprob": -0.00042763148667290807
+    },
+    {
+      "text": "Máme",
+      "start": 4.819,
+      "end": 5.0,
+      "type": "word",
+      "logprob": -0.00021441178944314743
+    },
+    {
+      "text": " ",
+      "start": 5.0,
+      "end": 5.019,
+      "type": "spacing",
+      "logprob": -0.011479044333100319
+    },
+    {
+      "text": "ju",
+      "start": 5.019,
+      "end": 5.119,
+      "type": "word",
+      "logprob": -0.011479044333100319
+    },
+    {
+      "text": " ",
+      "start": 5.119,
+      "end": 5.119,
+      "type": "spacing",
+      "logprob": -0.013014729134738445
+    },
+    {
+      "text": "totiž",
+      "start": 5.119,
+      "end": 5.359,
+      "type": "word",
+      "logprob": -0.013014729134738445
+    },
+    {
+      "text": " ",
+      "start": 5.359,
+      "end": 5.399,
+      "type": "spacing",
+      "logprob": -0.00017438798386137933
+    },
+    {
+      "text": "zúfalo,",
+      "start": 5.4,
+      "end": 5.819,
+      "type": "word",
+      "logprob": -0.0003605710110312949
+    },
+    {
+      "text": " ",
+      "start": 5.819,
+      "end": 6.079,
+      "type": "spacing",
+      "logprob": -1.2993727978027891e-05
+    },
+    {
+      "text": "ale",
+      "start": 6.079,
+      "end": 6.199,
+      "type": "word",
+      "logprob": -1.2993727978027891e-05
+    },
+    {
+      "text": " ",
+      "start": 6.199,
+      "end": 6.239,
+      "type": "spacing",
+      "logprob": -7.152555099310121e-07
+    },
+    {
+      "text": "zúfalo",
+      "start": 6.239,
+      "end": 6.599,
+      "type": "word",
+      "logprob": -5.528943919822874e-05
+    },
+    {
+      "text": " ",
+      "start": 6.599,
+      "end": 6.659,
+      "type": "spacing",
+      "logprob": -0.00269906735047698
+    },
+    {
+      "text": "málo.",
+      "start": 6.659,
+      "end": 7.099,
+      "type": "word",
+      "logprob": -0.0010798415167982967
+    },
+    {
+      "text": " ",
+      "start": 7.099,
+      "end": 7.5,
+      "type": "spacing",
+      "logprob": -0.11557400971651077
+    },
+    {
+      "text": "Ekonómovia",
+      "start": 7.5,
+      "end": 7.96,
+      "type": "word",
+      "logprob": -0.01215439771713136
+    },
+    {
+      "text": " ",
+      "start": 7.96,
+      "end": 8.019,
+      "type": "spacing",
+      "logprob": -0.0009591746493242681
+    },
+    {
+      "text": "merajú",
+      "start": 8.019,
+      "end": 8.26,
+      "type": "word",
+      "logprob": -0.0005282223501126282
+    },
+    {
+      "text": " ",
+      "start": 8.26,
+      "end": 8.319,
+      "type": "spacing",
+      "logprob": -0.00010609064338495955
+    },
+    {
+      "text": "nerovnosť",
+      "start": 8.319,
+      "end": 8.699,
+      "type": "word",
+      "logprob": -0.0004444126126246475
+    },
+    {
+      "text": " ",
+      "start": 8.699,
+      "end": 8.739,
+      "type": "spacing",
+      "logprob": -0.1273670643568039
+    },
+    {
+      "text": "takzvaným",
+      "start": 8.739,
+      "end": 9.059,
+      "type": "word",
+      "logprob": -0.04265023052074765
+    },
+    {
+      "text": " ",
+      "start": 9.059,
+      "end": 9.139,
+      "type": "spacing",
+      "logprob": -0.006637312937527895
+    },
+    {
+      "text": "Giniho",
+      "start": 9.139,
+      "end": 9.439,
+      "type": "word",
+      "logprob": -0.00164230012827223
+    },
+    {
+      "text": " ",
+      "start": 9.439,
+      "end": 9.479,
+      "type": "spacing",
+      "logprob": -0.002900918712839484
+    },
+    {
+      "text": "koeficientom,",
+      "start": 9.479,
+      "end": 10.179,
+      "type": "word",
+      "logprob": -0.007008974583675135
+    },
+    {
+      "text": " ",
+      "start": 10.179,
+      "end": 10.26,
+      "type": "spacing",
+      "logprob": -0.09466788917779922
+    },
+    {
+      "text": "čiže",
+      "start": 10.26,
+      "end": 10.42,
+      "type": "word",
+      "logprob": -0.04733841491724888
+    },
+    {
+      "text": " ",
+      "start": 10.42,
+      "end": 10.46,
+      "type": "spacing",
+      "logprob": -0.0007266741595230997
+    },
+    {
+      "text": "nula",
+      "start": 10.46,
+      "end": 10.659,
+      "type": "word",
+      "logprob": -0.00019963912473031087
+    },
+    {
+      "text": " ",
+      "start": 10.659,
+      "end": 10.699,
+      "type": "spacing",
+      "logprob": -1.8954096958623268e-05
+    },
+    {
+      "text": "znamená,",
+      "start": 10.699,
+      "end": 11.0,
+      "type": "word",
+      "logprob": -1.676364864522384e-05
+    },
+    {
+      "text": " ",
+      "start": 11.0,
+      "end": 11.059,
+      "type": "spacing",
+      "logprob": -4.339123915997334e-05
+    },
+    {
+      "text": "že",
+      "start": 11.059,
+      "end": 11.119,
+      "type": "word",
+      "logprob": -4.339123915997334e-05
+    },
+    {
+      "text": " ",
+      "start": 11.119,
+      "end": 11.139,
+      "type": "spacing",
+      "logprob": -0.0005839549703523517
+    },
+    {
+      "text": "všetci",
+      "start": 11.139,
+      "end": 11.38,
+      "type": "word",
+      "logprob": -0.0003943100661369196
+    },
+    {
+      "text": " ",
+      "start": 11.38,
+      "end": 11.439,
+      "type": "spacing",
+      "logprob": -0.0019675197545439005
+    },
+    {
+      "text": "zarábajú",
+      "start": 11.439,
+      "end": 11.759,
+      "type": "word",
+      "logprob": -0.0008567104734993336
+    },
+    {
+      "text": " ",
+      "start": 11.759,
+      "end": 11.839,
+      "type": "spacing",
+      "logprob": -1.3333896398544312
+    },
+    {
+      "text": "presne",
+      "start": 11.84,
+      "end": 11.979,
+      "type": "word",
+      "logprob": -0.8890153845616927
+    },
+    {
+      "text": " ",
+      "start": 11.979,
+      "end": 12.079,
+      "type": "spacing",
+      "logprob": -0.0022314905654639006
+    },
+    {
+      "text": "rovnako",
+      "start": 12.079,
+      "end": 12.579,
+      "type": "word",
+      "logprob": -0.0007342898201646417
+    },
+    {
+      "text": " ",
+      "start": 12.579,
+      "end": 12.84,
+      "type": "spacing",
+      "logprob": -0.0016817011637613177
+    },
+    {
+      "text": "a",
+      "start": 12.84,
+      "end": 12.859,
+      "type": "word",
+      "logprob": -0.0016817011637613177
+    },
+    {
+      "text": " ",
+      "start": 12.859,
+      "end": 12.899,
+      "type": "spacing",
+      "logprob": -0.010922643356025219
+    },
+    {
+      "text": "sto",
+      "start": 12.899,
+      "end": 13.039,
+      "type": "word",
+      "logprob": -0.010922643356025219
+    },
+    {
+      "text": " ",
+      "start": 13.039,
+      "end": 13.079,
+      "type": "spacing",
+      "logprob": -6.532455881824717e-05
+    },
+    {
+      "text": "znamená,",
+      "start": 13.079,
+      "end": 13.42,
+      "type": "word",
+      "logprob": -5.762092411032427e-05
+    },
+    {
+      "text": " ",
+      "start": 13.42,
+      "end": 13.5,
+      "type": "spacing",
+      "logprob": -6.425174069590867e-05
+    },
+    {
+      "text": "že",
+      "start": 13.5,
+      "end": 13.539,
+      "type": "word",
+      "logprob": -6.425174069590867e-05
+    },
+    {
+      "text": " ",
+      "start": 13.539,
+      "end": 13.559,
+      "type": "spacing",
+      "logprob": -0.00011955977242905647
+    },
+    {
+      "text": "jeden",
+      "start": 13.559,
+      "end": 13.719,
+      "type": "word",
+      "logprob": -0.00011955977242905647
+    },
+    {
+      "text": " ",
+      "start": 13.719,
+      "end": 13.759,
+      "type": "spacing",
+      "logprob": -0.0008864049450494349
+    },
+    {
+      "text": "človek",
+      "start": 13.759,
+      "end": 13.96,
+      "type": "word",
+      "logprob": -0.0007386906557549366
+    },
+    {
+      "text": " ",
+      "start": 13.96,
+      "end": 13.979,
+      "type": "spacing",
+      "logprob": -0.018410982564091682
+    },
+    {
+      "text": "vlastní",
+      "start": 13.979,
+      "end": 14.279,
+      "type": "word",
+      "logprob": -0.018410982564091682
+    },
+    {
+      "text": " ",
+      "start": 14.279,
+      "end": 14.319,
+      "type": "spacing",
+      "logprob": -7.152531907195225e-06
+    },
+    {
+      "text": "úplne",
+      "start": 14.319,
+      "end": 14.559,
+      "type": "word",
+      "logprob": -5.197508744458901e-06
+    },
+    {
+      "text": " ",
+      "start": 14.559,
+      "end": 14.599,
+      "type": "spacing",
+      "logprob": -0.000243634101934731
+    },
+    {
+      "text": "všetko.",
+      "start": 14.599,
+      "end": 15.079,
+      "type": "word",
+      "logprob": -0.0001396282041201045
+    },
+    {
+      "text": " ",
+      "start": 15.079,
+      "end": 15.619,
+      "type": "spacing",
+      "logprob": -1.3828182090946939e-05
+    },
+    {
+      "text": "A",
+      "start": 15.619,
+      "end": 15.659,
+      "type": "word",
+      "logprob": -1.3828182090946939e-05
+    },
+    {
+      "text": " ",
+      "start": 15.659,
+      "end": 15.759,
+      "type": "spacing",
+      "logprob": -0.2257833629846573
+    },
+    {
+      "text": "hádaj,",
+      "start": 15.759,
+      "end": 15.96,
+      "type": "word",
+      "logprob": -0.06865714410923829
+    },
+    {
+      "text": " ",
+      "start": 15.96,
+      "end": 16.059,
+      "type": "spacing",
+      "logprob": -6.639736966462806e-05
+    },
+    {
+      "text": "kde",
+      "start": 16.059,
+      "end": 16.159,
+      "type": "word",
+      "logprob": -6.639736966462806e-05
+    },
+    {
+      "text": " ",
+      "start": 16.159,
+      "end": 16.18,
+      "type": "spacing",
+      "logprob": -2.50339189733495e-06
+    },
+    {
+      "text": "je",
+      "start": 16.18,
+      "end": 16.259,
+      "type": "word",
+      "logprob": -2.50339189733495e-06
+    },
+    {
+      "text": " ",
+      "start": 16.259,
+      "end": 16.34,
+      "type": "spacing",
+      "logprob": -5.602820692729438e-06
+    },
+    {
+      "text": "Slovensko.",
+      "start": 16.34,
+      "end": 16.799,
+      "type": "word",
+      "logprob": -0.00010774743291221966
+    },
+    {
+      "text": " ",
+      "start": 16.799,
+      "end": 17.359,
+      "type": "spacing",
+      "logprob": -0.0007020154735073447
+    },
+    {
+      "text": "Rok",
+      "start": 17.359,
+      "end": 17.5,
+      "type": "word",
+      "logprob": -0.0007020154735073447
+    },
+    {
+      "text": " ",
+      "start": 17.5,
+      "end": 17.539,
+      "type": "spacing",
+      "logprob": -0.00047505536349490285
+    },
+    {
+      "text": "čo",
+      "start": 17.539,
+      "end": 17.639,
+      "type": "word",
+      "logprob": -0.00047505536349490285
+    },
+    {
+      "text": " ",
+      "start": 17.639,
+      "end": 17.68,
+      "type": "spacing",
+      "logprob": -0.0001280225842492655
+    },
+    {
+      "text": "rok",
+      "start": 17.68,
+      "end": 17.76,
+      "type": "word",
+      "logprob": -0.0001280225842492655
+    },
+    {
+      "text": " ",
+      "start": 17.76,
+      "end": 17.799,
+      "type": "spacing",
+      "logprob": -0.0011732844868674874
+    },
+    {
+      "text": "sme",
+      "start": 17.799,
+      "end": 17.92,
+      "type": "word",
+      "logprob": -0.0011732844868674874
+    },
+    {
+      "text": " ",
+      "start": 17.92,
+      "end": 17.979,
+      "type": "spacing",
+      "logprob": -0.0008560330606997013
+    },
+    {
+      "text": "podľa",
+      "start": 17.979,
+      "end": 18.139,
+      "type": "word",
+      "logprob": -0.0008560330606997013
+    },
+    {
+      "text": " ",
+      "start": 18.139,
+      "end": 18.26,
+      "type": "spacing",
+      "logprob": -0.005728850606828928
+    },
+    {
+      "text": "Eurostatu",
+      "start": 18.26,
+      "end": 18.68,
+      "type": "word",
+      "logprob": -0.0029167916315297284
+    },
+    {
+      "text": " ",
+      "start": 18.68,
+      "end": 18.719,
+      "type": "spacing",
+      "logprob": -1.7881377516459906e-06
+    },
+    {
+      "text": "na",
+      "start": 18.719,
+      "end": 18.84,
+      "type": "word",
+      "logprob": -1.7881377516459906e-06
+    },
+    {
+      "text": " ",
+      "start": 18.84,
+      "end": 18.939,
+      "type": "spacing",
+      "logprob": -0.00011050090688513592
+    },
+    {
+      "text": "úplnom",
+      "start": 18.939,
+      "end": 19.219,
+      "type": "word",
+      "logprob": -0.0004267473741492722
+    },
+    {
+      "text": " ",
+      "start": 19.219,
+      "end": 19.279,
+      "type": "spacing",
+      "logprob": -0.001622075797058642
+    },
+    {
+      "text": "čele",
+      "start": 19.279,
+      "end": 19.479,
+      "type": "word",
+      "logprob": -0.0004612174216163112
+    },
+    {
+      "text": " ",
+      "start": 19.479,
+      "end": 19.559,
+      "type": "spacing",
+      "logprob": -0.000513064325787127
+    },
+    {
+      "text": "Európskej",
+      "start": 19.559,
+      "end": 19.979,
+      "type": "word",
+      "logprob": -0.00022319248536304157
+    },
+    {
+      "text": " ",
+      "start": 19.979,
+      "end": 20.059,
+      "type": "spacing",
+      "logprob": -0.0003327769518364221
+    },
+    {
+      "text": "únie.",
+      "start": 20.059,
+      "end": 20.34,
+      "type": "word",
+      "logprob": -0.00025892900011967865
+    },
+    {
+      "text": " ",
+      "start": 20.34,
+      "end": 20.68,
+      "type": "spacing",
+      "logprob": -8.892617915989831e-05
+    },
+    {
+      "text": "Máme",
+      "start": 20.68,
+      "end": 20.859,
+      "type": "word",
+      "logprob": -4.458229885528908e-05
+    },
+    {
+      "text": " ",
+      "start": 20.859,
+      "end": 20.879,
+      "type": "spacing",
+      "logprob": -0.001019792165607214
+    },
+    {
+      "text": "jednu",
+      "start": 20.879,
+      "end": 21.079,
+      "type": "word",
+      "logprob": -0.001019792165607214
+    },
+    {
+      "text": " ",
+      "start": 21.079,
+      "end": 21.119,
+      "type": "spacing",
+      "logprob": -5.960462772236497e-07
+    },
+    {
+      "text": "z",
+      "start": 21.119,
+      "end": 21.179,
+      "type": "word",
+      "logprob": -5.960462772236497e-07
+    },
+    {
+      "text": " ",
+      "start": 21.179,
+      "end": 21.239,
+      "type": "spacing",
+      "logprob": -0.00012766500003635883
+    },
+    {
+      "text": "najnižších",
+      "start": 21.239,
+      "end": 21.619,
+      "type": "word",
+      "logprob": -0.009030081211767538
+    },
+    {
+      "text": " ",
+      "start": 21.619,
+      "end": 21.659,
+      "type": "spacing",
+      "logprob": -0.00016437610611319542
+    },
+    {
+      "text": "príjmových",
+      "start": 21.659,
+      "end": 21.959,
+      "type": "word",
+      "logprob": -0.0012982537675270578
+    },
+    {
+      "text": " ",
+      "start": 21.959,
+      "end": 22.019,
+      "type": "spacing",
+      "logprob": -3.8742269680369645e-05
+    },
+    {
+      "text": "nerovností",
+      "start": 22.02,
+      "end": 22.519,
+      "type": "word",
+      "logprob": -0.0018448173730575945
+    },
+    {
+      "text": " ",
+      "start": 22.519,
+      "end": 22.579,
+      "type": "spacing",
+      "logprob": -1.1920928244535389e-07
+    },
+    {
+      "text": "na",
+      "start": 22.579,
+      "end": 22.639,
+      "type": "word",
+      "logprob": -1.1920928244535389e-07
+    },
+    {
+      "text": " ",
+      "start": 22.639,
+      "end": 22.779,
+      "type": "spacing",
+      "logprob": -0.00010179955279454589
+    },
+    {
+      "text": "celom",
+      "start": 22.779,
+      "end": 23.079,
+      "type": "word",
+      "logprob": -6.794612781959585e-05
+    },
+    {
+      "text": " ",
+      "start": 23.079,
+      "end": 23.199,
+      "type": "spacing",
+      "logprob": -0.0008063640561886132
+    },
+    {
+      "text": "svete.",
+      "start": 23.199,
+      "end": 23.639,
+      "type": "word",
+      "logprob": -0.00029024523606343183
+    },
+    {
+      "text": " ",
+      "start": 23.639,
+      "end": 24.0,
+      "type": "spacing",
+      "logprob": -6.23445157543756e-05
+    },
+    {
+      "text": "Znie",
+      "start": 24.0,
+      "end": 24.18,
+      "type": "word",
+      "logprob": -0.0001288561998080695
+    },
+    {
+      "text": " ",
+      "start": 24.18,
+      "end": 24.239,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "to",
+      "start": 24.239,
+      "end": 24.299,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 24.299,
+      "end": 24.34,
+      "type": "spacing",
+      "logprob": -0.000303818320389837
+    },
+    {
+      "text": "ako",
+      "start": 24.34,
+      "end": 24.459,
+      "type": "word",
+      "logprob": -0.000303818320389837
+    },
+    {
+      "text": " ",
+      "start": 24.459,
+      "end": 24.5,
+      "type": "spacing",
+      "logprob": -0.00015698630886618048
+    },
+    {
+      "text": "sociálny",
+      "start": 24.5,
+      "end": 24.939,
+      "type": "word",
+      "logprob": -0.0011811544027295895
+    },
+    {
+      "text": " ",
+      "start": 24.939,
+      "end": 24.999,
+      "type": "spacing",
+      "logprob": -7.807903602952138e-05
+    },
+    {
+      "text": "raj?",
+      "start": 25.0,
+      "end": 25.26,
+      "type": "word",
+      "logprob": -6.001958649903827e-05
+    },
+    {
+      "text": " ",
+      "start": 25.26,
+      "end": 25.679,
+      "type": "spacing",
+      "logprob": -0.0008454324561171234
+    },
+    {
+      "text": "Ani",
+      "start": 25.68,
+      "end": 25.819,
+      "type": "word",
+      "logprob": -0.0008454324561171234
+    },
+    {
+      "text": " ",
+      "start": 25.819,
+      "end": 25.879,
+      "type": "spacing",
+      "logprob": -7.724463648628443e-05
+    },
+    {
+      "text": "náhodou.",
+      "start": 25.879,
+      "end": 26.319,
+      "type": "word",
+      "logprob": -7.006150349297968e-05
+    },
+    {
+      "text": " ",
+      "start": 26.319,
+      "end": 26.68,
+      "type": "spacing",
+      "logprob": -0.0003363520372658968
+    },
+    {
+      "text": "Znamená",
+      "start": 26.68,
+      "end": 27.019,
+      "type": "word",
+      "logprob": -0.003042995296644741
+    },
+    {
+      "text": " ",
+      "start": 27.019,
+      "end": 27.079,
+      "type": "spacing",
+      "logprob": -3.576278118089249e-07
+    },
+    {
+      "text": "to",
+      "start": 27.079,
+      "end": 27.199,
+      "type": "word",
+      "logprob": -3.576278118089249e-07
+    },
+    {
+      "text": " ",
+      "start": 27.199,
+      "end": 27.279,
+      "type": "spacing",
+      "logprob": -0.002835303544998169
+    },
+    {
+      "text": "rovnosť",
+      "start": 27.279,
+      "end": 27.639,
+      "type": "word",
+      "logprob": -0.001662772913862552
+    },
+    {
+      "text": " ",
+      "start": 27.639,
+      "end": 27.659,
+      "type": "spacing",
+      "logprob": -4.291525328881107e-06
+    },
+    {
+      "text": "v",
+      "start": 27.659,
+      "end": 27.68,
+      "type": "word",
+      "logprob": -4.291525328881107e-06
+    },
+    {
+      "text": " ",
+      "start": 27.68,
+      "end": 27.68,
+      "type": "spacing",
+      "logprob": -0.0034833012614399195
+    },
+    {
+      "text": "chudobe.",
+      "start": 27.68,
+      "end": 28.139,
+      "type": "word",
+      "logprob": -0.001069504033694102
+    },
+    {
+      "text": " ",
+      "start": 28.139,
+      "end": 28.42,
+      "type": "spacing",
+      "logprob": -0.0001227780303452164
+    },
+    {
+      "text": "Keď",
+      "start": 28.42,
+      "end": 28.559,
+      "type": "word",
+      "logprob": -8.268648419592257e-05
+    },
+    {
+      "text": " ",
+      "start": 28.559,
+      "end": 28.619,
+      "type": "spacing",
+      "logprob": -2.6702524337451905e-05
+    },
+    {
+      "text": "štát",
+      "start": 28.619,
+      "end": 28.859,
+      "type": "word",
+      "logprob": -2.2172671378939413e-05
+    },
+    {
+      "text": " ",
+      "start": 28.859,
+      "end": 28.919,
+      "type": "spacing",
+      "logprob": -0.16100835800170898
+    },
+    {
+      "text": "zoberie",
+      "start": 28.92,
+      "end": 29.199,
+      "type": "word",
+      "logprob": -0.0231721147422052
+    },
+    {
+      "text": " ",
+      "start": 29.199,
+      "end": 29.279,
+      "type": "spacing",
+      "logprob": -0.0024594792630523443
+    },
+    {
+      "text": "každému,",
+      "start": 29.279,
+      "end": 29.6,
+      "type": "word",
+      "logprob": -0.0012396189724697138
+    },
+    {
+      "text": " ",
+      "start": 29.6,
+      "end": 29.659,
+      "type": "spacing",
+      "logprob": -0.00032455421751365066
+    },
+    {
+      "text": "kto",
+      "start": 29.659,
+      "end": 29.779,
+      "type": "word",
+      "logprob": -0.00032455421751365066
+    },
+    {
+      "text": " ",
+      "start": 29.779,
+      "end": 29.819,
+      "type": "spacing",
+      "logprob": -0.1383609026670456
+    },
+    {
+      "text": "vytrčá",
+      "start": 29.819,
+      "end": 30.179,
+      "type": "word",
+      "logprob": -0.24040841672103852
+    },
+    {
+      "text": " ",
+      "start": 30.179,
+      "end": 30.219,
+      "type": "spacing",
+      "logprob": -6.198863957251888e-06
+    },
+    {
+      "text": "z",
+      "start": 30.219,
+      "end": 30.26,
+      "type": "word",
+      "logprob": -6.198863957251888e-06
+    },
+    {
+      "text": " ",
+      "start": 30.26,
+      "end": 30.319,
+      "type": "spacing",
+      "logprob": -0.0036185993812978268
+    },
+    {
+      "text": "radu.",
+      "start": 30.319,
+      "end": 30.699,
+      "type": "word",
+      "logprob": -0.008901566360009383
+    },
+    {
+      "text": " ",
+      "start": 30.699,
+      "end": 30.779,
+      "type": "spacing",
+      "logprob": -0.00016115797916427255
+    },
+    {
+      "text": "Špičkoví",
+      "start": 30.779,
+      "end": 31.26,
+      "type": "word",
+      "logprob": -0.0008119975666431856
+    },
+    {
+      "text": " ",
+      "start": 31.26,
+      "end": 31.319,
+      "type": "spacing",
+      "logprob": -0.0008203001925721765
+    },
+    {
+      "text": "lekári,",
+      "start": 31.319,
+      "end": 31.819,
+      "type": "word",
+      "logprob": -0.0004177643630539153
+    },
+    {
+      "text": " ",
+      "start": 31.819,
+      "end": 31.919,
+      "type": "spacing",
+      "logprob": -0.0010252702049911022
+    },
+    {
+      "text": "vedci",
+      "start": 31.92,
+      "end": 32.34,
+      "type": "word",
+      "logprob": -0.0006164018976960506
+    },
+    {
+      "text": " ",
+      "start": 32.34,
+      "end": 32.52,
+      "type": "spacing",
+      "logprob": -4.768370445162873e-07
+    },
+    {
+      "text": "a",
+      "start": 32.52,
+      "end": 32.54,
+      "type": "word",
+      "logprob": -4.768370445162873e-07
+    },
+    {
+      "text": " ",
+      "start": 32.54,
+      "end": 32.659,
+      "type": "spacing",
+      "logprob": -0.0003149013500660658
+    },
+    {
+      "text": "podnikatelia",
+      "start": 32.659,
+      "end": 33.319,
+      "type": "word",
+      "logprob": -0.000570156068202247
+    },
+    {
+      "text": " ",
+      "start": 33.319,
+      "end": 33.36,
+      "type": "spacing",
+      "logprob": -9.202533692587167e-05
+    },
+    {
+      "text": "jednoducho",
+      "start": 33.36,
+      "end": 33.68,
+      "type": "word",
+      "logprob": -8.406257220485713e-05
+    },
+    {
+      "text": " ",
+      "start": 33.68,
+      "end": 33.719,
+      "type": "spacing",
+      "logprob": -0.036449581384658813
+    },
+    {
+      "text": "zbalia",
+      "start": 33.719,
+      "end": 33.959,
+      "type": "word",
+      "logprob": -0.026949665681968327
+    },
+    {
+      "text": " ",
+      "start": 33.959,
+      "end": 34.04,
+      "type": "spacing",
+      "logprob": -0.1432080715894699
+    },
+    {
+      "text": "kufre",
+      "start": 34.04,
+      "end": 34.279,
+      "type": "word",
+      "logprob": -0.08592894373214222
+    },
+    {
+      "text": " ",
+      "start": 34.279,
+      "end": 34.359,
+      "type": "spacing",
+      "logprob": -1.1920928244535389e-07
+    },
+    {
+      "text": "a",
+      "start": 34.36,
+      "end": 34.38,
+      "type": "word",
+      "logprob": -1.1920928244535389e-07
+    },
+    {
+      "text": " ",
+      "start": 34.38,
+      "end": 34.399,
+      "type": "spacing",
+      "logprob": -0.030456144362688065
+    },
+    {
+      "text": "odídu",
+      "start": 34.399,
+      "end": 34.639,
+      "type": "word",
+      "logprob": -0.02231140322983265
+    },
+    {
+      "text": " ",
+      "start": 34.639,
+      "end": 34.68,
+      "type": "spacing",
+      "logprob": -1.5497195136049413e-06
+    },
+    {
+      "text": "do",
+      "start": 34.68,
+      "end": 34.739,
+      "type": "word",
+      "logprob": -1.5497195136049413e-06
+    },
+    {
+      "text": " ",
+      "start": 34.739,
+      "end": 34.799,
+      "type": "spacing",
+      "logprob": -0.00070296844933182
+    },
+    {
+      "text": "Česka",
+      "start": 34.799,
+      "end": 35.04,
+      "type": "word",
+      "logprob": -0.00015814110447536222
+    },
+    {
+      "text": " ",
+      "start": 35.04,
+      "end": 35.059,
+      "type": "spacing",
+      "logprob": -7.891343557275832e-05
+    },
+    {
+      "text": "alebo",
+      "start": 35.059,
+      "end": 35.2,
+      "type": "word",
+      "logprob": -7.891343557275832e-05
+    },
+    {
+      "text": " ",
+      "start": 35.2,
+      "end": 35.239,
+      "type": "spacing",
+      "logprob": -0.000336590368533507
+    },
+    {
+      "text": "Rakúska.",
+      "start": 35.239,
+      "end": 35.759,
+      "type": "word",
+      "logprob": -0.0005760126448386416
+    },
+    {
+      "text": " ",
+      "start": 35.759,
+      "end": 36.279,
+      "type": "spacing",
+      "logprob": -0.0001134808044298552
+    },
+    {
+      "text": "Takže",
+      "start": 36.279,
+      "end": 36.479,
+      "type": "word",
+      "logprob": -7.304755854420364e-05
+    },
+    {
+      "text": " ",
+      "start": 36.479,
+      "end": 36.599,
+      "type": "spacing",
+      "logprob": -0.0012647256953641772
+    },
+    {
+      "text": "keď",
+      "start": 36.599,
+      "end": 36.739,
+      "type": "word",
+      "logprob": -0.0012647256953641772
+    },
+    {
+      "text": " ",
+      "start": 36.739,
+      "end": 36.859,
+      "type": "spacing",
+      "logprob": -9.083335316972807e-05
+    },
+    {
+      "text": "ti",
+      "start": 36.86,
+      "end": 36.919,
+      "type": "word",
+      "logprob": -9.083335316972807e-05
+    },
+    {
+      "text": " ",
+      "start": 36.919,
+      "end": 36.959,
+      "type": "spacing",
+      "logprob": -0.0041985465213656425
+    },
+    {
+      "text": "nabudúce",
+      "start": 36.959,
+      "end": 37.319,
+      "type": "word",
+      "logprob": -0.0028734703628270353
+    },
+    {
+      "text": " ",
+      "start": 37.319,
+      "end": 37.36,
+      "type": "spacing",
+      "logprob": -2.729855441430118e-05
+    },
+    {
+      "text": "nejaký",
+      "start": 37.36,
+      "end": 37.619,
+      "type": "word",
+      "logprob": -1.0053191734490005e-05
+    },
+    {
+      "text": " ",
+      "start": 37.619,
+      "end": 37.659,
+      "type": "spacing",
+      "logprob": -0.0002712835557758808
+    },
+    {
+      "text": "politik",
+      "start": 37.659,
+      "end": 37.939,
+      "type": "word",
+      "logprob": -0.0002712835557758808
+    },
+    {
+      "text": " ",
+      "start": 37.939,
+      "end": 37.959,
+      "type": "spacing",
+      "logprob": -3.7788631743751466e-05
+    },
+    {
+      "text": "bude",
+      "start": 37.959,
+      "end": 38.099,
+      "type": "word",
+      "logprob": -3.7788631743751466e-05
+    },
+    {
+      "text": " ",
+      "start": 38.099,
+      "end": 38.139,
+      "type": "spacing",
+      "logprob": -0.002892598044127226
+    },
+    {
+      "text": "tvrdiť,",
+      "start": 38.139,
+      "end": 38.419,
+      "type": "word",
+      "logprob": -0.001245594196522656
+    },
+    {
+      "text": " ",
+      "start": 38.419,
+      "end": 38.459,
+      "type": "spacing",
+      "logprob": -2.2053474822314456e-05
+    },
+    {
+      "text": "že",
+      "start": 38.459,
+      "end": 38.52,
+      "type": "word",
+      "logprob": -2.2053474822314456e-05
+    },
+    {
+      "text": " ",
+      "start": 38.52,
+      "end": 38.579,
+      "type": "spacing",
+      "logprob": -1.1801649634435307e-05
+    },
+    {
+      "text": "Slovensko",
+      "start": 38.579,
+      "end": 38.879,
+      "type": "word",
+      "logprob": -4.1389725184773044e-05
+    },
+    {
+      "text": " ",
+      "start": 38.879,
+      "end": 38.979,
+      "type": "spacing",
+      "logprob": -3.7431014789035544e-05
+    },
+    {
+      "text": "potrebuje",
+      "start": 38.979,
+      "end": 39.259,
+      "type": "word",
+      "logprob": -8.373305697912454e-05
+    },
+    {
+      "text": " ",
+      "start": 39.259,
+      "end": 39.259,
+      "type": "spacing",
+      "logprob": -1.156323378381785e-05
+    },
+    {
+      "text": "viac",
+      "start": 39.259,
+      "end": 39.459,
+      "type": "word",
+      "logprob": -1.156323378381785e-05
+    },
+    {
+      "text": " ",
+      "start": 39.459,
+      "end": 39.5,
+      "type": "spacing",
+      "logprob": -0.005174695514142513
+    },
+    {
+      "text": "prerozdeľovania",
+      "start": 39.5,
+      "end": 40.259,
+      "type": "word",
+      "logprob": -0.013526943748972068
+    },
+    {
+      "text": " ",
+      "start": 40.259,
+      "end": 40.299,
+      "type": "spacing",
+      "logprob": -4.565611743601039e-05
+    },
+    {
+      "text": "a",
+      "start": 40.299,
+      "end": 40.319,
+      "type": "word",
+      "logprob": -4.565611743601039e-05
+    },
+    {
+      "text": " ",
+      "start": 40.319,
+      "end": 40.36,
+      "type": "spacing",
+      "logprob": -0.00032431588624604046
+    },
+    {
+      "text": "vyššie",
+      "start": 40.36,
+      "end": 40.579,
+      "type": "word",
+      "logprob": -0.00016585341745667392
+    },
+    {
+      "text": " ",
+      "start": 40.579,
+      "end": 40.619,
+      "type": "spacing",
+      "logprob": -0.0002493547508493066
+    },
+    {
+      "text": "dane",
+      "start": 40.619,
+      "end": 40.86,
+      "type": "word",
+      "logprob": -0.0002493547508493066
+    },
+    {
+      "text": " ",
+      "start": 40.86,
+      "end": 40.899,
+      "type": "spacing",
+      "logprob": -1.549708758830093e-05
+    },
+    {
+      "text": "pre",
+      "start": 40.899,
+      "end": 41.04,
+      "type": "word",
+      "logprob": -1.549708758830093e-05
+    },
+    {
+      "text": " ",
+      "start": 41.04,
+      "end": 41.119,
+      "type": "spacing",
+      "logprob": -7.366862701019272e-05
+    },
+    {
+      "text": "spravodlivosť,",
+      "start": 41.119,
+      "end": 41.86,
+      "type": "word",
+      "logprob": -0.0005647465550277429
+    },
+    {
+      "text": " ",
+      "start": 41.86,
+      "end": 42.36,
+      "type": "spacing",
+      "logprob": -5.4238757002167404e-05
+    },
+    {
+      "text": "buď",
+      "start": 42.36,
+      "end": 42.479,
+      "type": "word",
+      "logprob": -6.417217809939757e-05
+    },
+    {
+      "text": " ",
+      "start": 42.479,
+      "end": 42.68,
+      "type": "spacing",
+      "logprob": -5.674201020156033e-05
+    },
+    {
+      "text": "netuší,",
+      "start": 42.68,
+      "end": 43.099,
+      "type": "word",
+      "logprob": -0.00012340277680777945
+    },
+    {
+      "text": " ",
+      "start": 43.099,
+      "end": 43.139,
+      "type": "spacing",
+      "logprob": -1.2278481335670222e-05
+    },
+    {
+      "text": "o",
+      "start": 43.139,
+      "end": 43.18,
+      "type": "word",
+      "logprob": -1.2278481335670222e-05
+    },
+    {
+      "text": " ",
+      "start": 43.18,
+      "end": 43.219,
+      "type": "spacing",
+      "logprob": -9.881961887003854e-05
+    },
+    {
+      "text": "čom",
+      "start": 43.219,
+      "end": 43.34,
+      "type": "word",
+      "logprob": -3.40524920829921e-05
+    },
+    {
+      "text": " ",
+      "start": 43.34,
+      "end": 43.379,
+      "type": "spacing",
+      "logprob": -2.9802276912960224e-06
+    },
+    {
+      "text": "hovorí,",
+      "start": 43.379,
+      "end": 44.139,
+      "type": "word",
+      "logprob": -3.610329517503682e-06
+    },
+    {
+      "text": " ",
+      "start": 44.139,
+      "end": 44.18,
+      "type": "spacing",
+      "logprob": -8.22540732769994e-06
+    },
+    {
+      "text": "alebo",
+      "start": 44.18,
+      "end": 44.36,
+      "type": "word",
+      "logprob": -8.22540732769994e-06
+    },
+    {
+      "text": " ",
+      "start": 44.36,
+      "end": 44.399,
+      "type": "spacing",
+      "logprob": -1.2755313036905136e-05
+    },
+    {
+      "text": "ti",
+      "start": 44.399,
+      "end": 44.459,
+      "type": "word",
+      "logprob": -1.2755313036905136e-05
+    },
+    {
+      "text": " ",
+      "start": 44.459,
+      "end": 44.5,
+      "type": "spacing",
+      "logprob": -0.003910040017217398
+    },
+    {
+      "text": "bezostyšne",
+      "start": 44.5,
+      "end": 45.0,
+      "type": "word",
+      "logprob": -0.05175015192944556
+    },
+    {
+      "text": " ",
+      "start": 45.0,
+      "end": 45.039,
+      "type": "spacing",
+      "logprob": -0.0011787617113441229
+    },
+    {
+      "text": "klame,",
+      "start": 45.039,
+      "end": 45.479,
+      "type": "word",
+      "logprob": -0.0003942716076987078
+    },
+    {
+      "text": " ",
+      "start": 45.479,
+      "end": 45.559,
+      "type": "spacing",
+      "logprob": -1.4305104514278355e-06
+    },
+    {
+      "text": "aby",
+      "start": 45.559,
+      "end": 45.719,
+      "type": "word",
+      "logprob": -1.4305104514278355e-06
+    },
+    {
+      "text": " ",
+      "start": 45.719,
+      "end": 45.759,
+      "type": "spacing",
+      "logprob": -0.22707533836364746
+    },
+    {
+      "text": "ti",
+      "start": 45.759,
+      "end": 45.799,
+      "type": "word",
+      "logprob": -0.22707533836364746
+    },
+    {
+      "text": " ",
+      "start": 45.799,
+      "end": 45.84,
+      "type": "spacing",
+      "logprob": -0.01276453584432602
+    },
+    {
+      "text": "vytiahol",
+      "start": 45.84,
+      "end": 46.159,
+      "type": "word",
+      "logprob": -0.006357200471938995
+    },
+    {
+      "text": " ",
+      "start": 46.159,
+      "end": 46.2,
+      "type": "spacing",
+      "logprob": -0.0007358465809375048
+    },
+    {
+      "text": "ďalšie",
+      "start": 46.2,
+      "end": 46.479,
+      "type": "word",
+      "logprob": -0.0003713207436248922
+    },
+    {
+      "text": " ",
+      "start": 46.479,
+      "end": 46.539,
+      "type": "spacing",
+      "logprob": -4.23184028477408e-05
+    },
+    {
+      "text": "peniaze",
+      "start": 46.539,
+      "end": 46.799,
+      "type": "word",
+      "logprob": -3.571086589155519e-05
+    },
+    {
+      "text": " ",
+      "start": 46.799,
+      "end": 46.86,
+      "type": "spacing",
+      "logprob": -1.311301275563892e-06
+    },
+    {
+      "text": "z",
+      "start": 46.86,
+      "end": 46.88,
+      "type": "word",
+      "logprob": -1.311301275563892e-06
+    },
+    {
+      "text": " ",
+      "start": 46.88,
+      "end": 46.899,
+      "type": "spacing",
+      "logprob": -0.11926013976335526
+    },
+    {
+      "text": "vrecka.",
+      "start": 46.899,
+      "end": 47.439,
+      "type": "word",
+      "logprob": -0.0511152520626378
+    },
+    {
+      "text": " ",
+      "start": 47.439,
+      "end": 48.079,
+      "type": "spacing",
+      "logprob": -0.00631101056933403
+    },
+    {
+      "text": "Mali",
+      "start": 48.079,
+      "end": 48.259,
+      "type": "word",
+      "logprob": -0.00631101056933403
+    },
+    {
+      "text": " ",
+      "start": 48.259,
+      "end": 48.279,
+      "type": "spacing",
+      "logprob": -2.1457441107486375e-05
+    },
+    {
+      "text": "by",
+      "start": 48.279,
+      "end": 48.34,
+      "type": "word",
+      "logprob": -2.1457441107486375e-05
+    },
+    {
+      "text": " ",
+      "start": 48.34,
+      "end": 48.379,
+      "type": "spacing",
+      "logprob": -1.8000440832111053e-05
+    },
+    {
+      "text": "sme",
+      "start": 48.379,
+      "end": 48.5,
+      "type": "word",
+      "logprob": -1.8000440832111053e-05
+    },
+    {
+      "text": " ",
+      "start": 48.5,
+      "end": 48.539,
+      "type": "spacing",
+      "logprob": -0.00037317464011721313
+    },
+    {
+      "text": "brať",
+      "start": 48.539,
+      "end": 48.719,
+      "type": "word",
+      "logprob": -0.00028062603701073385
+    },
+    {
+      "text": " ",
+      "start": 48.719,
+      "end": 48.779,
+      "type": "spacing",
+      "logprob": -0.00018463814922142774
+    },
+    {
+      "text": "úspešným",
+      "start": 48.779,
+      "end": 49.139,
+      "type": "word",
+      "logprob": -0.00026661428273655474
+    },
+    {
+      "text": " ",
+      "start": 49.139,
+      "end": 49.18,
+      "type": "spacing",
+      "logprob": -5.1377883210079744e-05
+    },
+    {
+      "text": "ešte",
+      "start": 49.18,
+      "end": 49.34,
+      "type": "word",
+      "logprob": -5.1377883210079744e-05
+    },
+    {
+      "text": " ",
+      "start": 49.34,
+      "end": 49.399,
+      "type": "spacing",
+      "logprob": -4.410734163684538e-06
+    },
+    {
+      "text": "viac,",
+      "start": 49.399,
+      "end": 49.859,
+      "type": "word",
+      "logprob": -0.08691027759741701
+    },
+    {
+      "text": " ",
+      "start": 49.859,
+      "end": 49.919,
+      "type": "spacing",
+      "logprob": -2.7418097943154862e-06
+    },
+    {
+      "text": "alebo",
+      "start": 49.919,
+      "end": 50.159,
+      "type": "word",
+      "logprob": -2.7418097943154862e-06
+    },
+    {
+      "text": " ",
+      "start": 50.159,
+      "end": 50.2,
+      "type": "spacing",
+      "logprob": -8.95221673999913e-05
+    },
+    {
+      "text": "konečne",
+      "start": 50.2,
+      "end": 50.479,
+      "type": "word",
+      "logprob": -0.00011240769111152207
+    },
+    {
+      "text": " ",
+      "start": 50.479,
+      "end": 50.52,
+      "type": "spacing",
+      "logprob": -2.253030106658116e-05
+    },
+    {
+      "text": "nechať",
+      "start": 50.52,
+      "end": 50.739,
+      "type": "word",
+      "logprob": -1.112610410321698e-05
+    },
+    {
+      "text": " ",
+      "start": 50.739,
+      "end": 50.759,
+      "type": "spacing",
+      "logprob": -0.00012027494085486978
+    },
+    {
+      "text": "ľudí",
+      "start": 50.759,
+      "end": 50.939,
+      "type": "word",
+      "logprob": -0.00012027494085486978
+    },
+    {
+      "text": " ",
+      "start": 50.939,
+      "end": 51.0,
+      "type": "spacing",
+      "logprob": -0.0004368066438473761
+    },
+    {
+      "text": "zarobiť?",
+      "start": 51.0,
+      "end": 51.779,
+      "type": "word",
+      "logprob": -0.000201068819020378
+    },
+    {
+      "text": " ",
+      "start": 51.779,
+      "end": 51.84,
+      "type": "spacing",
+      "logprob": -0.0011194637045264244
+    },
+    {
+      "text": "Napíš",
+      "start": 51.84,
+      "end": 52.099,
+      "type": "word",
+      "logprob": -0.0007397647714242339
+    },
+    {
+      "text": " ",
+      "start": 52.099,
+      "end": 52.119,
+      "type": "spacing",
+      "logprob": -2.264974000354414e-06
+    },
+    {
+      "text": "do",
+      "start": 52.119,
+      "end": 52.199,
+      "type": "word",
+      "logprob": -2.264974000354414e-06
+    },
+    {
+      "text": " ",
+      "start": 52.199,
+      "end": 52.239,
+      "type": "spacing",
+      "logprob": -3.40932747349143e-05
+    },
+    {
+      "text": "komentára.",
+      "start": 52.239,
+      "end": 52.759,
+      "type": "word",
+      "logprob": -0.00013462927017826587
+    }
+  ],
+  "transcription_id": "6nOcewj0g2sDLbex9lgH",
+  "audio_duration_secs": 53.8703125
+}

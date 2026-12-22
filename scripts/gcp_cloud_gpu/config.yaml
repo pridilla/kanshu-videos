@@ -2,12 +2,16 @@ gcp:
   project_id: "kanshu-492206"
   zone: "us-central1-a"
   instance_name: "kanshu-spot-render"
-  machine_type: "a2-highgpu-1g"
-  accelerator_type: "nvidia-tesla-a100"
+  machine_type: "g2-standard-8"
+  accelerator_type: "nvidia-l4"
   accelerator_count: 1
   provisioning_model: "SPOT"
-  monthly_budget_usd: 8.00
+  monthly_budget_usd: 15.00
   idle_timeout_seconds: 300
+
+budget:
+  max_monthly_budget_usd: 15.00
+  ledger_file: "cost_ledger.json"
 
 render:
   default_workflow: "workflows/minimax_h3_prompt_manual_template.json"

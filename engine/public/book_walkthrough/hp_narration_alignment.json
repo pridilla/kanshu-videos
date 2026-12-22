@@ -1,0 +1,442 @@
+{
+  "durationSeconds": 27.672,
+  "durationFrames60": 1675,
+  "speedFactor": 1.3,
+  "words": [
+    {
+      "word": "Read",
+      "start": 0.0,
+      "end": 0.185
+    },
+    {
+      "word": "Harry",
+      "start": 0.215,
+      "end": 0.369
+    },
+    {
+      "word": "Potter",
+      "start": 0.405,
+      "end": 0.615
+    },
+    {
+      "word": "in",
+      "start": 0.656,
+      "end": 0.738
+    },
+    {
+      "word": "Chinese",
+      "start": 0.792,
+      "end": 1.169
+    },
+    {
+      "word": "word",
+      "start": 1.218,
+      "end": 1.415
+    },
+    {
+      "word": "for",
+      "start": 1.462,
+      "end": 1.6
+    },
+    {
+      "word": "word,",
+      "start": 1.662,
+      "end": 2.031
+    },
+    {
+      "word": "and",
+      "start": 2.031,
+      "end": 2.115
+    },
+    {
+      "word": "this",
+      "start": 2.152,
+      "end": 2.3
+    },
+    {
+      "word": "line",
+      "start": 2.349,
+      "end": 2.546
+    },
+    {
+      "word": "says:",
+      "start": 2.632,
+      "end": 3.1
+    },
+    {
+      "word": "'That",
+      "start": 3.131,
+      "end": 3.292
+    },
+    {
+      "word": "numb",
+      "start": 3.366,
+      "end": 3.662
+    },
+    {
+      "word": "melon",
+      "start": 3.723,
+      "end": 4.092
+    },
+    {
+      "word": "got",
+      "start": 4.154,
+      "end": 4.338
+    },
+    {
+      "word": "on",
+      "start": 4.359,
+      "end": 4.4
+    },
+    {
+      "word": "a",
+      "start": 4.431,
+      "end": 4.462
+    },
+    {
+      "word": "horse",
+      "start": 4.533,
+      "end": 4.892
+    },
+    {
+      "word": "and",
+      "start": 4.923,
+      "end": 5.015
+    },
+    {
+      "word": "hid",
+      "start": 5.092,
+      "end": 5.323
+    },
+    {
+      "word": "East",
+      "start": 5.397,
+      "end": 5.692
+    },
+    {
+      "word": "and",
+      "start": 5.723,
+      "end": 5.815
+    },
+    {
+      "word": "West!'",
+      "start": 5.914,
+      "end": 6.369
+    },
+    {
+      "word": "Watch",
+      "start": 6.438,
+      "end": 6.623
+    },
+    {
+      "word": "how",
+      "start": 6.654,
+      "end": 6.746
+    },
+    {
+      "word": "we",
+      "start": 6.787,
+      "end": 6.869
+    },
+    {
+      "word": "read",
+      "start": 6.906,
+      "end": 7.054
+    },
+    {
+      "word": "it",
+      "start": 7.075,
+      "end": 7.115
+    },
+    {
+      "word": "in",
+      "start": 7.136,
+      "end": 7.177
+    },
+    {
+      "word": "Kanshu.",
+      "start": 7.238,
+      "end": 7.731
+    },
+    {
+      "word": "Tap",
+      "start": 7.808,
+      "end": 8.123
+    },
+    {
+      "word": "麻瓜,",
+      "start": 8.469,
+      "end": 8.715
+    },
+    {
+      "word": "literally",
+      "start": 8.789,
+      "end": 9.223
+    },
+    {
+      "word": "numb",
+      "start": 9.309,
+      "end": 9.654
+    },
+    {
+      "word": "melon,",
+      "start": 9.731,
+      "end": 10.415
+    },
+    {
+      "word": "and",
+      "start": 10.438,
+      "end": 10.623
+    },
+    {
+      "word": "it's",
+      "start": 10.664,
+      "end": 10.808
+    },
+    {
+      "word": "actually",
+      "start": 10.848,
+      "end": 11.177
+    },
+    {
+      "word": "J.K.",
+      "start": 11.269,
+      "end": 11.638
+    },
+    {
+      "word": "Rowling's",
+      "start": 11.658,
+      "end": 11.854
+    },
+    {
+      "word": "word",
+      "start": 11.903,
+      "end": 12.1
+    },
+    {
+      "word": "for",
+      "start": 12.162,
+      "end": 12.346
+    },
+    {
+      "word": "a",
+      "start": 12.438,
+      "end": 12.531
+    },
+    {
+      "word": "Muggle!",
+      "start": 12.592,
+      "end": 13.023
+    },
+    {
+      "word": "Tap",
+      "start": 13.108,
+      "end": 13.385
+    },
+    {
+      "word": "马上,",
+      "start": 13.577,
+      "end": 14.246
+    },
+    {
+      "word": "on",
+      "start": 14.246,
+      "end": 14.338
+    },
+    {
+      "word": "a",
+      "start": 14.338,
+      "end": 14.368
+    },
+    {
+      "word": "horse",
+      "start": 14.41,
+      "end": 14.769
+    },
+    {
+      "word": "means",
+      "start": 14.821,
+      "end": 15.077
+    },
+    {
+      "word": "immediately!",
+      "start": 15.138,
+      "end": 15.877
+    },
+    {
+      "word": "Tap",
+      "start": 15.946,
+      "end": 16.208
+    },
+    {
+      "word": "东西,",
+      "start": 16.362,
+      "end": 16.915
+    },
+    {
+      "word": "East-West",
+      "start": 16.969,
+      "end": 17.492
+    },
+    {
+      "word": "means",
+      "start": 17.554,
+      "end": 17.862
+    },
+    {
+      "word": "things!",
+      "start": 17.949,
+      "end": 18.538
+    },
+    {
+      "word": "Then",
+      "start": 18.631,
+      "end": 18.823
+    },
+    {
+      "word": "tap",
+      "start": 18.885,
+      "end": 19.069
+    },
+    {
+      "word": "the",
+      "start": 19.1,
+      "end": 19.192
+    },
+    {
+      "word": "full",
+      "start": 19.229,
+      "end": 19.377
+    },
+    {
+      "word": "sentence,",
+      "start": 19.438,
+      "end": 19.992
+    },
+    {
+      "word": "and",
+      "start": 20.023,
+      "end": 20.115
+    },
+    {
+      "word": "Kanshu's",
+      "start": 20.177,
+      "end": 20.669
+    },
+    {
+      "word": "offline",
+      "start": 20.731,
+      "end": 21.162
+    },
+    {
+      "word": "AI",
+      "start": 21.285,
+      "end": 21.531
+    },
+    {
+      "word": "breaks",
+      "start": 21.575,
+      "end": 21.838
+    },
+    {
+      "word": "down",
+      "start": 21.875,
+      "end": 22.023
+    },
+    {
+      "word": "the",
+      "start": 22.054,
+      "end": 22.146
+    },
+    {
+      "word": "whole",
+      "start": 22.187,
+      "end": 22.392
+    },
+    {
+      "word": "line:",
+      "start": 22.466,
+      "end": 22.823
+    },
+    {
+      "word": "'The",
+      "start": 22.915,
+      "end": 22.985
+    },
+    {
+      "word": "Muggle",
+      "start": 23.015,
+      "end": 23.231
+    },
+    {
+      "word": "was",
+      "start": 23.262,
+      "end": 23.354
+    },
+    {
+      "word": "startled,",
+      "start": 23.402,
+      "end": 23.846
+    },
+    {
+      "word": "and",
+      "start": 23.892,
+      "end": 24.031
+    },
+    {
+      "word": "immediately",
+      "start": 24.067,
+      "end": 24.462
+    },
+    {
+      "word": "hid",
+      "start": 24.538,
+      "end": 24.769
+    },
+    {
+      "word": "the",
+      "start": 24.785,
+      "end": 24.831
+    },
+    {
+      "word": "things",
+      "start": 24.892,
+      "end": 25.262
+    },
+    {
+      "word": "away.'",
+      "start": 25.323,
+      "end": 25.692
+    },
+    {
+      "word": "Read",
+      "start": 25.762,
+      "end": 26.015
+    },
+    {
+      "word": "real",
+      "start": 26.077,
+      "end": 26.323
+    },
+    {
+      "word": "Chinese",
+      "start": 26.362,
+      "end": 26.631
+    },
+    {
+      "word": "books",
+      "start": 26.672,
+      "end": 26.877
+    },
+    {
+      "word": "on",
+      "start": 26.938,
+      "end": 27.062
+    },
+    {
+      "word": "Kanshu.",
+      "start": 27.092,
+      "end": 27.592
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+file '/Users/peterridilla/Documents/fun/kanshu/videos/content/07_cyberpunk_chengyu/renders_veo/snip_1.mp4'
+file '/Users/peterridilla/Documents/fun/kanshu/videos/content/07_cyberpunk_chengyu/renders_veo/snip_2.mp4'
+file '/Users/peterridilla/Documents/fun/kanshu/videos/content/07_cyberpunk_chengyu/renders_veo/snip_3.mp4'
+file '/Users/peterridilla/Documents/fun/kanshu/videos/content/07_cyberpunk_chengyu/renders_veo/snip_4.mp4'
+file '/Users/peterridilla/Documents/fun/kanshu/videos/content/07_cyberpunk_chengyu/renders_veo/snip_5.mp4'
