@@ -48,13 +48,29 @@ Before proposing new experiments, inspect live empirical reality:
 
 ---
 
-## 4. High-Variance 3-Track Experiment Portfolio Generator
-Maintain at least 6 queued experiments in `knowledge/experiment_backlog.json` balanced across 3 tracks (and **never** repeat the previous video's `content_format + hook_archetype`):
+## 4. Empirical Scroll-Stop & Craft Laws (Meta-Evolved 2026-12-23)
+Every proposed experiment MUST pass these hard empirical gates derived from `@kanshu.app` retention curves (`spot_the_impostor_hanzi_3level` `0:01` cliff vs. `800–925`-view winners & `@duolingo` 2.5M / `@xiaomanyc` 4.9M benchmarks):
+1. **Frame-0 Visual Familiarity Law (Anti-`0:01` Swipe Law):**
+   - **NEVER** open Frame 0 (`0.00–1.50s`) on an abstract grid, dark matrix, or wall of Chinese characters (`254` views / `2.2%` completion / `0:01` mass exit on cold English FYP!).
+   - Frame 0 MUST open on a **universally recognizable object, expressive human/character reaction, or vivid real-world/illustrated scene** (e.g., steaming dumpling counter, shattering 500-day streak flame, slamming textbook, glowing snapped guqin string) with **immediate `<0.3s` live motion**, `<0.05s` sonic beat, and a `100%` opacity English hook banner (`<= 7` words, `y: 225–315px`). Introduce Hanzi ONLY *after* the curiosity premise locks (`>= 1.5–2.5s`) inside crisp visual context!
+2. **Ultra-Tight Duration Velocity (`10–22s` Sweet Spot):**
+   - Optimize for **`10–22s`** total runtime so cold FYP viewers hit high completion (`>= 30–50%`) and involuntary rewatch loops:
+     - **`12–16s`:** 2-character POV comedy skits & expectation-vs-reality tone/slang smashes (`HG05`, `HG11`).
+     - **`18–22s`:** Contrarian method proofs (`HG01`, `HG10`), C-drama/sci-fi subtitle betrayals (`HG03`), and cultural trend trojan horses (`HG09`).
+   - Do **not** bloat scripts to `25–35s` unless multi-wave escalation empirically justifies every extra second.
+3. **Studio Craft Ceiling & Iteration-Efficiency Law (Beat Gate 2 Visual Craft Snob `>= 8.5`):**
+   - Match every concept to the studio that achieves unmistakable **9/10 craft without burning 10 iterations drawing complex humans/scenes in raw 2D HTML5 Canvas**.
+   - Prefer **`google_flow_hybrid`** (textless 9:16 Google Flow 2.0 cinematic/stylized shots composited in Remotion `engine/` with tactile 3D beveled word pills & `Roboto Bold` Pinyin) for human acting, food/street realism, and deadpan reaction cuts; prefer **`watercolor_studio`**, **`rough_studio`**, **`papercraft_studio`**, or **`zdog_studio`** for painterly, notebook-comic, stop-motion cutout, or 3D toy aesthetics. Only spin up `new_web_canvas` for genuinely bespoke kinetic UI mechanics with high Frame-0 familiarity.
+
+---
+
+## 5. High-Variance 3-Track Experiment Portfolio Generator
+Maintain at least 6 queued experiments in `knowledge/experiment_backlog.json` balanced across 3 tracks (and **never** repeat the previous video's `content_format + hook_archetype` or `studio_format` when another high-craft studio is available):
 - **Track A — `EXPLOIT` (35–40%):** Mutate and sharpen the highest-converting `audience_angle × hook_archetype` from `funnel-scoreboard` (optimizing for `profile_visit_rate_pct` + `share_save_ratio_pct` + `views`).
 - **Track B — `EXPLORE` Viral Transplant (35%):** Take a proven viral mechanic freshly torn down from an adjacent creator cohort and transplant it onto our target audience.
-- **Track C — `WILDCARD` Zero-Assumption Invention (25%+):** Invent a completely unconventional concept, angle, or visual engine (`new_web_canvas`, `google_flow_hybrid`, interactive challenge, comedy POV) with **zero similarity** to our past 5 videos!
+- **Track C — `WILDCARD` Zero-Assumption Invention (25%+):** Invent a completely unconventional concept, angle, or visual engine (`google_flow_hybrid`, `papercraft_studio`, `zdog_studio`, interactive challenge, contrarian proof, comedy POV) with **zero similarity** to our past 5 videos!
 
-## 5. Recursive Meta-Self-Modification
+## 6. Recursive Meta-Self-Modification
 Whenever `funnel-scoreboard` shows a hook gene or cohort outperforming (or flopping across `>= 2` tests):
 - Update `win_weight` and `status` (`active` / `promoted` / `retired`) in `knowledge/hook_patterns.json`.
 - Re-weight hunting cohorts in `knowledge/target_audience_radar.json`.

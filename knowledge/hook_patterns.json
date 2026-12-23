@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "instructions": "Evolving gene pool of 0.0-2.0s scroll-stopping hook mechanisms. Updated recursively by hermes-self-evolution and kanshu-growth-ideator after empirical TikTok runs.",
   "hook_genes": [
     {
@@ -66,9 +66,9 @@
       "psych_mechanism": "Involuntary visual-cortex lock-on + 130-180% pause/rewatch loop transplanted from viral 汉字找茬王 odd-character grid puzzles, mutated so each reveal triggers a sudden real Chinese reading epiphany.",
       "template": "SPOT THE 1 FAKE CHARACTER IN 3 SECONDS — [tight countdown grid] -> [1-stroke reveal turns visual trick into effortless Hanzi reading].",
       "example": "SPOT THE 1 DIFFERENT CHARACTER IN 3 SECONDS 👁️ (木 Tree vs 本 Book → 太 Too Much vs 犬 Dog → 土 Earth vs 士 Warrior).",
-      "win_weight": 1.35,
-      "times_tested": 0,
-      "notes": "Added 2026-12-22 from interactive_brain_and_perception_games sweep. Zero foreign-language swipe barrier on Frame 0, explosive pause/rewatch loops, and natural score/coordinate comments.",
+      "win_weight": 0.90,
+      "times_tested": 1,
+      "notes": "EMPIRICAL 2026-12-23 (spot_the_impostor_hanzi_3level @ 20.3h): 254 views, 3.72s avg watch, 2.2% completion (Critic over-predicted 26.0%, delta -23.8 pp), 0 comments/shares/saves, TikTok Studio flagged 'Most viewers stopped watching at 0:01'. Root causes: (1) motionless 0:00-0:01 countdown freeze + (2) opening Frame 0 directly on a dark 4x4 Hanzi matrix triggered a foreign-homework swipe barrier on cold English FYP. Downgraded from 1.35 to 0.90; only re-test if wrapped in an instant familiar non-grid visual opener with <0.3s live motion.",
       "status": "active"
     },
     {
@@ -89,6 +89,26 @@
       "win_weight": 1.22,
       "times_tested": 0,
       "notes": "Added 2026-12-22 from real_world_china_street_and_culture_shock sweep (@sherryxiiruii / #Chinamaxxing trend).",
+      "status": "active"
+    },
+    {
+      "gene_id": "HG10_universal_object_betrayal_proof",
+      "psych_mechanism": "Anchors Frame 0 in a universally recognizable Western/study object in immediate (<0.3s) physical motion (slamming grammar textbook, shattering 500-day streak flame, steaming coffee cup — ZERO Hanzi wall on Frame 0!), triggers sunk-cost cognitive dissonance across all language learners, then cashes the check in 6-8s with a live contextual Mandarin reading epiphany that ignites Team-Flashcards vs Team-Reading comment wars.",
+      "template": "[Familiar Study Object Shattering/Slamming on Frame 0, <0.3s motion]: Stop [painful rote habit] — use the [named cognitive rule] and watch your brain steal a real Chinese word in 6 seconds.",
+      "example": "STOP STUDYING TEXTBOOKS. USE THE 95% RULE. (Textbook slams shut at 0.1s -> detective hallway flashlight reveals 别动 'don't move!' in context -> zero-flashcard recall shock.)",
+      "win_weight": 1.34,
+      "times_tested": 0,
+      "notes": "Added 2026-12-23 from polyglot_and_method_contrarians sweep (Will Hart, Steve Kaufmann, Matt vs Japan, Language Jones). Eliminates Frame-0 foreign-homework swipe barrier while directly pre-framing Kanshu's comprehensible-input reading value prop with zero app mention.",
+      "status": "active"
+    },
+    {
+      "gene_id": "HG11_polite_english_to_unhinged_mandarin_smash",
+      "psych_mechanism": "High-velocity 12-16s 2-character Expectation-vs-Reality counter/social comedy skit modeled on @duolingo's 2.5M-view counter-order Gold Benchmark. Opens Frame 0 mid-motion on an instantly familiar human/character scene in 100% English (zero foreign swipe barrier), hits a 2.5s real Mandarin tone/slang disaster, hard-cuts to a zero-text deadpan reverse-angle reaction stare, and closes with a 2s visual character/tone unlock + visceral self-insert comment question.",
+      "template": "[Confident Diner/Traveler mid-motion in familiar scene on Frame 0, 100% English]: How 1 Chinese tone ruined my [everyday moment] -> [Mandarin slip] -> [Zero-text deadpan reverse-angle stare] -> [2s literal/visual unlock + 'would you fix it or run?'].",
+      "example": "HOW 1 CHINESE TONE RUINED MY DINNER: Walking into a steaming Shanghai dumpling shop -> 'Lǎobǎn, shuìjiào duōshao qián?' ('Boss, how much to sleep?') -> chef freezes mid-scoop -> 水饺 (water-dumpling) vs 睡觉 (eye-sleep) reveal.",
+      "win_weight": 1.38,
+      "times_tested": 0,
+      "notes": "Added 2026-12-23 from unhinged_character_and_learner_comedy sweep + @duolingo 2.5M Gold Benchmark transplant. Guarantees zero Frame-0 foreign swipe barrier, sub-0.3s motion, maximum share/comment comedy velocity, and ultra-tight 12-16s completion/rewatch loops.",
       "status": "active"
     }
   ]

@@ -17,13 +17,13 @@ Check `python3 .hermes-core/cli/evolution_tracker.py app-mention-budget --config
 
 ## Step 2: Engineer 3 Competing Hooks & Pick the Sharpest (`0.0–1.5s`)
 Read `knowledge/hook_patterns.json` (never use `retired` genes!). Draft **3 distinct 0–1.5s hook candidates** across different psychological triggers (ego bet, sunk-cost attack, fandom subtitle betrayal, visual absurdity, POV smash-cut) and select the single strongest one:
-- Frame 0 (`100%` opacity, `top: 215–255px`): Instant visual + `<= 6`-word punchy anchor so cold English-speaking feeds never swipe out of foreign-language confusion.
+- **Frame-0 Visual Familiarity Law (Empirical Dec 2026):** Never open Frame 0 on an abstract Hanzi grid/wall or motionless dark screen (empirically triggered `0:01` mass FYP swipe-off -> `2.2%` completion on `spot_the_impostor_hanzi_3level`). Anchor Frame 0 (`0.00s`) in a universally recognizable physical object, expressive character reaction, or rich real-world/painted scene **already in motion (`<0.3s`)** paired with a `100%` opacity `<= 6`-word English hook banner (`y: 225–315px`, zero raw Unicode emojis) and `<0.06s` VO attack!
 - Zero throat-clearing, zero greetings, zero classroom preamble.
 
-## Step 3: Format-Adaptive Arc (`7s` to `38s` — Match Length to Concept!)
-- **Ultra-Short Comedy / POV / Sound Test (`8–15s`):** Setup (`0–2s`) → Escalation / Smash Reaction (`2–10s`) → Twist / Comment Bait Loop (`10–13s`).
-- **Interactive Game / 3-Level Challenge (`16–25s`):** Ego Bet (`0–2s`) → Level 1 Easy (`2–8s`) → Level 2 Twist (`8–15s`) → Level 3 Boss + Spoken Comment Score Check (`15–23s`).
-- **Cultural / Fandom / Polyglot Contrarian / Reading Unlock (`22–34s`):** Bold Claim/Betrayal (`0–2.5s`) → Receipts / Visual Proof (`2.5–20s`) → Mind-Shift Payoff + Polarizing Spoken Question (`20–30s`).
+## Step 3: Format-Adaptive Arc (`10s` to `24s` Sweet Spot — Match Length to Concept!)
+- **Ultra-Short Comedy / POV / Counter-Order Skit (`11–16s`):** Familiar English Scene Mid-Motion (`0–2.4s`) → Authentic Mandarin Disaster / Smash-Cut (`2.4–6.5s`) → Zero-Text Deadpan Reverse-Angle Reaction (`6.5–8.5s`) → 2–3s Visual Hanzi/Tone Epiphany + Spoken Comment Trigger (`8.5–15s`, hard-cut `0.08–0.15s` after final syllable!).
+- **Interactive Game / 3-Level Challenge (`16–22s`):** Familiar Visual Hook (`0–1.8s`, live timer already sweeping by `0.3s`) → Level 1 (`1.8–6.5s`) → Level 2 Twist (`6.5–12.5s`) → Level 3 Boss + Spoken Comment Score Check (`12.5–20s`).
+- **Cultural / Fandom / Polyglot Contrarian Proof (`18–24s`):** Bold Object/Claim Betrayal (`0–2.5s`) → Visual Receipts / Live Contextual Reading Steal (`2.5–16s`) → Identity Breakthrough + Polarizing Spoken Question (`16–22s`).
 - *(Whenever Chinese Hanzi or Pinyin DO appear on screen or in speech, verify 100% accurate simplified characters, Unicode Pinyin tone diacritics `ā á ǎ à`, and `eleven_v3` tone pronunciation.)*
 
 ## Step 4: Required Outputs in `content/<episode_id>/`

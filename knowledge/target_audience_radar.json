@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "target_icp": "English-speaking iOS users curious about Mandarin Chinese, frustrated language-app streakers, C-drama/webnovel/manhua/sci-fi fans, China travelers, heritage learners, and polyglot self-improvers likely to install Kanshu iOS (id6762062368).",
   "cohorts": [
     {
@@ -10,15 +10,24 @@
         "@xiaomanyc",
         "@mandarinblueprint",
         "@steve.kaufmann",
-        "@mattvsjapan"
+        "@mattvsjapan",
+        "@willhartchinese",
+        "@languagejones"
       ],
       "search_queries": [
         "comprehensible input chinese",
         "why duolingo doesnt work chinese",
-        "reading chinese breakthrough"
+        "reading chinese breakthrough",
+        "stop using flashcards comprehensible input graded readers",
+        "500 day streak still cant read real menu"
       ],
-      "empirical_conversion_weight": 1.25,
-      "last_scanned_at": "2026-12-22"
+      "empirical_conversion_weight": 1.32,
+      "last_scanned_at": "2026-12-23",
+      "latest_insights": [
+        "2026-12-23 sweep (Will Hart / Chunking Chinese, Steve Kaufmann, Matt vs Japan, Language Jones): Contrarian attacks on sunk-cost streaks and isolated flashcards ('500-day streak & still illiterate', 'Stop studying textbooks — use the 95% Comprehensible Input rule') stop millions of English-speaking learners across ALL languages with ZERO Frame-0 foreign-character swipe barrier.",
+        "Visual Pattern Interrupt on Frame 0 must be a universally familiar object in immediate (<0.3s) motion — e.g. a shattering 500-day streak flame, slamming grammar textbook, or steaming coffee cup — never a static Hanzi wall.",
+        "High-retention contrarian clips must 'cash the check' within 6-10s via a live contextual reading proof (viewer effortlessly steals a real Mandarin phrase like 别动 or 半糖去冰 from context), triggering intense Team-Flashcards vs Team-Reading comment wars that organically drive @kanshu.app profile visits without mentioning the app."
+      ]
     },
     {
       "cohort_id": "cdrama_webnovel_scifi_fandom",
@@ -49,14 +58,24 @@
       "description": "Ultra-short (8-16s) relatable pain skits, mascot comedy, HSK expectation vs Chinese group-chat reality.",
       "seed_channels": [
         "@duolingo",
-        "@yoyochinese"
+        "@yoyochinese",
+        "@chinesewithmia",
+        "@shuoshuochinese",
+        "@gracemandarinchinese"
       ],
       "search_queries": [
         "learning chinese meme pov",
-        "chinese tones expectation vs reality"
+        "chinese tones expectation vs reality",
+        "wrong mandarin tone ordering dumplings restaurant skit",
+        "duolingo unhinged counter order skit retention"
       ],
-      "empirical_conversion_weight": 1.15,
-      "last_scanned_at": "2026-12-22"
+      "empirical_conversion_weight": 1.30,
+      "last_scanned_at": "2026-12-23",
+      "latest_insights": [
+        "2026-12-23 sweep (@duolingo 2.5M counter-order benchmark + Mandarin learner comedy skits): Ultra-short 10-16s Expectation-vs-Reality POV skits achieve maximum cold-FYP hold by anchoring Frame 0 in a universally recognizable real-world social scene (confident diner at a steaming dumpling/coffee counter, 100% English setup, instant <0.3s motion) with ZERO foreign-homework barrier.",
+        "High-stakes authentic Mandarin tone disasters embedded in 2-character counter dialogue — especially '老板，水饺多少钱?' (Boss, how much for dumplings?) misfiring as '老板，睡觉多少钱?' (Boss, how much to sleep?) — unlock a zero-text deadpan reverse-cut reaction stare (matching Duolingo's Eddy gag) plus high-share embarrassment comedy.",
+        "Sneaking a 2-second visual character epiphany (水 water in 水饺 vs 目 eye in 睡) right after the punchline converts general comedy scrollers into intrigued Mandarin readers and fuels self-insert comments ('fix your tone or sprint out the door?')."
+      ]
     },
     {
       "cohort_id": "real_world_china_street_and_culture_shock",
@@ -95,12 +114,12 @@
         "mandarin tone trap dumplings sleep shuijiao",
         "can you spot the different chinese character in 3 seconds"
       ],
-      "empirical_conversion_weight": 1.30,
-      "last_scanned_at": "2026-12-22",
+      "empirical_conversion_weight": 1.05,
+      "last_scanned_at": "2026-12-23",
       "latest_insights": [
-        "汉字找茬王 / 'Spot the Odd Chinese Character' visual grids (木 vs 本, 太 vs 犬, 土 vs 士, 日 vs 曰) pull hundreds of thousands to tens of millions of views with ZERO language barrier, triggering 130-180% pause-and-rewatch loops and involuntary coordinate/score comments.",
-        "Generic puzzle pages waste the traffic because they teach nothing; turning each 1.5s impostor reveal into a visual Hanzi logic unlock ('one root stroke turns 木 Tree into 本 Book/Root') converts cold puzzle scrollers into curious future Chinese readers.",
-        "Progressive Level 1->3 Mandarin tone ear tests (@MandarinClick style) convert best when anchored on hilarious high-stakes social disasters: 水饺 (shuǐjiǎo dumplings) vs 睡觉 (shuìjiào sleep), 请问 (qǐngwèn excuse me) vs 请吻 (qǐngwěn kiss me), 熊猫 (xióngmāo panda) vs 胸毛 (xiōngmáo chest hair), and 买 (mǎi buy) vs 卖 (mài sell)."
+        "EMPIRICAL 2026-12-23 LESSON (spot_the_impostor_hanzi_3level: 254 views at 20.3h, 97.4% cold FYP, 3.72s avg watch / 24.07s, 2.2% completion, 0 comments, TikTok insight: 'Most viewers stopped watching at 0:01'): Opening Frame 0 directly on a motionless dark 4x4 grid of Hanzi triggers an immediate cold-English-FYP 'foreign homework / visual clutter' swipe barrier before viewers read the game prompt. Future interactive tests MUST open Frame 0 on an instantly recognizable real-world object/scene with <0.3s live motion and introduce Hanzi only inside a kinetic beat AFTER the hook locks.",
+        "汉字找茬王 / 'Spot the Odd Chinese Character' visual grids work well for Chinese-literate or already-hooked audiences, but require a warm visual pattern interrupt (not a static 0-1s dark grid freeze) to survive cold Western FYP feeds.",
+        "Progressive Level 1->3 Mandarin tone ear tests (@MandarinClick style) convert best when anchored on hilarious high-stakes social disasters (水饺/睡觉, 请问/请吻, 熊猫/胸毛) framed inside expressive human/character scenes rather than sterile abstract grids."
       ]
     }
   ]

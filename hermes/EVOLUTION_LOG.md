@@ -48,3 +48,12 @@ Every mutation to `hermes/MEMORY.md`, `studio.json`, `.agents/skills/*/SKILL.md`
   - Built `impostor_grid_studio/` from scratch via `Gemini Carbon (High)` with exact MakeMeAHanzi `Path2D` calligraphic vector strokes (`scripts/fetch_hanzi_strokes.py` -> `impostor_grid_studio/src/hanzi_strokes.js`), pixel-audited `cx=540` symmetric safe zones (`x: 181..898, y: 231..1321`), and RMS-audited zero-dip `122 BPM` marimba + `132 BPM` dark Boss taiko audio (`scripts/generate_impostor_grid_audio.py`).
   - Gate 1 scores climbed **`5.67 → 6.81 → 7.89 → 7.85 → 7.52 → 6.99 → 7.29 → 7.05 → 7.56 → 8.15`** (Iter 10 achieved `6/7` pillars `>= 8.0` and `9/11` disqualifiers clean: Hook `8.0`, Concept `8.8`, Visual `8.1`, Typography/SafeZone `8.6`, Audio `8.2`, Funnel `8.3`; only `pacing: 7.3` and pairwise bar remained `0.55` below `8.7`).
   - Strictly obeyed `max_iterations: 10` and `hermes-tiktok-ops` safety law: **did NOT upload** since `final_gate_passed: false`. Logged exact 3 remaining polish blockers for immediate next-cycle completion.
+
+---
+
+## Entry — 2026-12-23 — `spot_the_impostor_hanzi_3level` Recursive Outer-Loop Evolution
+- **Episode:** `spot_the_impostor_hanzi_3level` (Spot the 1 Impostor Chinese Character (3 Levels: 木/本, 王/玉, 土/士))
+- **Experiment Coordinates:** angle=`interactive_brain_game` | format=`visual_perception_impostor_grid` | hook=`timed_visual_impostor_challenge` | studio=`new_web_canvas` | mention_app=`False`
+- **Funnel Metrics:** views=`254` | 3s hold=`None%` | completion=`2.2%` | share+save=`0.0%` | comments=`0.0%` | profile_visits=`0.0%`
+- **Critic Delta:** 3s=`None` | completion=`-23.8`
+- **Recursive Mutations Applied:** 20.3h empirical pull (254 views, 3.72s avg watch, 2.2% completion, 0:01 drop, -23.8pp Critic over-prediction) confirmed Gate 1's blocked Frame-0 freeze + cold-FYP Hanzi-grid swipe barrier. Swept polyglot_and_method_contrarians + unhinged_character_and_learner_comedy cohorts; added HG10 & HG11 Hook Genes; codified Frame-0 Visual Familiarity Law & 10-22s velocity across kanshu-growth-ideator, kanshu-concept-script, and MEMORY.md; fixed CyberGhost AXPopover disconnect & TikTok Studio caption prefill clearing; queued exp_11 (dumpling_shop_tone_disaster_pov, google_flow_hybrid, 15s) & exp_12 (polyglot_95pct_rule_bie_dong, papercraft_studio, 18s).

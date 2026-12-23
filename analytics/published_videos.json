@@ -228,8 +228,37 @@
       "iterations_taken": 10,
       "critic_report_path": "analytics/runs/spot_the_impostor_hanzi_3level/inner_critic_report.json",
       "manifest_path": "content/spot_the_impostor_hanzi_3level/episode_manifest.json",
-      "metrics_24h_path": null,
-      "status": "pending_24h_review"
+      "metrics_24h_path": "analytics/runs/spot_the_impostor_hanzi_3level/tiktok_metrics_24h.json",
+      "status": "evolved",
+      "last_reconciliation": {
+        "episode_id": "spot_the_impostor_hanzi_3level",
+        "studio_format": "new_web_canvas",
+        "content_format": "visual_perception_impostor_grid",
+        "audience_angle": "interactive_brain_game",
+        "hook_archetype": "timed_visual_impostor_challenge",
+        "mention_app": false,
+        "views": 254,
+        "avg_watch_time_sec": 3.72,
+        "hold_3s_pct": null,
+        "watched_full_video_pct": 2.2,
+        "like_rate_pct": 1.57,
+        "share_save_ratio_pct": 0.0,
+        "comment_rate_pct": 0.0,
+        "profile_visit_rate_pct": 0.0,
+        "new_followers_per_1k_views": 0.0,
+        "bio_link_clicks": 0,
+        "ios_installs_24h_delta": null,
+        "critic_reconciliation": {
+          "predicted_3s_hold_pct": 54.0,
+          "actual_3s_hold_pct": null,
+          "delta_3s_hold_pct": null,
+          "predicted_completion_pct": 26.0,
+          "actual_completion_pct": 2.2,
+          "delta_completion_pct": -23.8
+        }
+      },
+      "evolved_at": "2026-12-23T11:19:07.000096+00:00",
+      "evolution_summary": "20.3h empirical pull (254 views, 3.72s avg watch, 2.2% completion, 0:01 drop, -23.8pp Critic over-prediction) confirmed Gate 1's blocked Frame-0 freeze + cold-FYP Hanzi-grid swipe barrier. Swept polyglot_and_method_contrarians + unhinged_character_and_learner_comedy cohorts; added HG10 & HG11 Hook Genes; codified Frame-0 Visual Familiarity Law & 10-22s velocity across kanshu-growth-ideator, kanshu-concept-script, and MEMORY.md; fixed CyberGhost AXPopover disconnect & TikTok Studio caption prefill clearing; queued exp_11 (dumpling_shop_tone_disaster_pov, google_flow_hybrid, 15s) & exp_12 (polyglot_95pct_rule_bie_dong, papercraft_studio, 18s)."
     }
   ]
 }
