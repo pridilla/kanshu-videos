@@ -20,11 +20,14 @@ Read `knowledge/hook_patterns.json` (never use `retired` genes!). Draft **3 dist
 - **Frame-0 Visual Familiarity Law (Empirical Dec 2026):** Never open Frame 0 on an abstract Hanzi grid/wall or motionless dark screen (empirically triggered `0:01` mass FYP swipe-off -> `2.2%` completion on `spot_the_impostor_hanzi_3level`). Anchor Frame 0 (`0.00s`) in a universally recognizable physical object, expressive character reaction, or rich real-world/painted scene **already in motion (`<0.3s`)** paired with a `100%` opacity `<= 6`-word English hook banner (`y: 225–315px`, zero raw Unicode emojis) and `<0.06s` VO attack!
 - Zero throat-clearing, zero greetings, zero classroom preamble.
 
-## Step 3: Format-Adaptive Arc (`10s` to `24s` Sweet Spot — Match Length to Concept!)
-- **Ultra-Short Comedy / POV / Counter-Order Skit (`11–16s`):** Familiar English Scene Mid-Motion (`0–2.4s`) → Authentic Mandarin Disaster / Smash-Cut (`2.4–6.5s`) → Zero-Text Deadpan Reverse-Angle Reaction (`6.5–8.5s`) → 2–3s Visual Hanzi/Tone Epiphany + Spoken Comment Trigger (`8.5–15s`, hard-cut `0.08–0.15s` after final syllable!).
-- **Interactive Game / 3-Level Challenge (`16–22s`):** Familiar Visual Hook (`0–1.8s`, live timer already sweeping by `0.3s`) → Level 1 (`1.8–6.5s`) → Level 2 Twist (`6.5–12.5s`) → Level 3 Boss + Spoken Comment Score Check (`12.5–20s`).
-- **Cultural / Fandom / Polyglot Contrarian Proof (`18–24s`):** Bold Object/Claim Betrayal (`0–2.5s`) → Visual Receipts / Live Contextual Reading Steal (`2.5–16s`) → Identity Breakthrough + Polarizing Spoken Question (`16–22s`).
-- *(Whenever Chinese Hanzi or Pinyin DO appear on screen or in speech, verify 100% accurate simplified characters, Unicode Pinyin tone diacritics `ā á ǎ à`, and `eleven_v3` tone pronunciation.)*
+## Step 3: Format-Adaptive Arc (`10s` to `22s` Sweet Spot — Match Length to Concept!)
+- **Proof/Tension First, Framework Second (Hard Law):** Never open with `> 2s` of abstract lecture or SaaS slides before the viewer experiences the hook/story live. Throw the viewer directly into the high-stakes proof/comedy (`0–8s`), then name the takeaway rule in `<= 3s`.
+- **Semantic Deductibility & Silent Self-Read:** For contextual reading proofs (e.g., 95% Rule), the surrounding English context MUST uniquely constrain ONE unmistakable meaning *before* reveal (e.g., sniper laser + *"One inch and you're dead!"* → `别动`), followed by a genuine `0.8s` silent-VO heartbeat beat so viewers hear the meaning in their own head.
+- **Unrevealed Level-2 Comment Magnet (Over Strawman Polls):** Avoid contrived false-dichotomy polls nobody defends (e.g., *"Team Flashcards vs Stories"* after attacking flashcards). Prefer an unrevealed Level-2 puzzle (`"Comment what 快跑 means — no translator!"`) or authentic polarizing debate.
+- **100% Verbatim Caption-VO Sync & Cultural Accuracy:** Every on-screen story caption MUST match spoken VO verbatim and enter on its exact spoken cue (never early, never showing unvoiced Chinese). Double-check classical idiom/etymology origins before scripting (e.g., `伯牙绝弦` → `知音 zhīyīn` bridging to `知己 zhījǐ`).
+- **Ultra-Short Comedy / POV / Counter-Order Skit (`11–16s`):** Familiar English Scene Mid-Motion (`0–2.4s`) → Authentic Mandarin Disaster / Smash-Cut (`2.4–6.5s`) → Zero-Text Deadpan Reverse-Angle Reaction (`6.5–8.5s`) → 2–3s Visual Hanzi/Tone Epiphany + Spoken Comment Trigger (`8.5–15s`, hard-cut `0.10–0.15s` after final syllable!).
+- **Cultural / Fandom / Polyglot Contrarian Proof (`16–22s`):** Live Proof / Betrayal (`0–8s`) → Brief Rule/Insight (`8–14s`) → Level-2 Challenge or Polarizing Spoken Question (`14–21s`).
+- *(Whenever Chinese Hanzi or Pinyin DO appear on screen or in speech, verify 100% accurate simplified characters, precomposed NFC Unicode Pinyin tone diacritics `ā á ǎ à`, and F0-verified `eleven_v3` tone pronunciation.)*
 
 ## Step 4: Required Outputs in `content/<episode_id>/`
 1. `episode_manifest.json`:

@@ -57,3 +57,15 @@ Every mutation to `hermes/MEMORY.md`, `studio.json`, `.agents/skills/*/SKILL.md`
 - **Funnel Metrics:** views=`254` | 3s hold=`None%` | completion=`2.2%` | share+save=`0.0%` | comments=`0.0%` | profile_visits=`0.0%`
 - **Critic Delta:** 3s=`None` | completion=`-23.8`
 - **Recursive Mutations Applied:** 20.3h empirical pull (254 views, 3.72s avg watch, 2.2% completion, 0:01 drop, -23.8pp Critic over-prediction) confirmed Gate 1's blocked Frame-0 freeze + cold-FYP Hanzi-grid swipe barrier. Swept polyglot_and_method_contrarians + unhinged_character_and_learner_comedy cohorts; added HG10 & HG11 Hook Genes; codified Frame-0 Visual Familiarity Law & 10-22s velocity across kanshu-growth-ideator, kanshu-concept-script, and MEMORY.md; fixed CyberGhost AXPopover disconnect & TikTok Studio caption prefill clearing; queued exp_11 (dumpling_shop_tone_disaster_pov, google_flow_hybrid, 15s) & exp_12 (polyglot_95pct_rule_bie_dong, papercraft_studio, 18s).
+
+---
+
+## Entry #006 — 2026-12-24 — Mid-Loop Skill Self-Healing & Inner-Loop Craft/Audio/Scripting Laws (`exp_09` & `exp_12` Post-Mortem)
+- **Episode Scope:** Studio-wide skill hardening (`hermes-orchestrator`, `kanshu-studio-router`, `kanshu-audio-pacing`, `kanshu-concept-script`, `hermes/MEMORY.md`)
+- **Trigger:** 8 Inner-Loop iterations across `exp_09` (`cdrama_zhiji_subtitles_lied`, peaked `6.65`) and `exp_12` (`polyglot_95pct_rule_bie_dong`, peaked `7.66`, latest `7.45`, stopped by user before publish) revealed recurring systemic defects that were previously patched only ad hoc in prompts instead of mid-loop in skills.
+- **Mutations Applied:**
+  1. **`.hermes-core/.../hermes-orchestrator/SKILL.md`:** Added **Mid-Loop Skill Self-Healing Law** (patch the responsible skill immediately whenever Gate 1/2 flags a systemic defect, before starting the next iteration) and **Strict Studio-to-Concept Fit on Fallback** (never substitute static AI character stills when `google_flow_hybrid` is unavailable).
+  2. **`.agents/skills/kanshu-studio-router/SKILL.md`:** Codified **No Static AI Character Slideshows**, **Single Cohesive Visual Medium** (banning flat SVG/SaaS donut dashboards mixed with hand-inked art), exact `cx=540` symmetry (`x: 180..900, y: 235..1410`), zero raw Unicode emojis, and tight MakeMeAHanzi `Path2D` kerning.
+  3. **`.agents/skills/kanshu-audio-pacing/SKILL.md`:** Codified bilingual-verified `eleven_v3` voice rules, standalone neutral-resonant Mandarin takes + **automated F0 pitch-contour verification** (banning `[excited]`/`!` shouting & whispering on target Mandarin words), scene-matched multi-act BGM scoring, and `-56dB` tail-trim protection + `0.10–0.15s` crisp hard-cut.
+  4. **`.agents/skills/kanshu-concept-script/SKILL.md`:** Codified **Proof/Tension First, Framework Second**, semantic deductibility + `0.8s` silent-VO self-read window, unrevealed Level-2 comment puzzles over strawman polls, 100% verbatim caption-VO sync, and classical idiom accuracy.
+  5. **`hermes/MEMORY.md`:** Compressed and updated (`<= 3,000` chars) with all v2.4 Inner-Loop laws.

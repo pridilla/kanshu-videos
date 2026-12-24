@@ -28,14 +28,19 @@ Whenever creating a new animation or applying Critic iteration fixes (`1..10`), 
 ---
 
 ## Non-Negotiable Visual Craft & Safe-Zone Checklist (For Gemini Carbon)
-1. **TikTok Safe Zone (`1080×1920`):**
-   - `top >= 210px` (Frame-0 English Curiosity Hook sits cleanly at `y: 215–265px`).
-   - `bottom >= 440px` (Lower-third reading strip / book page sits cleanly in `y: 1080–1440px`, never buried under TikTok caption/handle).
-   - `left >= 84px`, `right >= 168px` (never collide with right-rail Like/Comment/Save buttons!).
-2. **Typography & Pinyin Integrity:**
-   - Hanzi: Crisp high-contrast brush/grotesk (`Noto Sans SC` 900 or `ZCOOL KuaiLe`), zero scale-jump jitter on active word highlight.
-   - Pinyin: **Always** use `Roboto Bold` or `Inter Bold` so Unicode tone diacritics (`ā á ǎ à ǚ`) render with exact vowel alignment — never broken fallback glyphs!
-3. **Anti-Amateur Visual Craft:**
-   - Never draw primitive unstyled stick figures, raw `#FF0000` MS-Paint boxes, or static dead backgrounds. Use textured warm paper (`#F6F2E9`) or rich nocturnal ink (`#0E131F`), layered depth, subtle boiling linework or organic spring physics (`overshoot + settle`), and expressive character eyes/poses on every word beat!
-4. **Mandatory Pre-Render Contact Sheet Self-Check:**
-   Before handing the MP4 to `hermes-multimodal-critic`, Gemini Carbon MUST render a contact sheet (`node render.mjs --sheet=...` or `npx remotion still`) into `.cache/` and inspect it via `read_file` to fix any overlapping labels, clipped Hanzi, or empty frames immediately.
+1. **TikTok Safe Zone & Symmetry (`1080×1920`):**
+   - `top >= 210px` (Frame-0 English Curiosity Hook sits cleanly at `y: 235–365px`).
+   - `bottom >= 440px` (all captions/cards stay strictly `y <= 1410px`, never buried under TikTok caption/handle).
+   - **Exact horizontal symmetry (`cx = 540px`):** keep primary cards/subjects inside `x: [180, 900]` (`>= 180px` clear right rail for Like/Comment/Save buttons; never shift cards lopsidedly left).
+2. **No Static AI Character Slideshows (Hard Rule):**
+   - Never substitute static AI-generated human portraits + Ken Burns push-in for human-acting scenes (grabbing, smashing, sprinting, expressive dialogue) — they fail pairwise against live-motion benchmarks and cause character-identity morphing across cuts.
+   - Human-acting/cinematic scenes MUST use real motion video via `google_flow_hybrid`. When running 100% local programmatic studios without Flow, build concepts natively suited to **pure programmatic motion** (tactile objects, typography, calligraphy stroke animation, interactive UI/chat comedy, or stylized boiling-line 2D/3D props — never crude geometric cone/stick-arm humans).
+3. **Single Cohesive Visual Medium (Zero Aesthetic Whiplash):**
+   - Keep all acts inside **one** unified visual language. Never cut from gritty hand-inked illustrations into flat geometric SVG alleys, sterile beige PowerPoint/SaaS donut dashboards, or stitched-border coupon badges.
+   - Eliminate dead voids & freezes: zero static stretches `> 1.0s`, zero multi-second blurred-smudge voids, zero blank dashed wireframe boxes waiting for content, and zero unvoiced Chinese or invented decorative red seals (`印章`).
+4. **Typography, Pinyin & Emoji Integrity:**
+   - Hanzi: Render featured calligraphy from exact **MakeMeAHanzi `Path2D` vector strokes** (`strokes`/`medians`) with tight natural two-character kerning (`~0.77 × size`).
+   - Pinyin: **Always** use precomposed NFC Unicode (`ā á ǎ à ǚ`) in `Roboto Bold`, `Inter Bold`, or `SF Pro Bold` (`>= 44px` on mobile) — never broken fallback glyphs or squint-level sub-labels.
+   - **Zero raw Unicode emojis** in headless Chrome (draw all icons, arrows, and badges as crisp 2D vectors).
+5. **Mandatory Pre-Render Contact Sheet Self-Check:**
+   Before handing the MP4 to `hermes-multimodal-critic`, Gemini Carbon MUST render a 12-tile contact sheet (`node render.mjs --sheet=...`) into `<studio>/out/check/` and inspect it via `read_file` to fix any overlapping labels, laser/text collisions, clip-path wipe leaks, or safe-zone breaches immediately.
