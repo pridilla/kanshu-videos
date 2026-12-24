@@ -69,3 +69,19 @@ Every mutation to `hermes/MEMORY.md`, `studio.json`, `.agents/skills/*/SKILL.md`
   3. **`.agents/skills/kanshu-audio-pacing/SKILL.md`:** Codified bilingual-verified `eleven_v3` voice rules, standalone neutral-resonant Mandarin takes + **automated F0 pitch-contour verification** (banning `[excited]`/`!` shouting & whispering on target Mandarin words), scene-matched multi-act BGM scoring, and `-56dB` tail-trim protection + `0.10–0.15s` crisp hard-cut.
   4. **`.agents/skills/kanshu-concept-script/SKILL.md`:** Codified **Proof/Tension First, Framework Second**, semantic deductibility + `0.8s` silent-VO self-read window, unrevealed Level-2 comment puzzles over strawman polls, 100% verbatim caption-VO sync, and classical idiom accuracy.
   5. **`hermes/MEMORY.md`:** Compressed and updated (`<= 3,000` chars) with all v2.4 Inner-Loop laws.
+
+---
+
+## Entry #007 — 2026-12-24 — Google Flow 2.0 Lo-Fi Static iPhone UGC Hook Breakthrough (`Gate 2 PASS: 8.6 / 10.0`) & Driver Hardening
+- **Episode Scope:** `google-flow-ui-video` R&D benchmark (`out/flow_demo/`) + shared driver hardening (`flow_ui_driver.py`)
+- **Trigger:** Live verification of Google Flow 2.0 (`Omni 1.2 Flash` on Brave CDP port `9223`, VPN OFF) and 5 iterative blind Gate 2 (`Gemini Neon High`) rounds optimizing for authentic small-to-medium TikTok creator hooks.
+- **5-Round Empirical Progression (Gate 2 Visual Craft Snob):**
+  1. `woman_mandarin_flow_demo.mp4` (coffee shop talking head): **`7.1 / 10` (FAIL)** — fused fingers, uncanny eyes-closed end laugh, 4s mid-sentence cutoff, bottom-zone mug overlap.
+  2. `woman_mandarin_flow_demo_v2.mp4` (tighter chest-up portrait): **`7.2 / 10` (FAIL)** — fixed fingers/end-laugh/safe-zone, but frozen-torso rigidity, blink-pucker coupling, and 10-word cutoff remained.
+  3. `woman_mandarin_flow_demo_v3.mp4` (cinematic walk-and-talk): **`7.4 / 10` (FAIL)** — clean 4-word speech completion & zero hand bugs, but treadmill parallax disconnect + trailing frozen avatar smile.
+  4. `hook_opening_chef_doubletake.mp4` (cinematic Taipei night-market dolly-in): **`7.6 / 10` (FAIL)** — ~9.0/10 acting & ~8.8/10 parallax, but garbled pseudo-Hanzi lanterns, tongs morphing, and over-produced "AI ad" feel.
+  5. `ugc_iphone_bedroom_hook.mp4` (**Lo-Fi Static iPhone Bedroom UGC**): **`8.6 / 10.0` (`PASS`)** — ~85–90% cold-scroller human realism, zero waxy AI sheen, zero garbled text, clean safe-zone hoodie canvas for native TikTok captions, and clean 8-word completion (*"Stop memorizing Chinese flashcards—you're doing it backwards."*).
+- **Mutations Applied:**
+  1. **`.hermes-core/.../google-flow-ui-video/scripts/flow_ui_driver.py`:** Fixed real CDP `mouse_click` for `Spustiť generovanie` and centered `Schváliť` confirmation rows (with one-shot guard), exact URL check for fresh `https://flow.google.com/` sessions, `gstatic.com` promo video filtering, and `Network.getCookies` + `urllib.request` fallback for cross-origin `/asb/` video downloads.
+  2. **`.hermes-core/.../google-flow-ui-video/SKILL.md`:** Codified Section 4 (**Proven Lo-Fi Static iPhone UGC Creator Hook Recipe**, 6–9 word 4s speech cap, `0.45s` pre-roll trim + `1.00→1.03` scale drift in Remotion, and Flow 2.0 driver notes).
+  3. **`.agents/skills/kanshu-studio-router/SKILL.md` & `hermes/MEMORY.md`:** Promoted Lo-Fi Static iPhone UGC Hooks as a first-class `google_flow_hybrid` opening mode while keeping `MEMORY.md <= 3,000` chars.
